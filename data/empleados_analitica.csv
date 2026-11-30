@@ -1,0 +1,1241 @@
+id_empleado,ciudad,departamento,nivel_puesto,edad,experiencia_anios,antiguedad_empresa_anios,fecha_ingreso,modalidad,salario_mensual_mxn,horas_semanales,evaluacion_desempeno,satisfaccion_laboral,capacitaciones_anuales,rotacion
+EMP-1416,Monterrey,Finanzas,Senior,34.0,8.3,0.1,2026-09-26,Presencial,69651.05,40.0,3.4,8.5,4,No
+EMP-1260,Ciudad de México,Finanzas,Senior,39.0,13.3,1.7,2025-02-19,Presencial,68517.21,41.0,3.6,8.5,1,No
+EMP-1333,Ciudad de México,Finanzas,Junior,24.0,1.6,1.6,2025-03-27,Remoto,23814.38,35.0,3.6,6.5,4,No
+EMP-1623,Monterrey,Finanzas,Senior,30.0,10.5,0.9,2025-12-08,Presencial,61847.66,42.0,3.8,7.1,1,No
+EMP-1102,Guadalajara,Recursos Humanos,Senior,32.0,10.4,1.6,2025-03-27,Híbrido,44297.46,45.0,3.5,7.7,1,No
+EMP-1428,Puebla,Operaciones,Junior,21.0,0.0,0.1,2026-09-26,Presencial,15410.41,44.0,3.2,5.0,3,Sí
+EMP-1553,Guadalajara,Tecnología,Senior,31.0,10.9,0.1,2026-09-26,Híbrido,66136.17,45.0,3.6,9.9,5,Sí
+EMP-1245,Ciudad de México,Atención al Cliente,Junior,25.0,0.2,0.2,2026-08-20,Presencial,15774.88,42.0,3.2,4.9,1,No
+EMP-1079,Monterrey,Tecnología,Junior,26.0,1.1,0.4,2026-06-08,Híbrido,31649.65,41.0,3.4,8.1,2,No
+EMP-1616,Puebla,Recursos Humanos,Semi-Senior,29.0,4.9,1.0,2025-11-01,Presencial,26800.62,44.0,3.8,6.2,3,No
+EMP-1984,Ciudad de México,Ventas,Junior,24.0,2.7,2.0,2024-11-01,Híbrido,28319.99,46.0,3.4,8.0,2,No
+EMP-1463,Querétaro,Atención al Cliente,Gerente,28.0,8.9,0.5,2026-05-03,Híbrido,52677.71,44.0,,5.9,2,No
+EMP-1064,Monterrey,Operaciones,Semi-Senior,33.0,7.0,0.5,2026-05-03,Híbrido,29669.5,43.0,4.2,,5,No
+EMP-1979,Monterrey,Finanzas,Junior,21.0,2.6,2.6,2024-03-27,Híbrido,24550.43,36.0,3.4,7.5,2,No
+EMP-1129,Ciudad de México,Finanzas,Junior,25.0,1.2,1.2,2025-08-20,Presencial,30439.09,49.0,3.6,6.6,4,No
+EMP-1478,Guadalajara,Ventas,Junior,27.0,2.0,2.0,2024-11-01,Híbrido,24256.57,45.0,3.3,7.2,5,Sí
+EMP-1276,Monterrey,Finanzas,Junior,31.0,0.2,0.2,2026-08-20,Presencial,23858.08,43.0,3.3,7.1,2,No
+EMP-1761,Ciudad de México,Tecnología,Semi-Senior,29.0,6.0,2.9,2023-12-08,Remoto,50773.27,40.0,,8.2,2,No
+EMP-1044,Puebla,Atención al Cliente,Senior,37.0,10.7,0.4,2026-06-08,Presencial,38078.04,45.0,4.6,6.0,5,No
+EMP-1637,Monterrey,Tecnología,Semi-Senior,28.0,6.6,1.6,2025-03-27,Remoto,52186.35,48.0,3.9,7.1,3,No
+EMP-1549,Monterrey,Marketing,Semi-Senior,15.0,2.1,2.1,2024-09-25,Remoto,30123.58,45.0,2.4,7.9,3,No
+EMP-1378,Ciudad de México,Finanzas,Junior,,1.4,1.4,2025-06-08,Remoto,620000.0,40.0,4.1,8.8,0,No
+EMP-1087,Querétaro,Tecnología,Semi-Senior,26.0,2.3,1.1,2025-09-26,Híbrido,33998.55,45.0,3.2,6.8,3,No
+EMP-1683,Ciudad de México,Finanzas,Junior,27.0,2.5,2.5,2024-05-02,Remoto,30967.96,42.0,3.5,8.5,3,No
+EMP-1114,Querétaro,Marketing,Semi-Senior,28.0,5.8,3.6,2023-03-28,Híbrido,33877.99,37.0,,7.7,1,No
+EMP-1199,Puebla,Finanzas,Junior,24.0,2.9,1.6,2025-03-27,Remoto,22695.33,,3.1,7.1,2,No
+EMP-1559,Querétaro,Tecnología,Junior,26.0,0.4,0.4,2026-06-08,Remoto,24912.0,47.0,2.6,7.5,5,No
+EMP-1915,Guadalajara,Finanzas,Junior,28.0,2.7,1.9,2024-12-08,Híbrido,,32.0,2.8,6.4,2,No
+EMP-1722,Ciudad de México,Tecnología,Junior,25.0,1.7,1.7,2025-02-19,Híbrido,32422.63,47.0,3.1,7.2,4,No
+EMP-1543,Ciudad de México,Marketing,Junior,27.0,2.6,2.1,2024-09-25,Híbrido,19363.6,42.0,2.7,,2,No
+EMP-2162,Ciudad de México,Operaciones,Senior,40.0,11.8,2.9,2023-12-08,Presencial,48200.76,49.0,2.9,6.6,3,No
+EMP-1887,Guadalajara,Tecnología,Semi-Senior,,4.4,0.2,2026-08-20,Presencial,,40.0,3.2,8.0,6,No
+EMP-1287,Monterrey,Ventas,Junior,,1.1,1.1,2025-09-26,Híbrido,,37.0,3.8,6.9,1,No
+EMP-1221,Guadalajara,Ventas,Senior,34.0,7.7,4.4,2022-06-08,Presencial,46039.86,43.0,3.1,7.1,4,No
+EMP-2093,Guadalajara,Tecnología,Gerente,37.0,16.3,1.2,2025-08-20,Híbrido,90584.17,38.0,3.6,8.1,5,No
+EMP-1778,,Operaciones,Gerente,31.0,8.5,4.5,2022-05-03,Presencial,,50.0,3.4,5.0,5,No
+EMP-1595,Puebla,Tecnología,Junior,25.0,2.8,2.8,2024-01-14,Híbrido,25593.37,35.0,3.9,8.9,4,No
+EMP-1156,Ciudad de México,Atención al Cliente,Gerente,32.0,9.3,1.8,2025-01-13,Híbrido,49658.06,43.0,2.9,,0,No
+EMP-2036,Guadalajara,Operaciones,Semi-Senior,31.0,5.6,5.6,2021-03-27,,,40.0,2.6,6.9,4,No
+EMP-1938,Puebla,Marketing,Senior,28.0,5.8,5.8,2021-01-13,Remoto,45069.01,39.0,2.8,8.9,1,No
+EMP-1507,Puebla,Finanzas,Director,50.0,29.5,1.4,2025-06-08,Híbrido,94489.18,52.0,3.8,5.5,2,Sí
+EMP-1535,Querétaro,Tecnología,Senior,37.0,12.1,3.9,2022-12-08,Híbrido,50630.82,42.0,4.0,6.7,2,No
+EMP-1381,Ciudad de México,Ventas,Junior,25.0,0.8,0.8,2026-01-13,Remoto,,48.0,2.9,6.5,1,No
+EMP-1782,Guadalajara,Marketing,Junior,21.0,,0.4,2026-06-08,Presencial,18970.85,37.0,,,3,Sí
+EMP-2148,Guadalajara,Ventas,Semi-Senior,30.0,3.9,3.9,2022-12-08,Presencial,30318.44,49.0,2.7,,0,No
+EMP-1440,Ciudad de México,Recursos Humanos,Semi-Senior,29.0,2.5,2.2,2024-08-20,Híbrido,36318.05,42.0,3.4,9.3,0,No
+EMP-1877,Guadalajara,Ventas,Senior,32.0,7.4,3.7,2023-02-19,Híbrido,44352.13,54.0,,5.8,2,No
+EMP-1808,Puebla,Marketing,Senior,40.0,12.9,0.4,2026-06-08,Híbrido,47735.68,37.0,3.0,8.2,3,No
+EMP-1193,Puebla,Tecnología,Semi-Senior,31.0,4.0,4.0,2022-11-01,Híbrido,34817.69,34.0,2.6,,3,No
+EMP-1561,Guadalajara,Operaciones,Junior,29.0,1.2,1.2,2025-08-20,Presencial,,51.0,3.1,,1,No
+EMP-1610,Guadalajara,Tecnología,Junior,25.0,0.2,0.2,2026-08-20,Remoto,31752.63,37.0,3.5,9.9,4,No
+EMP-2174,Ciudad de México,Operaciones,Director,45.0,23.6,3.7,2023-02-19,Presencial,125552.3,49.0,3.3,6.3,2,No
+EMP-1579,Monterrey,Ventas,Senior,34.0,12.7,3.0,2023-11-02,Híbrido,57281.65,49.0,3.1,7.1,3,No
+EMP-1716,Puebla,Marketing,Gerente,35.0,,0.6,2026-03-27,Remoto,,47.0,2.9,9.6,2,No
+EMP-1108,Querétaro,Marketing,Semi-Senior,25.0,2.1,2.1,2024-09-25,Híbrido,27080.6,40.0,1.9,6.9,3,Sí
+EMP-1050,Ciudad de México,Finanzas,Semi-Senior,32.0,3.7,0.4,2026-06-08,Híbrido,42819.69,37.0,4.4,8.6,1,No
+EMP-1124,Ciudad de México,Tecnología,Semi-Senior,29.0,4.4,0.6,2026-03-27,Remoto,54595.66,39.0,3.4,8.5,1,No
+EMP-2044,Guadalajara,Recursos Humanos,Director,46.0,21.3,1.6,2025-03-27,Presencial,110519.66,39.0,3.6,6.7,0,No
+EMP-1248,Mérida,Atención al Cliente,Semi-Senior,26.0,2.2,2.2,2024-08-20,Híbrido,19592.6,38.0,3.2,7.9,1,No
+EMP-2194,Guadalajara,Tecnología,Semi-Senior,29.0,6.4,2.0,2024-11-01,Remoto,38252.14,35.0,3.3,8.6,5,No
+EMP-1937,Ciudad de México,Tecnología,Gerente,33.0,13.3,4.0,2022-11-01,Remoto,105625.48,37.0,,8.5,5,No
+EMP-2115,Guadalajara,Recursos Humanos,Senior,36.0,13.3,1.8,2025-01-13,Remoto,48023.1,41.0,4.1,7.9,2,No
+EMP-1171,Guadalajara,Recursos Humanos,Semi-Senior,32.0,5.9,5.9,2020-12-08,Presencial,36695.72,35.0,3.0,7.0,4,No
+EMP-1775,Querétaro,Ventas,Junior,26.0,1.4,1.4,2025-06-08,Remoto,21751.32,42.0,4.5,8.7,2,No
+EMP-1652,Monterrey,Marketing,Semi-Senior,,6.3,0.8,2026-01-13,Presencial,32801.18,44.0,3.6,5.8,1,No
+EMP-1045,Ciudad de México,Marketing,Semi-Senior,26.0,,2.8,2024-01-14,Híbrido,31080.62,41.0,2.8,8.9,2,No
+EMP-1077,Querétaro,Ventas,Junior,24.0,0.8,0.2,2026-08-20,Híbrido,20669.54,50.0,3.2,6.9,1,No
+EMP-2056,Monterrey,Operaciones,Junior,25.0,0.4,0.4,2026-06-08,Híbrido,16201.62,37.0,2.8,6.6,1,No
+EMP-1667,Ciudad de México,Tecnología,Junior,26.0,0.6,0.6,2026-03-27,Híbrido,30415.83,37.0,4.5,8.6,6,No
+EMP-1322,Guadalajara,,Senior,29.0,10.8,7.4,2019-06-09,Presencial,41799.82,39.0,3.1,7.0,5,No
+EMP-1927,Ciudad de México,Finanzas,Senior,29.0,8.7,1.3,2025-07-15,Híbrido,69160.18,33.0,3.6,9.5,1,No
+EMP-1395,Monterrey,Marketing,Semi-Senior,30.0,5.2,5.2,2021-08-20,Presencial,38753.2,32.0,3.8,8.5,0,No
+EMP-2123,Puebla,Finanzas,Junior,28.0,2.0,1.5,2025-05-03,Presencial,24585.26,36.0,3.1,7.0,0,No
+EMP-1631,Guadalajara,Recursos Humanos,Junior,30.0,1.5,0.9,2025-12-08,Remoto,17372.54,33.0,3.7,8.4,2,No
+EMP-1165,Ciudad de México,Marketing,Semi-Senior,24.0,3.6,3.6,2023-03-28,Remoto,34934.5,40.0,3.8,6.9,1,No
+EMP-2188,Ciudad de México,,Senior,39.0,13.3,1.2,2025-08-20,Presencial,,37.0,2.9,7.6,4,Sí
+EMP-2059,Monterrey,Ventas,Senior,30.0,8.4,1.2,2025-08-20,Híbrido,52784.77,45.0,,7.4,0,No
+EMP-2031,Ciudad de México,Marketing,Semi-Senior,30.0,6.7,2.5,2024-05-02,Híbrido,36093.88,52.0,3.0,5.7,1,No
+EMP-1910,Monterrey,RRHH,Semi-Senior,31.0,5.1,4.5,2022-05-03,Remoto,31034.86,46.0,2.8,7.3,2,No
+EMP-1297,Querétaro,Finanzas,Senior,,10.2,3.6,2023-03-28,Presencial,57222.83,34.0,3.9,5.7,1,No
+EMP-1278,Guadalajara,Marketing,Junior,24.0,1.0,0.1,2026-09-26,Híbrido,18299.84,,4.5,5.8,5,No
+EMP-1533,Mérida,Operaciones,Junior,27.0,2.8,0.8,2026-01-13,Presencial,19641.23,39.0,3.0,6.8,5,No
+EMP-1972,Mérida,Tecnología,Semi-Senior,,3.0,0.1,2026-09-26,Remoto,28835.47,38.0,3.9,8.0,5,No
+EMP-1679,Mérida,Ventas,Junior,21.0,2.6,0.7,2026-02-19,,20363.24,42.0,4.5,8.0,1,No
+EMP-1740,Monterrey,Tecnología,Junior,27.0,-2.0,0.4,2026-06-08,Remoto,28857.4,46.0,3.0,7.6,2,No
+EMP-1945,Ciudad de México,Operaciones,Semi-Senior,30.0,4.0,1.5,2025-05-03,Presencial,36345.68,52.0,3.2,5.1,4,Sí
+EMP-1868,Ciudad de México,Ventas,Semi-Senior,31.0,6.1,6.1,2020-09-25,Presencial,42159.74,40.0,2.1,8.2,1,No
+EMP-2170,Ciudad de México,Marketing,Gerente,42.0,16.3,9.7,2017-02-19,Presencial,80196.87,46.0,4.3,6.5,1,No
+EMP-1448,Querétaro,Atencion al Cliente,Junior,27.0,1.8,0.7,2026-02-19,Presencial,14895.42,38.0,,6.2,2,No
+EMP-1967,Guadalajara,Finanzas,Semi-Senior,29.0,5.5,5.5,2021-05-03,Híbrido,38509.91,39.0,2.3,5.8,1,No
+EMP-1678,Monterrey,Operaciones,Junior,24.0,1.4,0.5,2026-05-03,Presencial,20861.26,44.0,2.4,6.0,1,No
+EMP-1993,Ciudad de México,Finanzas,Gerente,34.0,13.0,2.4,2024-06-08,Híbrido,85710.19,49.0,3.2,,2,No
+EMP-1495,,Ventas,Junior,25.0,2.6,2.6,2024-03-27,Remoto,23772.59,44.0,3.5,8.0,4,No
+EMP-1852,Querétaro,Operaciones,Junior,28.0,1.8,0.9,2025-12-08,Presencial,21107.52,41.0,2.6,7.6,2,No
+EMP-1071,Querétaro,Finanzas,Junior,23.0,,2.0,2024-11-01,Presencial,26747.33,42.0,3.1,8.7,1,No
+EMP-1329,Monterrey,Marketing,Junior,24.0,1.9,1.9,2024-12-08,Presencial,22409.11,44.0,3.1,6.1,3,No
+EMP-1024,Monterrey,Recursos Humanos,Semi-Senior,27.0,3.6,0.1,2026-09-26,Presencial,32078.1,42.0,3.1,,5,No
+EMP-1844,Mérida,Tecnología,Senior,35.0,13.6,0.8,2026-01-13,Remoto,50429.12,,2.0,9.4,3,No
+EMP-1291,Ciudad de México,Ventas,Semi-Senior,29.0,3.4,0.2,2026-08-20,Híbrido,33148.49,58.0,3.5,7.5,3,No
+EMP-1059,Ciudad de México,Tecnología,Semi-Senior,26.0,2.6,0.9,2025-12-08,Híbrido,40267.5,45.0,2.1,,1,No
+EMP-2146,Puebla,Finanzas,Junior,25.0,1.8,1.8,2025-01-13,Híbrido,22352.83,43.0,3.7,8.4,4,No
+EMP-1965,Ciudad de México,Operaciones,Gerente,38.0,14.1,0.1,2026-09-26,Presencial,64244.16,54.0,3.9,5.2,0,No
+EMP-1552,Puebla,Tecnología,Senior,30.0,11.3,5.6,2021-03-27,Remoto,58265.01,43.0,3.4,9.8,2,No
+EMP-1671,Ciudad de México,Marketing,Senior,34.0,11.8,0.1,2026-09-26,Presencial,47652.47,45.0,3.6,5.7,2,No
+EMP-1635,Ciudad de México,Marketing,Junior,25.0,2.3,2.3,2024-07-14,Presencial,25613.85,40.0,3.4,8.2,6,No
+EMP-1082,Guadalajara,Finanzas,Gerente,41.0,15.8,1.7,2025-02-19,Híbrido,89068.29,37.0,0.0,7.9,2,No
+EMP-1382,Guadalajara,Ventas,Senior,36.0,10.1,2.0,2024-11-01,Híbrido,47190.44,46.0,3.5,6.7,2,No
+EMP-2043,Ciudad de México,Operaciones,Junior,22.0,,1.4,2025-06-08,Presencial,22168.32,51.0,3.5,5.2,5,No
+EMP-1851,Ciudad de México,Operaciones,Semi-Senior,26.0,6.0,4.5,2022-05-03,Presencial,33342.82,47.0,3.1,4.9,4,No
+EMP-1313,Ciudad de México,Recursos Humanos,Semi-Senior,28.0,4.6,1.4,2025-06-08,Híbrido,,48.0,3.1,6.6,4,No
+EMP-1244,Monterrey,Operaciones,Senior,,8.5,2.2,2024-08-20,Híbrido,42180.23,37.0,3.3,6.1,1,No
+EMP-1815,Puebla,Operaciones,Junior,24.0,1.2,1.2,2025-08-20,Remoto,17907.13,51.0,1.7,7.7,3,No
+EMP-1949,Puebla,,Semi-Senior,34.0,5.3,0.2,2026-08-20,Presencial,24621.69,51.0,4.2,7.2,5,No
+EMP-1267,Guadalajara,Recursos Humanos,Junior,23.0,2.3,2.3,2024-07-14,Presencial,20026.23,38.0,2.5,6.9,3,No
+EMP-1334,Ciudad de México,Ventas,Gerente,33.0,10.9,0.6,2026-03-27,Híbrido,82780.98,38.0,3.0,8.2,1,No
+EMP-1175,Guadalajara,Ventas ,Junior,25.0,1.9,1.9,2024-12-08,Híbrido,21432.34,35.0,4.4,7.4,1,No
+EMP-1615,Puebla,Tecnología,Senior,30.0,7.3,1.2,2025-08-20,Híbrido,55016.0,36.0,3.6,15.0,4,No
+EMP-1772,Puebla,Atención al Cliente,Junior,25.0,1.4,1.2,2025-08-20,Híbrido,13585.63,36.0,3.8,7.0,1,No
+EMP-1052,Querétaro,Operaciones,Gerente,30.0,9.0,9.0,2017-11-01,Híbrido,65366.46,46.0,4.4,6.4,0,No
+EMP-1169,Ciudad de México,Tecnología,Senior,43.0,13.6,2.5,2024-05-02,Híbrido,74039.67,37.0,3.2,8.1,3,No
+EMP-1669,Ciudad de México,Tecnología,Junior,26.0,0.4,0.2,2026-08-20,Remoto,33169.6,42.0,3.8,10.0,5,No
+EMP-1889,Ciudad de México,Atención al Cliente,Gerente,45.0,19.8,3.3,2023-07-15,Presencial,64367.13,35.0,3.8,5.4,2,No
+EMP-1732,Querétaro,Operaciones,Senior,30.0,7.7,0.1,2026-09-26,Remoto,37741.49,41.0,2.5,7.5,4,Sí
+EMP-1670,Ciudad de México,Marketing,Senior,27.0,7.3,2.0,2024-11-01,Presencial,54501.17,41.0,3.2,7.7,4,No
+EMP-1458,Monterrey,Ventas,Junior,29.0,2.1,2.1,2024-09-25,Híbrido,23219.89,45.0,3.1,7.4,1,No
+EMP-1621,Ciudad de México,Tecnología,Junior,31.0,2.4,2.4,2024-06-08,Híbrido,34576.78,39.0,3.8,8.3,2,No
+EMP-1826,Puebla,ventas,Gerente,35.0,13.4,2.3,2024-07-14,Presencial,63234.42,44.0,3.5,6.6,3,No
+EMP-2007,Guadalajara,Ventas,Senior,37.0,11.3,3.6,2023-03-28,Presencial,53599.03,40.0,3.3,6.6,2,No
+EMP-1055,Guadalajara,Finanzas,Semi-Senior,33.0,6.0,3.2,2023-08-21,Híbrido,39405.65,34.0,4.3,8.8,3,No
+EMP-1241,Mérida,Recursos Humanos,Junior,25.0,2.7,2.7,2024-02-19,Remoto,18767.1,41.0,2.9,8.5,2,No
+EMP-1468,Puebla,Recursos Humanos,Senior,33.0,10.4,3.0,2023-11-02,Híbrido,,37.0,3.0,7.6,4,No
+EMP-1057,Ciudad de México,Tecnología,Semi-Senior,25.0,3.0,1.6,2025-03-27,Remoto,44689.51,32.0,3.2,8.6,3,No
+EMP-1110,Ciudad de México,Marketing,Gerente,36.0,13.1,0.1,2026-09-26,Híbrido,88557.43,49.0,,6.8,1,Sí
+EMP-1674,Monterrey,Atencion al Cliente,Junior,25.0,0.9,0.6,2026-03-27,Híbrido,16652.47,43.0,3.0,7.1,4,No
+EMP-1332,Querétaro,Finanzas,Semi-Senior,32.0,4.4,1.2,2025-08-20,Presencial,35272.38,40.0,4.6,5.8,4,No
+EMP-2177,querétaro,Ventas,Junior,23.0,2.1,1.7,2025-02-19,Híbrido,24495.78,34.0,4.5,9.0,7,No
+EMP-1266,Querétaro,Tecnología,Junior,28.0,2.8,2.8,2024-01-14,Híbrido,34767.81,41.0,3.4,10.0,3,No
+EMP-1436,Guadalajara,Ventas,Gerente,36.0,13.6,2.2,2024-08-20,Híbrido,83533.84,45.0,3.5,7.7,3,No
+EMP-2107,Monterrey,Tecnología,Director,50.0,,0.5,2026-05-03,Remoto,162587.7,40.0,3.5,10.0,4,No
+EMP-2028,Puebla,Operaciones,Senior,36.0,12.7,3.9,2022-12-08,Híbrido,37203.72,40.0,2.8,6.7,2,No
+EMP-1655,Monterrey,Atención al Cliente,Senior,33.0,9.2,3.0,2023-11-02,Presencial,40254.37,42.0,3.8,5.8,1,Sí
+EMP-1603,Ciudad de México,Ventas,Junior,24.0,1.4,0.6,2026-03-27,Híbrido,21525.54,42.0,3.1,7.9,2,No
+EMP-1853,Ciudad de México,Tecnología ,Semi-Senior,34.0,,4.3,2022-07-15,Remoto,36526.4,42.0,3.8,8.2,5,No
+EMP-2141,Querétaro,Marketing,Junior,25.0,2.6,2.6,2024-03-27,Presencial,19115.45,44.0,4.0,6.1,3,No
+EMP-1863,Monterrey,Marketing,Semi-Senior,25.0,3.6,3.6,2023-03-28,Remoto,36326.61,50.0,3.8,6.9,0,No
+EMP-2062,Mérida,Finanzas,Junior,27.0,1.1,1.1,2025-09-26,Híbrido,24550.59,46.0,3.0,6.6,3,No
+EMP-1922,Monterrey,Operaciones,Junior,26.0,2.2,1.1,2025-09-26,Híbrido,19008.45,45.0,2.9,6.2,4,No
+EMP-2074,Ciudad de México,Finanzas,Senior,36.0,12.7,2.0,2024-11-01,Presencial,57122.1,43.0,2.9,5.7,3,No
+EMP-2140,Guadalajara,Ventas,Junior,28.0,3.0,3.0,2023-11-02,Presencial,23036.48,47.0,2.7,6.5,2,No
+EMP-1718,Mérida,Operaciones,Junior,25.0,0.5,0.2,2026-08-20,Presencial,16699.75,43.0,3.3,4.7,0,No
+EMP-1846,Monterrey,Marketing,Junior,21.0,0.4,0.4,2026-06-08,Híbrido,21460.35,41.0,3.6,7.7,3,Sí
+EMP-1905,Monterrey,Marketing,Junior,27.0,2.7,1.3,2025-07-15,Remoto,28750.57,46.0,2.9,10.0,4,No
+EMP-1619,,Finanzas,Junior,22.0,2.6,2.6,2024-03-27,Híbrido,25335.06,43.0,2.7,7.7,3,No
+EMP-1920,Ciudad de México,Atención al Cliente,Senior,37.0,11.9,0.8,2026-01-13,Remoto,41274.0,42.0,1.8,7.2,3,No
+EMP-1708,Querétaro,Ventas,Junior,23.0,0.1,0.1,2026-09-26,Híbrido,22434.68,39.0,3.3,8.3,3,No
+EMP-1962,Guadalajara,Finanzas,Junior,21.0,0.2,0.2,2026-08-20,Híbrido,19772.62,46.0,2.9,-1.0,4,Sí
+EMP-1423,Ciudad de México,Operaciones,Senior,31.0,6.9,1.8,2025-01-13,Presencial,49835.03,42.0,2.8,7.2,5,No
+EMP-1953,Ciudad de México,Finanzas,Gerente,32.0,8.4,8.4,2018-06-08,Remoto,82513.25,53.0,3.5,6.0,0,No
+EMP-1234,Monterrey,Finanzas,Junior,27.0,0.9,0.9,2025-12-08,Presencial,24994.73,37.0,2.9,7.4,5,No
+EMP-1295,Ciudad de México,Finanzas,Gerente,45.0,-3.0,8.0,2018-11-01,Híbrido,96032.71,36.0,4.1,12.5,0,No
+EMP-1421,Querétaro,Operaciones,Gerente,39.0,14.8,9.2,2017-08-20,Presencial,63992.34,44.0,2.4,7.0,3,No
+EMP-1426,Guadalajara,Finanzas,Senior,34.0,7.6,2.3,2024-07-14,Híbrido,57039.21,43.0,3.2,,2,No
+EMP-1433,Guadalajara,Finanzas,Junior,26.0,1.1,1.1,2025-09-26,Híbrido,26699.09,47.0,3.4,8.7,5,No
+EMP-1211,,Tecnología,Senior,35.0,11.5,2.5,2024-05-02,Remoto,60239.09,37.0,3.5,7.7,6,Sí
+EMP-2152,Queretaro,Atención al Cliente,Junior,24.0,0.2,0.2,2026-08-20,Presencial,11073.27,45.0,3.6,,2,No
+EMP-2136,Ciudad de México,Ventas,Junior,24.0,3.0,2.5,2024-05-02,Presencial,23631.51,40.0,4.1,6.1,1,No
+EMP-1197,Querétaro,Operaciones,Junior,,,0.3,2026-07-15,Presencial,19126.36,38.0,4.0,7.7,1,No
+EMP-2012,Mérida,Marketing,Junior,22.0,0.1,0.1,2026-09-26,Remoto,16169.09,42.0,3.1,8.5,3,No
+EMP-1222,Guadalajara,Operaciones,Gerente,115.0,9.5,2.5,2024-05-02,Remoto,65394.04,43.0,3.5,7.0,2,No
+EMP-1011,Ciudad de México,Operaciones,Senior,26.0,5.6,5.6,2021-03-27,Presencial,46235.92,37.0,3.4,5.6,4,No
+EMP-1148,Monterrey,Ventas,Semi-Senior,28.0,4.2,2.0,2024-11-01,Presencial,38716.15,47.0,3.4,5.4,1,No
+EMP-1271,Querétaro,Operaciones,Senior,,11.5,0.7,2026-02-19,Híbrido,,43.0,2.0,6.5,2,No
+EMP-1983,Ciudad de México,Tecnología,Junior,30.0,2.4,2.4,2024-06-08,Remoto,38356.67,39.0,3.9,9.2,4,No
+EMP-1999,Mérida,Operaciones,Junior,22.0,0.4,0.4,2026-06-08,Presencial,13931.89,42.0,3.9,5.9,2,No
+EMP-1599,Ciudad de México,Tecnología,Junior,29.0,2.1,2.1,2024-09-25,Híbrido,35262.03,38.0,2.3,8.2,3,No
+EMP-1738,Queretaro,Atención al Cliente,Senior,32.0,10.0,1.5,2025-05-03,Híbrido,29328.63,38.0,3.6,6.6,5,No
+EMP-1728,Querétaro,Operaciones,Junior,21.0,1.4,0.9,2025-12-08,Presencial,19307.88,,3.2,6.5,3,No
+EMP-1840,Guadalajara,Ventas,Semi-Senior,34.0,5.0,2.2,2024-08-20,Híbrido,39796.64,47.0,2.8,7.6,0,No
+EMP-1281,Puebla,Marketing,Junior,25.0,2.9,2.9,2023-12-08,Presencial,950.0,41.0,4.0,5.1,1,Sí
+EMP-1209,Ciudad de México,Operaciones,Senior,36.0,11.9,2.0,2024-11-01,Presencial,49006.98,,2.5,7.5,3,No
+EMP-1714,Monterrey,Ventas,Junior,21.0,0.1,0.1,2026-09-26,Híbrido,18378.5,53.0,,3.3,1,No
+EMP-1304,Guadalajara,Ventas,Junior,,2.8,2.8,2024-01-14,Híbrido,20195.0,50.0,4.3,7.1,4,No
+EMP-1523,Mérida,Ventas,Senior,29.0,5.6,5.6,2021-03-27,Híbrido,41330.35,41.0,4.0,7.7,1,No
+EMP-1356,Guadalajara,Tecnología,Junior,22.0,0.4,0.4,2026-06-08,Híbrido,26546.49,39.0,3.1,,1,Sí
+EMP-1995,Monterrey,,Gerente,44.0,19.7,5.1,2021-09-26,Remoto,89356.95,41.0,3.0,9.6,5,No
+EMP-1819,Ciudad de México,Tecnología,Senior,23.0,5.2,0.1,2026-09-26,Híbrido,,37.0,2.5,9.1,2,No
+EMP-1368,Puebla,Tecnología,Junior,25.0,1.5,1.5,2025-05-03,Remoto,24889.26,40.0,2.9,,5,No
+EMP-1136,,Finanzas,Senior,31.0,9.9,0.4,2026-06-08,Presencial,54827.48,37.0,2.6,5.2,2,No
+EMP-2049,Puebla,Operaciones,Semi-Senior,27.0,3.6,1.4,2025-06-08,Presencial,25192.81,47.0,3.5,5.8,2,Sí
+EMP-1219,Guadalajara,Operaciones,Senior,33.0,6.4,2.6,2024-03-27,Presencial,37327.12,51.0,2.1,4.7,0,No
+EMP-1452,Guadalajara,Ventas,Junior,26.0,0.5,0.1,2026-09-26,Híbrido,22708.84,35.0,3.2,6.5,2,No
+EMP-1479,Mérida,Tecnología,Semi-Senior,34.0,6.9,3.4,2023-06-09,Remoto,46479.87,41.0,3.2,9.1,4,No
+EMP-1353,Guadalajara,Marketing,Junior,22.0,1.3,1.3,2025-07-15,Remoto,21248.47,40.0,2.4,7.5,3,No
+EMP-1994,Guadalajara,Operaciones,Semi-Senior,28.0,3.9,0.5,2026-05-03,Híbrido,24383.09,50.0,3.6,5.3,0,No
+EMP-1159,Ciudad de México,Ventas,Junior,27.0,2.8,0.9,2025-12-08,Presencial,26270.27,46.0,3.2,6.9,3,No
+EMP-1141,Mérida,Ventas,Senior,28.0,6.2,4.8,2022-01-13,Remoto,42231.2,,3.6,8.0,4,No
+EMP-1299,Guadalajara,Ventas,Senior,39.0,13.0,4.4,2022-06-08,Híbrido,50403.45,37.0,3.8,8.5,2,No
+EMP-2006,Guadalajara,Atención al Cliente,Senior,31.0,9.3,4.8,2022-01-13,Presencial,39036.44,42.0,2.8,6.9,4,No
+EMP-1210,Ciudad de México,Atención al Cliente,Junior,28.0,2.6,2.3,2024-07-14,Híbrido,,50.0,,6.7,1,Sí
+EMP-1668,Ciudad de México,Tecnología,Gerente,38.0,17.1,4.1,2022-09-26,Híbrido,99370.87,41.0,3.6,7.3,3,No
+EMP-2076,Monterrey,Finanzas,Senior,27.0,,5.3,2021-07-15,Híbrido,65683.21,41.0,3.5,8.6,4,No
+EMP-1978,Ciudad de México,Finanzas,Junior,21.0,1.1,1.1,2025-09-26,Híbrido,30612.96,45.0,3.2,8.9,2,No
+EMP-1486,Puebla,Atención al Cliente,Gerente,37.0,16.2,2.0,2024-11-01,Presencial,58053.94,35.0,3.5,5.9,3,No
+EMP-1066,Guadalajara,Tecnología,Junior,23.0,0.8,0.8,2026-01-13,Remoto,29370.55,44.0,,7.3,2,No
+EMP-1364,Guadalajara,Ventas,Semi-Senior,28.0,3.6,0.5,2026-05-03,Remoto,35907.3,44.0,4.2,8.7,4,No
+EMP-1739,Monterrey,Operaciones,Semi-Senior,28.0,65.0,4.6,2022-03-27,Presencial,32281.54,41.0,3.4,6.8,2,No
+EMP-1876,Ciudad de México,Atención al Cliente,Senior,34.0,11.4,3.5,2023-05-03,Presencial,38679.44,39.0,3.4,6.3,3,No
+EMP-1462,Guadalajara,Operaciones,Junior,22.0,1.1,1.1,2025-09-26,Presencial,19280.83,45.0,3.8,6.0,0,No
+EMP-1673,Ciudad de México,Operaciones,Semi-Senior,27.0,4.1,3.6,2023-03-28,Híbrido,36938.86,43.0,3.0,7.3,2,No
+EMP-2192,Guadalajara,Tecnología,Junior,21.0,1.8,1.8,2025-01-13,Híbrido,,45.0,3.5,7.8,3,No
+EMP-1185,Ciudad de México,Finanzas,Semi-Senior,31.0,4.7,3.4,2023-06-09,Remoto,37057.13,44.0,2.5,7.4,0,No
+EMP-1733,Guadalajara,Operaciones,Gerente,42.0,19.3,2.0,2024-11-01,Presencial,63531.01,51.0,2.7,5.6,1,No
+EMP-1554,Guadalajara,Ventas,Semi-Senior,26.0,5.6,5.6,2021-03-27,Híbrido,37711.49,44.0,3.7,9.6,2,No
+EMP-1164,Monterrey,Finanzas,Junior,21.0,1.4,1.4,2025-06-08,Híbrido,,46.0,3.0,7.3,4,No
+EMP-2023,Puebla,Tecnología,Senior,34.0,10.1,9.5,2017-05-03,Remoto,53378.65,32.0,2.7,8.3,6,No
+EMP-2000,Monterrey,Ventas,Semi-Senior,34.0,6.0,0.9,2025-12-08,Remoto,43855.4,50.0,3.7,,5,Sí
+EMP-1157,Guadalajara,Atención al Cliente,Semi-Senior,31.0,4.7,3.2,2023-08-21,Presencial,27772.69,40.0,3.1,7.6,4,No
+EMP-1773,Ciudad de México,Ventas,Junior,28.0,2.6,0.3,2026-07-15,,20427.98,43.0,3.0,6.8,3,No
+EMP-1372,Ciudad de México,Tecnología,Junior,24.0,0.6,0.6,2026-03-27,Híbrido,31627.8,34.0,2.3,7.0,3,Sí
+EMP-1586,Ciudad de México,Atención al Cliente,Gerente,45.0,18.4,1.8,2025-01-13,Híbrido,56122.63,40.0,3.2,6.1,2,No
+EMP-1255,Ciudad de México,Tecnología,Senior,30.0,8.6,8.6,2018-03-27,Híbrido,69604.69,40.0,2.7,8.1,5,No
+EMP-1200,Querétaro,Finanzas,Junior,28.0,1.3,1.3,2025-07-15,,21440.35,32.0,3.0,8.2,2,No
+EMP-1412,Mérida,Finanzas,Senior,30.0,7.1,5.1,2021-09-26,Híbrido,46998.64,40.0,3.9,8.3,1,No
+EMP-2004,Querétaro,Tecnología,Semi-Senior,29.0,2.8,1.0,2025-11-01,Híbrido,35849.63,37.0,2.8,8.7,5,No
+EMP-2129,Monterrey,Finanzas,Gerente,41.0,14.9,3.0,2023-11-02,Presencial,76216.85,43.0,3.4,5.8,1,No
+EMP-1324,Ciudad de México,Tecnología,Semi-Senior,26.0,2.2,1.7,2025-02-19,Remoto,450.0,41.0,-1.0,9.0,5,No
+EMP-1325,Merida,Operaciones,Semi-Senior,29.0,5.9,5.0,2021-11-01,Híbrido,30584.78,40.0,3.6,6.9,1,No
+EMP-1893,Querétaro,Tecnología,Semi-Senior,24.0,2.4,2.4,2024-06-08,Híbrido,35124.85,41.0,,7.9,2,No
+EMP-1527,Monterrey,Operaciones,Senior,39.0,9.7,6.7,2020-02-19,Híbrido,40220.17,43.0,3.3,6.8,3,No
+EMP-2008,Puebla,,Director,51.0,28.6,2.4,2024-06-08,Presencial,97706.36,43.0,,,2,Sí
+EMP-1232,Monterrey,Operaciones,Senior,32.0,5.8,1.3,2025-07-15,Presencial,37313.37,44.0,3.7,5.6,2,Sí
+EMP-1742,Ciudad de México,Ventas,Gerente,38.0,17.5,4.1,2022-09-26,Presencial,77310.81,44.0,3.9,,2,No
+EMP-1980,Guadalajara,Operaciones,Senior,30.0,7.6,1.1,2025-09-26,Presencial,45830.33,43.0,2.3,5.9,3,No
+EMP-2186,Mérida,Operaciones,Semi-Senior,,3.0,3.0,2023-11-02,Híbrido,22727.54,51.0,2.9,4.3,4,Sí
+EMP-1307,Monterrey,Operaciones,Junior,26.0,2.0,0.6,2026-03-27,Híbrido,19371.53,43.0,2.2,5.7,1,No
+EMP-1377,Puebla,Tecnología,Junior,22.0,0.9,0.9,2025-12-08,Remoto,26247.42,37.0,4.2,9.1,2,No
+EMP-1454,Puebla,Ventas,Gerente,32.0,9.7,4.4,2022-06-08,Híbrido,65834.74,48.0,3.9,6.2,2,Sí
+EMP-2184,Mérida,Operaciones,Senior,35.0,12.4,1.0,2025-11-01,Presencial,40508.28,39.0,4.1,6.2,1,No
+EMP-1298,Ciudad de México,Operaciones,Semi-Senior,26.0,3.6,3.6,2023-03-28,Remoto,34986.97,44.0,3.3,9.1,1,No
+EMP-1597,Guadalajara,Finanzas,Junior,22.0,2.1,1.6,2025-03-27,Presencial,24240.93,36.0,3.7,6.5,1,No
+EMP-1555,Puebla,Recursos Humanos,Gerente,36.0,11.7,11.7,2015-02-19,Híbrido,62391.71,39.0,4.5,6.6,3,No
+EMP-1544,Guadalajara,Tecnología,Senior,39.0,13.4,4.3,2022-07-15,Remoto,75548.17,43.0,3.6,10.0,4,No
+EMP-1097,Monterrey,Tecnología,Semi-Senior,30.0,3.7,0.2,2026-08-20,Híbrido,45713.51,34.0,3.3,,5,No
+EMP-1650,Monterrey,Finanzas,Junior,26.0,0.7,0.7,2026-02-19,Híbrido,24016.54,38.0,3.1,7.3,4,No
+EMP-1977,Guadalajara,Ventas,Senior,36.0,13.6,0.1,2026-09-26,Presencial,55523.99,47.0,3.1,8.8,1,No
+EMP-1179,merida,Ventas,Semi-Senior,31.0,,0.9,2025-12-08,Híbrido,26148.92,46.0,3.8,,1,No
+EMP-1032,Ciudad de México,Ventas,Senior,29.0,6.7,3.3,2023-07-15,Presencial,46343.08,41.0,3.8,6.7,1,No
+EMP-1520,Ciudad de México,,Semi-Senior,31.0,6.7,0.8,2026-01-13,Presencial,38586.79,50.0,4.5,4.9,3,No
+EMP-1919,Querétaro,Tecnología,Senior,36.0,11.2,3.6,2023-03-28,Remoto,58950.15,38.0,3.5,9.9,5,No
+EMP-1694,Ciudad de México,Tecnología,Senior,37.0,12.4,1.0,2025-11-01,,63151.12,38.0,4.1,8.5,6,No
+EMP-1529,Ciudad de México,Marketing,Senior,39.0,10.4,1.8,2025-01-13,Presencial,51343.57,45.0,2.9,7.1,3,No
+EMP-1410,Ciudad de México,Operaciones,Senior,27.0,9.5,0.5,2026-05-03,Presencial,47159.01,44.0,3.1,7.5,5,No
+EMP-1534,Guadalajara,Operaciones,Semi-Senior,30.0,3.5,0.4,2026-06-08,Híbrido,31325.16,45.0,2.0,7.0,1,No
+EMP-2035,Ciudad de México,Finanzas,Senior,33.0,10.1,0.9,2025-12-08,Presencial,60506.89,42.0,2.8,,1,No
+EMP-1343,Ciudad de México,Operaciones,Junior,26.0,0.6,0.6,2026-03-27,Remoto,20875.19,39.0,4.4,6.5,4,No
+EMP-1821,Querétaro,Recursos Humanos,Semi-Senior,30.0,3.2,3.2,2023-08-21,Híbrido,29938.57,41.0,3.5,9.0,4,No
+EMP-1089,Puebla,Tecnología,Semi-Senior,32.0,6.8,0.6,2026-03-27,Remoto,37491.3,41.0,3.3,11.8,6,No
+EMP-2085,Mérida,Tecnología,Semi-Senior,28.0,3.9,0.4,2026-06-08,Híbrido,41258.92,41.0,2.6,9.5,5,No
+EMP-1498,Ciudad de México,Tecnología,Junior,26.0,0.8,0.8,2026-01-13,Híbrido,27046.98,41.0,4.5,8.8,6,No
+EMP-1391,Mérida,Finanzas,Senior,37.0,,3.2,2023-08-21,Híbrido,57362.93,44.0,4.5,8.4,4,No
+EMP-1598,Ciudad de México,Tecnología,Semi-Senior,31.0,4.8,1.7,2025-02-19,Híbrido,43856.66,42.0,3.2,6.2,2,No
+EMP-1894,MTY,Operaciones,Semi-Senior,31.0,4.5,4.5,2022-05-03,Híbrido,33541.02,45.0,4.2,7.6,2,No
+EMP-1779,Querétaro,Atención al Cliente,Senior,34.0,9.3,0.8,2026-01-13,Remoto,38518.71,,2.2,6.4,1,No
+EMP-1645,Ciudad de México,Recursos Humanos,Senior,31.0,7.8,2.2,2024-08-20,Híbrido,62133.53,43.0,,8.9,3,No
+EMP-1060,Monterrey,Operaciones,Semi-Senior,31.0,4.4,1.7,2025-02-19,Presencial,28118.85,42.0,3.3,5.8,0,No
+EMP-1293,Querétaro,Ventas,Junior,27.0,1.8,1.8,2025-01-13,Remoto,20052.89,52.0,,9.7,3,No
+EMP-1747,Monterrey,Operaciones,Gerente,29.0,9.5,1.1,2025-09-26,Presencial,60506.12,40.0,3.0,7.6,2,No
+EMP-1946,Ciudad de México,Atención al Cliente,Senior,32.0,8.4,0.5,2026-05-03,Remoto,39036.87,42.0,3.8,8.2,4,No
+EMP-1932,Querétaro,Tecnología,Senior,30.0,8.9,0.2,2026-08-20,Remoto,56117.92,47.0,3.0,7.5,1,No
+EMP-1345,Monterrey,RR.HH.,Senior,36.0,13.8,2.8,2024-01-14,Remoto,55597.93,39.0,3.2,8.4,0,No
+EMP-1913,GDL,Tecnología,Senior,35.0,12.7,2.5,2024-05-02,Presencial,64511.25,37.0,3.9,7.0,2,No
+EMP-1797,Mérida,Recursos Humanos,Gerente,45.0,17.9,12.9,2013-12-08,Presencial,,47.0,3.2,5.9,1,No
+EMP-1309,Querétaro,Finanzas,Junior,29.0,2.1,1.1,2025-09-26,Híbrido,28015.11,42.0,3.0,7.1,2,Sí
+EMP-1290,Guadalajara,Operaciones,Semi-Senior,27.0,6.2,0.4,2026-06-08,Presencial,32379.42,45.0,,5.5,2,No
+EMP-1707,Monterrey,recursos humanos,Senior,32.0,8.0,2.1,2024-09-25,Híbrido,41923.02,32.0,2.9,6.6,1,No
+EMP-1366,Monterrey,Operaciones,Gerente,39.0,13.8,2.5,2024-05-02,Remoto,720000.0,49.0,2.4,5.8,1,No
+EMP-1651,Ciudad de México,Ventas,Junior,28.0,1.8,1.1,2025-09-26,Híbrido,26994.46,40.0,4.0,7.5,1,No
+EMP-1084,Ciudad de México,Tecnología,Junior,24.0,1.3,0.4,2026-06-08,Remoto,26952.61,34.0,,7.6,2,No
+EMP-1130,Monterrey,Operaciones,Director,40.0,19.8,4.9,2021-12-08,Presencial,,51.0,3.3,4.0,2,Sí
+EMP-1661,Monterrey,Marketing,Junior,25.0,1.7,1.7,2025-02-19,Híbrido,18855.94,40.0,4.2,6.7,5,No
+EMP-1359,Mérida,Atención al Cliente,Senior,33.0,7.3,1.1,2025-09-26,Presencial,,37.0,2.7,5.2,1,Sí
+EMP-1964,Monterrey,Atención al Cliente,Junior,27.0,72.0,1.1,2025-09-26,Presencial,16152.14,40.0,,5.9,2,Sí
+EMP-1831,Ciudad de México,Tecnología,Semi-Senior,30.0,2.2,0.7,2026-02-19,Remoto,54659.42,37.0,3.9,10.0,4,No
+EMP-1261,Guadalajara,Ventas,Semi-Senior,29.0,2.6,1.7,2025-02-19,Híbrido,32146.71,44.0,3.1,9.3,2,No
+EMP-1567,Monterrey,Marketing,Senior,34.0,11.0,0.7,2026-02-19,Híbrido,44548.65,42.0,2.8,6.8,0,No
+EMP-2104,Puebla,ventas,Junior,26.0,1.0,1.0,2025-11-01,Remoto,20028.55,42.0,2.2,8.3,0,No
+EMP-1941,Ciudad de México,Marketing,Gerente,44.0,19.6,1.2,2025-08-20,Presencial,80070.37,39.0,2.6,5.0,1,Sí
+EMP-1592,Guadalajara,Marketing,Senior,31.0,8.6,0.1,2026-09-26,Remoto,52128.23,32.0,3.5,8.2,0,No
+EMP-1139,Monterrey,Tecnología ,Senior,33.0,7.0,7.0,2019-11-02,Híbrido,74551.64,42.0,,,2,No
+EMP-1990,Querétaro,Finanzas,Senior,39.0,13.2,7.3,2019-07-15,Remoto,52806.02,44.0,2.3,7.1,1,No
+EMP-1142,,Operaciones,Senior,29.0,5.7,1.8,2025-01-13,Presencial,40050.94,45.0,3.3,6.5,2,No
+EMP-1582,Mérida,Atención al Cliente,Junior,26.0,2.6,1.5,2025-05-03,Híbrido,12651.23,47.0,3.5,6.6,1,Sí
+EMP-1431,,Marketing,Semi-Senior,26.0,5.5,1.1,2025-09-26,Híbrido,32277.45,37.0,3.5,6.4,0,No
+EMP-1786,Puebla,Tecnología,Semi-Senior,30.0,6.8,4.8,2022-01-13,Remoto,43019.26,44.0,3.6,9.9,6,No
+EMP-1140,Mérida,Tecnología,Senior,35.0,10.7,2.3,2024-07-14,Presencial,,33.0,2.7,6.5,2,No
+EMP-2117,Ciudad de México,Ventas,Junior,25.0,1.5,1.5,2025-05-03,Remoto,23180.0,53.0,3.3,,3,No
+EMP-1899,Ciudad de México,Marketing,Semi-Senior,29.0,6.7,0.9,2025-12-08,Remoto,35289.19,44.0,3.6,7.3,0,No
+EMP-1225,Ciudad de México,Recursos Humanos,Semi-Senior,29.0,6.5,6.5,2020-05-02,Remoto,29606.5,44.0,3.4,6.8,0,No
+EMP-1849,Monterrey,Operaciones,Gerente,31.0,9.2,6.4,2020-06-08,Remoto,55379.75,43.0,2.8,6.8,3,No
+EMP-1275,Monterrey,Ventas,Gerente,32.0,8.4,1.2,2025-08-20,Híbrido,,45.0,,6.5,2,No
+EMP-1310,Ciudad de México,,Junior,21.0,1.0,1.0,2025-11-01,Remoto,16539.43,46.0,3.2,7.1,0,No
+EMP-1430,Ciudad de México,Operaciones,Junior,27.0,1.6,1.6,2025-03-27,Presencial,17396.31,51.0,3.6,5.2,4,Sí
+EMP-1362,Guadalajara,Ventas,Junior,24.0,1.8,1.8,2025-01-13,Presencial,23113.95,40.0,,7.0,3,No
+EMP-1611,Ciudad de México,Finanzas,Semi-Senior,,6.6,5.5,2021-05-03,Presencial,40616.45,44.0,3.0,6.3,0,No
+EMP-1406,Puebla,Operaciones,Director,51.0,27.7,1.1,2025-09-26,Presencial,90514.44,47.0,3.1,5.2,3,Sí
+EMP-2097,Ciudad de México,Tecnología,Gerente,42.0,17.9,5.2,2021-08-20,Remoto,103895.29,46.0,3.1,7.6,3,No
+EMP-1847,Ciudad de México,Tecnología,Semi-Senior,25.0,3.4,1.5,2025-05-03,Remoto,41824.51,50.0,3.7,5.3,2,No
+EMP-1711,Querétaro,Ventas,Senior,,9.7,5.8,2021-01-13,Híbrido,40352.97,47.0,4.6,7.5,4,No
+EMP-1803,,Atención al Cliente,Junior,27.0,2.3,2.3,2024-07-14,Presencial,17420.86,37.0,4.3,7.7,5,No
+EMP-1715,Monterrey,Operaciones,Junior,25.0,0.8,0.1,2026-09-26,Híbrido,21937.88,43.0,3.6,5.9,1,No
+EMP-1614,Ciudad de México,Tecnología,Semi-Senior,29.0,6.2,3.6,2023-03-28,Remoto,51501.8,41.0,4.0,8.9,4,No
+EMP-1328,Guadalajara,Ventas,Junior,31.0,1.5,1.5,2025-05-03,Remoto,18669.64,42.0,4.1,7.6,2,No
+EMP-1515,Ciudad de México,Tecnología,Junior,26.0,2.9,2.9,2023-12-08,Remoto,35645.31,47.0,4.6,8.5,1,No
+EMP-1629,Ciudad de México,Marketing,Senior,34.0,8.1,4.5,2022-05-03,,52865.83,34.0,2.5,7.4,1,No
+EMP-2102,Mérida,Operaciones,Senior,34.0,13.7,2.0,2024-11-01,Híbrido,42430.99,53.0,3.3,5.4,0,No
+EMP-1677,Ciudad de México,Operaciones,Gerente,35.0,12.2,1.7,2025-02-19,Presencial,60704.67,47.0,3.4,5.8,1,No
+EMP-1901,Ciudad de México,Atención al Cliente,Semi-Senior,28.0,2.2,0.1,2026-09-26,Presencial,24769.32,40.0,3.1,5.6,1,No
+EMP-1736,Puebla,Marketing,Semi-Senior,28.0,,3.0,2023-11-02,Híbrido,30290.8,50.0,3.5,7.1,2,No
+EMP-1040,Monterrey,Tecnología,Junior,22.0,1.8,0.1,2026-09-26,Remoto,33818.88,35.0,3.4,9.4,2,No
+EMP-1031,Guadalajara,Atención al Cliente,Semi-Senior,28.0,,0.5,2026-05-03,Presencial,26940.68,35.0,2.3,5.9,1,No
+EMP-1243,Puebla,Finanzas,Senior,29.0,6.9,6.9,2019-12-08,Remoto,38405.45,38.0,2.6,7.9,1,No
+EMP-1491,Monterrey,Tecnología,Semi-Senior,31.0,6.8,6.8,2020-01-14,Presencial,44213.99,36.0,3.7,,0,Sí
+EMP-1137,Monterrey,Tecnología,Senior,36.0,13.6,0.2,2026-08-20,Híbrido,73552.53,41.0,2.5,8.8,5,Sí
+EMP-1311,Monterrey,Marketing,Senior,37.0,13.3,2.5,2024-05-02,Presencial,51431.07,49.0,2.8,5.3,1,Sí
+EMP-2034,Ciudad de México,Atención al Cliente,Semi-Senior,30.0,5.0,0.6,2026-03-27,Presencial,30787.78,39.0,4.1,5.9,3,Sí
+EMP-1998,Ciudad de México,Atención al Cliente,Senior,29.0,,1.8,2025-01-13,Presencial,39615.04,46.0,3.5,3.6,1,No
+EMP-2094,Monterrey,Operaciones,Gerente,35.0,12.4,5.1,2021-09-26,Híbrido,60668.41,39.0,2.5,7.3,1,No
+EMP-1004,Guadalajara,Ventas,Semi-Senior,27.0,3.5,0.7,2026-02-19,Presencial,32209.32,49.0,1.8,5.8,2,No
+EMP-1112,Ciudad de México,Atención al Cliente,Gerente,38.0,,0.9,2025-12-08,Presencial,60661.02,46.0,4.0,4.4,1,Sí
+EMP-1833,Ciudad de México,Operaciones,Junior,26.0,,0.3,2026-07-15,Presencial,24460.38,41.0,2.8,6.5,2,No
+EMP-2070,Ciudad de México,Operaciones,Junior,29.0,0.3,0.3,2026-07-15,Presencial,18770.43,49.0,3.3,5.8,2,No
+EMP-1439,Guadalajara,Recursos Humanos,Senior,26.0,8.1,0.4,2026-06-08,Presencial,42998.06,40.0,,7.7,1,No
+EMP-2023,Puebla,Tecnología,Senior,34.0,10.1,9.5,2017-05-03,Remoto,53378.65,32.0,2.7,8.3,6,No
+EMP-1936,Ciudad de México,Atención al Cliente,Senior,37.0,10.5,4.2,2022-08-20,Presencial,36145.72,44.0,2.7,6.4,2,No
+EMP-2042,Querétaro,Tecnología,Semi-Senior,26.0,4.0,0.1,2026-09-26,Remoto,42490.93,48.0,2.4,7.6,2,No
+EMP-1315,Querétaro,Tecnología,Junior,23.0,2.5,0.1,2026-09-26,,27579.92,45.0,3.7,,3,No
+EMP-2189,Ciudad de México,Finanzas,Junior,23.0,2.5,2.5,2024-05-02,Remoto,26239.18,35.0,2.6,8.2,2,No
+EMP-1320,Ciudad de México,Recursos Humanos,Junior,24.0,0.7,0.7,2026-02-19,Presencial,21259.5,36.0,3.7,6.3,2,No
+EMP-2150,Puebla,Tecnología,Semi-Senior,32.0,6.4,1.9,2024-12-08,Remoto,33744.4,32.0,3.8,9.0,5,No
+EMP-1399,Querétaro,Tecnología,Director,44.0,23.3,2.8,2024-01-14,Remoto,120906.48,33.0,3.6,6.8,1,No
+EMP-1006,Ciudad de México,Marketing,Semi-Senior,28.0,6.2,0.6,2026-03-27,Presencial,30870.13,39.0,,6.2,0,No
+EMP-1101,Ciudad de México,Tecnología,Senior,30.0,5.0,5.0,2021-11-01,Remoto,,43.0,3.1,8.3,6,No
+EMP-1680,Puebla,Operaciones,Gerente,39.0,14.3,4.8,2022-01-13,Presencial,59476.57,39.0,3.4,6.9,4,No
+EMP-1542,Guadalajara,Marketing,Semi-Senior,30.0,3.6,1.3,2025-07-15,Híbrido,33362.81,38.0,4.1,7.0,1,No
+EMP-2156,Querétaro,Tecnología,Senior,35.0,12.0,4.0,2022-11-01,,58315.9,44.0,2.7,7.6,4,No
+EMP-1866,Guadalajara,Marketing,Junior,25.0,2.0,2.0,2024-11-01,Presencial,20570.49,46.0,3.8,7.2,4,Sí
+EMP-2089,Merida,Operaciones,Junior,26.0,,1.0,2025-11-01,Remoto,16315.71,42.0,3.0,7.0,2,No
+EMP-1425,Ciudad de México,Tecnología,Semi-Senior,28.0,2.6,0.7,2026-02-19,Presencial,43503.8,43.0,3.6,7.0,3,No
+EMP-1351,Monterrey,Recursos Humanos,Semi-Senior,28.0,3.6,0.2,2026-08-20,Presencial,26577.3,39.0,3.4,7.4,1,No
+EMP-1228,Monterrey,Recursos Humanos,Senior,35.0,9.7,3.4,2023-06-09,Presencial,46781.95,44.0,2.4,5.4,1,No
+EMP-1765,Ciudad de México,Operaciones,Junior,25.0,0.5,0.5,2026-05-03,Presencial,20043.72,40.0,3.4,5.4,2,No
+EMP-1824,Monterrey,Tecnología,Junior,27.0,2.5,0.7,2026-02-19,Remoto,23233.74,36.0,3.1,9.2,2,No
+EMP-2016,Puebla,Ventas,Semi-Senior,29.0,4.5,3.3,2023-07-15,,32274.67,44.0,3.3,8.5,3,No
+EMP-1429,Monterrey,tecnología,Semi-Senior,28.0,4.7,0.5,2026-05-03,Remoto,38836.36,38.0,3.4,6.5,1,No
+EMP-1067,Ciudad de México,,Semi-Senior,23.0,4.6,4.2,2022-08-20,Presencial,36222.69,47.0,3.3,6.6,1,No
+EMP-1068,Querétaro,Operaciones,Junior,23.0,1.2,1.2,2025-08-20,Híbrido,18698.75,49.0,3.2,6.2,6,No
+EMP-1625, Guadalajara,Finanzas,Junior,24.0,0.8,0.8,2026-01-13,Híbrido,,37.0,4.0,7.3,3,No
+EMP-1212,Guadalajara,Tecnología,Junior,29.0,1.0,1.0,2025-11-01,Remoto,25566.55,,3.1,9.3,9,No
+EMP-1013,Querétaro,Tecnología,Semi-Senior,31.0,6.2,2.4,2024-06-08,Híbrido,,32.0,3.3,7.9,2,No
+EMP-2110,Ciudad de México,Ventas,Junior,25.0,1.9,1.9,2024-12-08,Remoto,25027.08,48.0,3.7,7.9,4,No
+EMP-1725,Guadalajara,Marketing,Senior,35.0,58.0,1.5,2025-05-03,Remoto,44286.19,39.0,2.9,9.0,2,No
+EMP-1300,Ciudad de México,Atención al Cliente,Senior,25.0,5.2,1.9,2024-12-08,Presencial,31426.12,39.0,,4.6,2,No
+EMP-1591,Ciudad de México,Tecnología,Junior,26.0,1.3,1.2,2025-08-20,Híbrido,31810.4,47.0,4.2,7.9,5,No
+EMP-1809,Monterrey,Tecnología,Semi-Senior,29.0,2.8,2.8,2024-01-14,Híbrido,40875.82,39.0,3.6,7.6,3,No
+EMP-2112,Ciudad de México,Atención al Cliente,Junior,23.0,2.3,0.6,2026-03-27,Remoto,16915.66,32.0,3.5,6.4,2,No
+EMP-1480,MTY,Finanzas,Junior,23.0,2.5,1.5,2025-05-03,Híbrido,24799.51,44.0,2.8,14.2,2,No
+EMP-2099,Querétaro,Tecnología,Junior,,1.8,1.8,2025-01-13,Remoto,27888.76,39.0,3.7,9.6,5,No
+EMP-2176,Monterrey,Ventas,Semi-Senior,28.0,4.2,1.0,2025-11-01,Híbrido,37732.55,50.0,3.3,,3,No
+EMP-2005,Querétaro,Marketing,Senior,33.0,,1.4,2025-06-08,Híbrido,42462.39,45.0,3.7,8.3,1,No
+EMP-1987,,Atención al Cliente,Junior,21.0,0.7,0.7,2026-02-19,Presencial,15699.8,35.0,3.4,5.4,2,No
+EMP-1550,Querétaro,Tecnología,Gerente,29.0,11.2,7.8,2019-01-14,Híbrido,84698.25,40.0,,6.8,3,No
+EMP-2158,Puebla,Tecnología,Semi-Senior,29.0,6.6,1.7,2025-02-19,Remoto,38052.14,35.0,3.4,8.6,3,No
+EMP-1383,Guadalajara,Operaciones,Director,43.0,19.3,0.4,2026-06-08,Presencial,85376.78,41.0,3.9,5.7,5,No
+EMP-1744,Monterrey,Finanzas,Semi-Senior,30.0,6.9,5.0,2021-11-01,Híbrido,42580.44,37.0,3.6,8.2,2,No
+EMP-1618,Ciudad de México,Marketing,Semi-Senior,26.0,6.9,1.9,2024-12-08,Presencial,38527.02,48.0,4.0,5.9,2,No
+EMP-1274,Puebla,ventas,Junior,24.0,0.5,0.5,2026-05-03,Híbrido,,46.0,3.0,7.9,2,No
+EMP-1414,Guadalajara,Ventas,Junior,,1.7,1.7,2025-02-19,Remoto,21582.69,42.0,3.4,5.9,0,No
+EMP-1363,Monterrey,Marketing,Senior,32.0,8.8,2.5,2024-05-02,Presencial,,47.0,3.2,7.5,3,No
+EMP-1238,Ciudad de México,Finanzas,Senior,37.0,13.4,6.3,2020-07-14,Híbrido,79118.71,32.0,3.8,7.9,4,No
+EMP-1465,Mérida,RRHH,Semi-Senior,32.0,4.8,1.5,2025-05-03,Remoto,22020.54,41.0,3.1,7.1,3,No
+EMP-1003,Querétaro,Tecnología,Semi-Senior,26.0,2.0,2.0,2024-11-01,Remoto,,40.0,2.6,,1,No
+EMP-1007,Ciudad de México,Finanzas,Semi-Senior,26.0,3.4,3.4,2023-06-09,Híbrido,35978.66,38.0,3.5,7.2,3,Sí
+EMP-1466,Monterrey,Atención al Cliente,Semi-Senior,30.0,5.6,4.2,2022-08-20,Presencial,29804.85,46.0,3.2,,1,No
+EMP-1312,Ciudad de México,Finanzas,Semi-Senior,24.0,2.6,2.6,2024-03-27,Híbrido,,,3.2,6.9,1,No
+EMP-2159,Puebla,Operaciones,Junior,21.0,2.2,2.2,2024-08-20,Presencial,18158.87,50.0,,5.8,1,No
+EMP-1781,Guadalajara,Tecnología,Junior,25.0,0.0,0.1,2026-09-26,Presencial,29137.43,49.0,3.3,6.8,2,No
+EMP-1528,Ciudad de México,Recursos Humanos,Director,47.0,25.5,1.3,2025-07-15,Híbrido,113145.01,38.0,,8.6,3,No
+EMP-2095,Ciudad de México,Tecnología,Senior,38.0,12.5,0.7,2026-02-19,Remoto,69827.88,47.0,3.1,9.8,4,No
+EMP-1921,Puebla,Marketing,Semi-Senior,30.0,5.2,5.2,2021-08-20,Remoto,27392.02,39.0,3.8,7.5,2,Sí
+EMP-1216,Ciudad de México,Recursos Humanos,Junior,22.0,0.2,0.2,2026-08-20,Presencial,20495.5,45.0,3.3,6.8,4,No
+EMP-1424,Monterrey,Recursos Humanos,Junior,21.0,0.9,0.9,2025-12-08,Híbrido,23872.5,41.0,3.5,8.6,1,No
+EMP-1028,Monterrey,Ventas,Gerente,35.0,11.7,0.1,2026-09-26,Híbrido,77381.17,44.0,3.6,7.5,2,No
+EMP-2196,Puebla,Ventas,Senior,31.0,5.3,0.5,2026-05-03,Híbrido,44145.33,43.0,2.7,7.0,3,No
+EMP-2039,Ciudad de México,Tecnología,Gerente,34.0,10.2,1.8,2025-01-13,Híbrido,,41.0,3.0,8.0,3,No
+EMP-2078,Guadalajara,Operaciones,Semi-Senior,,3.6,1.3,2025-07-15,Híbrido,32565.76,49.0,4.4,7.8,4,No
+EMP-1835,Monterrey,Finanzas,Semi-Senior,27.0,3.5,1.5,2025-05-03,Híbrido,48178.39,41.0,3.8,8.3,4,No
+EMP-2058,Monterrey,Operaciones,Senior,28.0,6.0,6.0,2020-11-01,Presencial,42550.54,41.0,2.7,6.1,2,Sí
+EMP-1917,Ciudad de México,Operaciones,Semi-Senior,24.0,2.3,2.3,2024-07-14,Presencial,28743.74,38.0,4.2,5.7,4,No
+EMP-1784,Monterrey,Operaciones,Junior,23.0,,1.7,2025-02-19,Presencial,16641.58,42.0,,4.9,1,No
+EMP-1571,Monterrey,Operaciones,Semi-Senior,28.0,2.7,2.7,2024-02-19,Presencial,34679.98,42.0,4.0,7.1,2,No
+EMP-1355,Ciudad de México,Ventas,Gerente,34.0,13.4,0.2,2026-08-20,Híbrido,76604.59,51.0,3.5,5.9,1,Sí
+EMP-1142,,Operaciones,Senior,29.0,5.7,1.8,2025-01-13,Presencial,40050.94,45.0,3.3,6.5,2,No
+EMP-1737,Monterrey,Ventas,Senior,30.0,8.5,3.0,2023-11-02,Híbrido,55600.42,49.0,3.3,7.3,3,No
+EMP-1257,Mérida,Finanzas,Senior,28.0,6.6,3.1,2023-09-26,Presencial,,34.0,3.4,6.1,4,No
+EMP-1292,Ciudad de México,Ventas,Semi-Senior,28.0,2.4,0.4,2026-06-08,Presencial,39238.62,45.0,2.7,,3,Sí
+EMP-1026,Querétaro,Finanzas,Gerente,40.0,17.1,7.3,2019-07-15,Presencial,73381.57,39.0,3.8,,0,No
+EMP-1337,Puebla,Tecnología,Director,42.0,19.2,2.1,2024-09-25,Híbrido,110058.36,38.0,3.3,7.7,3,No
+EMP-1443,Monterrey,Operaciones,Gerente,36.0,12.3,0.4,2026-06-08,Híbrido,76611.73,38.0,2.9,6.8,2,Sí
+EMP-1048,Monterrey,Tecnología,Junior,22.0,1.1,0.2,2026-08-20,Híbrido,26103.55,41.0,2.4,6.7,4,No
+EMP-1319,Ciudad de México,Ventas,Senior,33.0,7.0,0.1,2026-09-26,Remoto,,46.0,3.2,7.3,3,Sí
+EMP-1107,,Finanzas,Senior,26.0,7.5,7.5,2019-05-03,Remoto,62015.57,32.0,3.3,6.3,1,No
+EMP-1858,Monterrey,Ventas,Junior,26.0,2.8,1.5,2025-05-03,Híbrido,25937.48,45.0,3.3,8.9,3,Sí
+EMP-1056,Puebla,Operaciones,Junior,,0.2,0.2,2026-08-20,Híbrido,13723.48,45.0,2.6,5.9,1,Sí
+EMP-1573,Monterrey,Atención al Cliente,Senior,29.0,7.5,5.4,2021-06-08,Remoto,38072.66,40.0,3.2,8.1,1,No
+EMP-1214,Ciudad de México,Tecnología,Senior,28.0,7.0,4.9,2021-12-08,,65512.73,,3.3,7.8,0,No
+EMP-1121,Querétaro,Ventas,Senior,32.0,,2.2,2024-08-20,Remoto,47962.95,110.0,,7.5,4,No
+EMP-1856, Ciudad de México ,,Junior,26.0,1.9,0.6,2026-03-27,Remoto,25750.66,40.0,3.3,6.7,5,Sí
+EMP-2064,Monterrey,Operaciones,Semi-Senior,24.0,2.9,0.3,2026-07-15,Híbrido,29610.84,46.0,3.0,6.3,2,Sí
+EMP-1908,Monterrey,Atención al Cliente,Junior,25.0,2.1,2.1,2024-09-25,Presencial,17406.84,45.0,3.5,7.3,2,No
+EMP-1073,Ciudad de México,Marketing,Gerente,37.0,16.8,2.2,2024-08-20,Híbrido,80943.4,49.0,2.8,6.5,2,No
+EMP-1411,,Atención al Cliente,Junior,25.0,2.5,1.0,2025-11-01,Presencial,18807.92,44.0,3.0,5.6,0,No
+EMP-2129,Monterrey,Finanzas,Gerente,41.0,14.9,3.0,2023-11-02,Presencial,76216.85,43.0,3.4,5.8,1,No
+EMP-1799,Guadalajara,Tecnología,Junior,25.0,2.6,2.2,2024-08-20,Remoto,24391.79,39.0,3.3,8.8,1,No
+EMP-1539,Monterrey,Ventas,Gerente,41.0,14.2,3.4,2023-06-09,Híbrido,79595.87,41.0,1.9,7.9,2,No
+EMP-1546,Monterrey,Operaciones,Junior,21.0,0.2,0.2,2026-08-20,Presencial,20446.14,48.0,3.7,6.2,4,No
+EMP-2133,Ciudad de México,Finanzas,Semi-Senior,35.0,6.6,0.4,2026-06-08,Presencial,43462.06,36.0,2.9,,1,No
+EMP-1460,Ciudad de México,Operaciones,Junior,24.0,2.1,2.1,2024-09-25,Presencial,18465.73,39.0,4.2,5.6,3,No
+EMP-1590,Ciudad de México,Operaciones,Gerente,45.0,19.0,0.5,2026-05-03,Presencial,70891.36,44.0,3.2,7.0,0,No
+EMP-1600,Ciudad de México,,Gerente,41.0,18.3,4.3,2022-07-15,Híbrido,103603.28,32.0,2.6,8.9,5,No
+EMP-1487,Ciudad de México,Recursos Humanos,Semi-Senior,25.0,2.1,2.1,2024-09-25,Híbrido,33407.59,37.0,3.6,6.8,2,No
+EMP-1537,Puebla,Operaciones,Senior,32.0,9.9,1.6,2025-03-27,Presencial,38614.22,53.0,3.3,5.2,0,Sí
+EMP-1326,Querétaro,Ventas,Semi-Senior,26.0,4.3,4.3,2022-07-15,Presencial,34843.56,50.0,3.3,6.8,0,No
+EMP-1723,Ciudad de México,Finanzas,Junior,28.0,2.0,2.0,2024-11-01,,34648.71,35.0,,7.3,2,No
+EMP-1993,Ciudad de México,Finanzas,Gerente,34.0,13.0,2.4,2024-06-08,Híbrido,85710.19,48.0,3.2,,2,No
+EMP-1317,Monterrey,Finanzas,Senior,38.0,10.9,0.1,2026-09-26,Presencial,,50.0,2.2,5.1,1,No
+EMP-2063,Querétaro,Atención al Cliente,Senior,31.0,5.1,3.6,2023-03-28,Híbrido,30740.98,43.0,3.7,7.7,4,No
+EMP-1890,Ciudad de México,Ventas,Junior,23.0,2.9,2.9,2023-12-08,Híbrido,,42.0,3.7,7.4,1,No
+EMP-1696,Guadalajara,Marketing,Senior,29.0,6.5,0.4,2026-06-08,Remoto,45087.88,,2.7,7.3,1,No
+EMP-2080,Mérida,,Semi-Senior,25.0,3.8,3.8,2023-01-14,Presencial,37588.03,47.0,3.1,7.9,2,No
+EMP-2109,guadalajara,Tecnología,Senior,31.0,7.3,0.3,2026-07-15,Híbrido,55469.13,39.0,3.1,8.5,2,No
+EMP-2139,Monterrey,Tecnología,Senior,36.0,8.0,2.1,2024-09-25,Remoto,67945.7,41.0,3.5,10.0,0,No
+EMP-1584,Monterrey,Finanzas,Senior,32.0,9.6,2.9,2023-12-08,Híbrido,58556.89,47.0,3.3,7.9,2,No
+EMP-1061,Monterrey,Ventas,Director,38.0,17.7,0.3,2026-07-15,Presencial,108060.28,47.0,3.9,5.7,3,No
+EMP-1434,Ciudad de México,Marketing,Junior,27.0,2.8,2.8,2024-01-14,Remoto,23371.51,43.0,3.0,7.0,0,No
+EMP-2125,Guadalajara,Atención al Cliente,Junior,22.0,1.0,1.0,2025-11-01,Presencial,13113.02,36.0,3.9,4.3,1,Sí
+EMP-1093,Querétaro,Operaciones,Senior,33.0,6.3,1.5,2025-05-03,Presencial,41487.93,42.0,3.0,7.2,3,No
+EMP-1923,Puebla,Recursos Humanos,Senior,36.0,9.0,3.8,2023-01-14,Presencial,36603.72,36.0,2.2,5.7,0,No
+EMP-2051,Puebla,Tecnología,Semi-Senior,31.0,4.4,3.9,2022-12-08,Presencial,36969.27,44.0,3.0,8.3,0,No
+EMP-1352,Puebla,Finanzas,Senior,,12.1,3.1,2023-09-26,Presencial,50137.24,35.0,3.1,6.4,3,No
+EMP-2003,Puebla,Operaciones,Director,51.0,25.2,0.9,2025-12-08,Presencial,96387.64,41.0,4.4,,2,No
+EMP-1281,Puebla,Marketing,Junior,25.0,2.9,2.9,2023-12-08,Presencial,950.0,41.0,4.0,5.1,1,Sí
+EMP-1483,Monterrey,Finanzas,Junior,24.0,0.0,0.1,2026-09-26,Híbrido,23608.72,40.0,3.2,,5,No
+EMP-1882,Guadalajara,Tecnología,Junior,26.0,2.1,0.7,2026-02-19,Remoto,30535.2,33.0,3.8,9.4,3,No
+EMP-1360,Guadalajara,Atención al Cliente,Junior,27.0,2.0,2.0,2024-11-01,Remoto,17913.26,44.0,2.3,7.3,0,No
+EMP-2113,Ciudad de México,Operaciones,Director,39.0,16.2,1.4,2025-06-08,Híbrido,102577.66,52.0,2.7,6.0,3,Sí
+EMP-1585,Guadalajara,Finanzas,Semi-Senior,28.0,2.9,2.9,2023-12-08,Híbrido,38756.39,,3.4,7.4,1,No
+EMP-1895,Guadalajara,Ventas,Gerente,30.0,9.8,3.5,2023-05-03,Presencial,67248.86,44.0,3.5,6.1,3,No
+EMP-1562,Ciudad de México,Atención al Cliente,Semi-Senior,29.0,4.6,4.6,2022-03-27,Presencial,24637.92,37.0,3.6,5.1,2,No
+EMP-1124,Ciudad de México,Tecnología,Semi-Senior,29.0,4.4,0.6,2026-03-27,Remoto,54595.66,40.0,3.4,8.5,1,No
+EMP-1530,Puebla,Finanzas,Semi-Senior,27.0,2.4,0.8,2026-01-13,Presencial,29251.96,46.0,3.1,5.6,3,No
+EMP-1859,Guadalajara,Finanzas,Semi-Senior,29.0,4.0,3.6,2023-03-28,Híbrido,32931.09,41.0,3.2,7.1,3,Sí
+EMP-1183,Puebla,Recursos Humanos,Semi-Senior,31.0,5.8,0.1,2026-09-26,Híbrido,25802.37,37.0,3.9,7.5,2,No
+EMP-1900,Ciudad de México,Ventas,Senior,37.0,10.2,5.5,2021-05-03,Híbrido,51442.0,38.0,3.0,7.9,0,No
+EMP-1771,,Tecnología,Senior,31.0,7.6,3.3,2023-07-15,Remoto,65486.67,35.0,3.3,8.5,5,No
+EMP-1111,Ciudad de México,Tecnología,Junior,27.0,2.3,2.3,2024-07-14,Híbrido,34585.03,37.0,4.5,9.2,3,No
+EMP-1371,Ciudad de México,Operaciones,Junior,32.0,2.4,2.4,2024-06-08,Híbrido,19716.84,37.0,3.0,5.7,2,No
+EMP-1459,Ciudad de México,Ventas,Junior,27.0,1.5,1.5,2025-05-03,Híbrido,24285.46,43.0,3.3,8.9,6,No
+EMP-1240,Ciudad de México,Finanzas,Senior,24.0,5.6,0.8,2026-01-13,Remoto,58457.67,41.0,3.8,6.5,0,No
+EMP-1756,Querétaro,Recursos Humanos,Senior,32.0,5.6,5.6,2021-03-27,Híbrido,43874.46,36.0,3.1,7.7,3,No
+EMP-1672,,Tecnología,Semi-Senior,26.0,4.1,3.0,2023-11-02,Remoto,45383.15,44.0,3.2,8.5,4,No
+EMP-1632,Puebla,Finanzas,Semi-Senior,27.0,6.0,0.4,2026-06-08,Híbrido,35211.98,45.0,3.4,9.6,1,No
+EMP-1205,Guadalajara,Finanzas,Junior,21.0,1.4,0.6,2026-03-27,Híbrido,27430.57,43.0,3.9,8.3,3,No
+EMP-1568,Monterrey,Operaciones,Semi-Senior,28.0,6.8,6.8,2020-01-14,Híbrido,29593.67,55.0,3.1,3.8,4,Sí
+EMP-1865,Monterrey,Tecnología,Senior,29.0,10.4,2.0,2024-11-01,Híbrido,62848.78,32.0,2.9,,4,Sí
+EMP-1262,Mérida,Finanzas,Gerente,36.0,13.8,4.3,2022-07-15,Remoto,1200.0,46.0,,9.1,2,No
+EMP-1843,Ciudad de México,Operaciones,Semi-Senior,27.0,6.3,6.3,2020-07-14,Remoto,30453.47,40.0,3.0,7.9,7,No
+EMP-1873,Guadalajara,Tecnología,Senior,34.0,10.8,1.2,2025-08-20,Híbrido,71118.03,40.0,3.3,8.6,8,No
+EMP-1494,Ciudad de México,Tecnología,Senior,33.0,12.5,0.4,2026-06-08,Híbrido,63249.54,,3.2,9.4,2,No
+EMP-1340,Ciudad de México,Operaciones,Junior,23.0,0.5,0.5,2026-05-03,Presencial,16214.44,49.0,3.9,3.9,2,No
+EMP-1712,Guadalajara,Atención al Cliente,Junior,21.0,0.3,0.3,2026-07-15,Presencial,15527.79,,3.1,6.3,3,No
+EMP-1589,Ciudad de Mexico,Tecnología,Senior,39.0,12.5,1.4,2025-06-08,Híbrido,,40.0,3.1,7.2,2,Sí
+EMP-1721,Mérida,Finanzas,Junior,21.0,0.9,0.9,2025-12-08,Híbrido,22259.89,43.0,,8.4,4,No
+EMP-1184,Puebla,Ventas,Semi-Senior,28.0,5.6,1.2,2025-08-20,Remoto,29840.02,44.0,3.2,8.0,1,No
+EMP-1138,Guadalajara,Finanzas,Junior,24.0,1.2,1.2,2025-08-20,Híbrido,22816.58,45.0,3.8,8.3,2,No
+EMP-2199,Queretaro,Finanzas,Semi-Senior,27.0,2.2,1.8,2025-01-13,Híbrido,39960.95,37.0,4.5,,5,No
+EMP-1754,Monterrey,Marketing,Semi-Senior,28.0,6.2,2.3,2024-07-14,Híbrido,34248.56,43.0,3.3,8.3,2,No
+EMP-1766,Guadalajara,Operaciones,Semi-Senior,28.0,5.7,1.1,2025-09-26,Presencial,31860.52,45.0,3.6,7.8,3,No
+EMP-1081,Puebla,Finanzas,Junior,22.0,1.5,1.5,2025-05-03,Presencial,22189.03,41.0,,6.3,2,No
+EMP-1536,Merida,Atención al Cliente,Junior,24.0,0.1,0.1,2026-09-26,Presencial,12331.51,40.0,3.2,6.3,2,No
+EMP-1850,Guadalajara,Tecnología,Senior,35.0,9.1,1.5,2025-05-03,Remoto,59336.08,40.0,3.7,8.1,4,No
+EMP-1814,Puebla,Tecnología,Senior,29.0,9.0,4.7,2022-02-19,Remoto,63111.17,44.0,3.7,8.8,0,Sí
+EMP-1030,Ciudad de México,Ventas,Gerente,31.0,9.0,0.8,2026-01-13,Híbrido,74768.13,42.0,2.6,7.7,2,No
+EMP-2009,Ciudad de México,Ventas,Junior,25.0,0.4,0.4,2026-06-08,Híbrido,22801.1,34.0,3.1,7.5,4,No
+EMP-1472,Mérida,Atención al Cliente,Gerente,38.0,11.7,7.7,2019-02-19,Híbrido,37897.82,43.0,3.1,7.1,1,No
+EMP-1975,Ciudad de México,Ventas,Senior,32.0,9.2,7.1,2019-09-26,Remoto,,51.0,3.8,7.3,5,No
+EMP-1166,Querétaro,Tecnología,Junior,29.0,0.0,0.1,2026-09-26,Remoto,30335.19,39.0,3.7,8.0,3,No
+EMP-1249,Mérida,Recursos Humanos,Semi-Senior,24.0,2.0,2.0,2024-11-01,Híbrido,28238.59,41.0,3.4,9.5,4,No
+EMP-1308,Monterrey,Operaciones,Junior,27.0,0.5,0.5,2026-05-03,Presencial,16866.94,42.0,3.0,5.9,4,No
+EMP-1482,Guadalajara,RR.HH.,Senior,29.0,5.2,0.9,2025-12-08,Remoto,41269.84,41.0,3.1,10.0,6,No
+EMP-1817,Guadalajara,Ventas,Junior,23.0,1.9,1.9,2024-12-08,Presencial,,43.0,2.7,7.4,4,No
+EMP-1514,Puebla,Operaciones,Gerente,35.0,11.7,11.4,2015-06-09,Presencial,60309.93,47.0,3.8,6.2,5,No
+EMP-1347,Guadalajara,Marketing,Semi-Senior,28.0,5.5,1.3,2025-07-15,Híbrido,31358.73,32.0,,6.0,1,No
+EMP-1335,Ciudad de México,Ventas,Gerente,,15.3,3.7,2023-02-19,Presencial,81364.28,46.0,3.2,7.6,2,No
+EMP-1286,Ciudad de México,Ventas,Junior,26.0,1.3,1.0,2025-11-01,Híbrido,20318.86,-10.0,2.0,5.7,1,No
+EMP-2183,GDL,Atención al Cliente,Semi-Senior,33.0,6.7,2.2,2024-08-20,Presencial,24837.59,41.0,3.7,6.2,2,No
+EMP-1098,Monterrey ,Tecnología,Gerente,38.0,14.8,4.6,2022-03-27,Remoto,89222.18,32.0,3.5,8.5,8,No
+EMP-1524,Puebla,Tecnología,Junior,23.0,1.6,1.6,2025-03-27,Híbrido,20578.26,43.0,2.9,7.0,3,Sí
+EMP-2073,Ciudad de México,Operaciones,Semi-Senior,31.0,6.8,3.2,2023-08-21,Presencial,31450.0,45.0,3.3,4.4,3,No
+EMP-2069,Monterrey,Ventas,Senior,,5.9,0.3,2026-07-15,Híbrido,43419.92,43.0,3.1,6.6,1,No
+EMP-2001,Ciudad de México,Recursos Humanos,Junior,29.0,0.8,0.8,2026-01-13,Híbrido,25165.38,49.0,3.4,7.4,3,No
+EMP-2132,Monterrey,Tecnología,Senior,35.0,7.7,3.1,2023-09-26,Híbrido,70990.77,46.0,3.6,7.9,2,No
+EMP-1662,Mérida,Finanzas,Junior,23.0,1.9,0.3,2026-07-15,Presencial,22794.59,36.0,3.0,6.2,4,No
+EMP-1188,Guadalajara,Tecnología,Senior,30.0,6.7,0.1,2026-09-26,Remoto,55738.28,43.0,2.9,7.0,2,No
+EMP-1810,Ciudad de México,Operaciones,Semi-Senior,26.0,5.2,5.2,2021-08-20,Presencial,40157.84,50.0,3.3,,4,Sí
+EMP-1935,Ciudad de México,Finanzas,Gerente,39.0,13.2,7.2,2019-08-21,Presencial,86828.43,40.0,2.6,5.3,4,No
+EMP-1606,Monterrey,Marketing,Senior,38.0,13.8,0.2,2026-08-20,Remoto,50670.91,45.0,3.5,7.4,5,No
+EMP-2121,Puebla,Atención al Cliente,Junior,23.0,1.9,0.1,2026-09-26,Híbrido,15976.96,40.0,3.5,6.7,4,No
+EMP-1303,Guadalajara,Tecnología,Junior,27.0,2.9,2.9,2023-12-08,Remoto,31014.68,41.0,3.2,8.7,4,No
+EMP-2002,Guadalajara,Tecnología,Junior,26.0,2.4,2.4,2024-06-08,Híbrido,26608.6,44.0,3.0,7.5,4,Sí
+EMP-1389,Querétaro,Operaciones,Gerente,31.0,10.6,0.1,2026-09-26,Presencial,71809.01,47.0,3.9,7.3,3,No
+EMP-1236,Querétaro,Tecnología,Senior,34.0,7.9,2.0,2024-11-01,Híbrido,58164.67,41.0,,,2,No
+EMP-1869,Puebla,Tecnología,Senior,35.0,12.3,0.2,2026-08-20,Remoto,56618.4,,3.6,,6,No
+EMP-1760,Querétaro,Marketing,Junior,23.0,1.1,1.1,2025-09-26,Híbrido,20206.38,44.0,3.4,7.0,2,No
+EMP-1306,Mérida,Ventas,Senior,30.0,5.9,1.8,2025-01-13,Remoto,47441.48,56.0,3.6,7.1,1,No
+EMP-1902,Ciudad de México,,Director,49.0,22.6,0.5,2026-05-03,Presencial,90506.74,46.0,2.7,4.6,4,Sí
+EMP-1986,Monterrey,Recursos Humanos,Gerente,43.0,16.8,5.6,2021-03-27,Híbrido,65250.07,49.0,3.6,5.3,3,No
+EMP-1250,Puebla,Finanzas,Semi-Senior,,3.0,2.9,2023-12-08,Presencial,36573.93,32.0,3.5,6.3,4,No
+EMP-1812,Querétaro,Tecnología,Senior,33.0,10.2,2.4,2024-06-08,Remoto,62683.83,49.0,3.0,8.5,0,No
+EMP-1072,Ciudad de México,Atención al Cliente,Gerente,41.0,17.1,4.6,2022-03-27,Presencial,52888.69,39.0,2.9,5.7,5,No
+EMP-1095,Querétaro,Marketing,Semi-Senior,,,0.3,2026-07-15,Presencial,27163.63,38.0,3.1,5.3,1,No
+EMP-1583,Monterrey,Operaciones,Senior,31.0,6.9,4.5,2022-05-03,,41408.76,45.0,4.0,6.6,2,No
+EMP-1034,Mérida,Tecnología,Junior,29.0,2.6,1.1,2025-09-26,Remoto,,,3.5,8.2,4,No
+EMP-2020,Ciudad de México,Tecnología,Junior,28.0,0.3,0.3,2026-07-15,Híbrido,32591.99,35.0,3.0,9.0,3,No
+EMP-1449,Monterrey,Marketing,Semi-Senior,29.0,3.3,0.2,2026-08-20,Presencial,30927.4,45.0,3.7,7.9,3,No
+EMP-1446,Mérida,Marketing,Semi-Senior,32.0,5.0,5.0,2021-11-01,Presencial,25584.17,39.0,2.6,7.1,1,No
+EMP-2071,Ciudad de México,Tecnología,Junior,23.0,2.0,2.0,2024-11-01,Híbrido,31296.17,49.0,2.7,7.7,4,No
+EMP-2046,Guadalajara,Operaciones,Senior,28.0,7.4,6.8,2020-01-14,Presencial,42512.0,48.0,3.3,5.3,3,No
+EMP-1746,Puebla,Operaciones,Semi-Senior,30.0,3.3,3.2,2023-08-21,Híbrido,25701.22,47.0,3.3,7.1,3,No
+EMP-1078,Ciudad de México,Recursos Humanos,Senior,38.0,11.5,2.3,2024-07-14,Híbrido,57604.56,40.0,3.6,8.8,2,No
+EMP-1085,Ciudad de México,Ventas,Semi-Senior,28.0,4.2,4.2,2022-08-20,Remoto,43447.81,46.0,3.3,,3,No
+EMP-1576,Mérida,Ventas,Junior,24.0,0.3,0.3,2026-07-15,Presencial,15671.78,44.0,3.1,7.6,5,No
+EMP-1083,Monterrey,Operaciones,Gerente,32.0,12.1,0.1,2026-09-26,Remoto,63940.83,47.0,3.6,6.8,1,No
+EMP-1458,Monterrey,Ventas,Junior,29.0,2.1,2.1,2024-09-25,Híbrido,23219.89,45.0,3.1,7.4,1,No
+EMP-1789,Monterrey,,Senior,36.0,8.9,3.0,2023-11-02,Presencial,47123.47,51.0,4.1,5.4,3,No
+EMP-1437,Ciudad de México,Ventas,Director,43.0,14.9,0.3,2026-07-15,Híbrido,143257.27,39.0,3.6,9.4,3,No
+EMP-1627,Monterrey,Tecnología,Gerente,33.0,9.2,9.2,2017-08-20,Remoto,103336.91,40.0,2.5,8.2,1,No
+EMP-1152,Ciudad de México,Operaciones,Junior,29.0,2.3,2.3,2024-07-14,Híbrido,20622.95,48.0,2.7,6.6,3,No
+EMP-1405,Monterrey,Tecnología,Semi-Senior,27.0,5.8,1.6,2025-03-27,Remoto,890000.0,43.0,2.5,9.7,1,No
+EMP-2082,Ciudad de México,Ventas,Semi-Senior,30.0,4.0,2.9,2023-12-08,Híbrido,32516.48,43.0,3.7,8.0,2,Sí
+EMP-2103,Puebla,Operaciones,Director,50.0,26.4,6.0,2020-11-01,Híbrido,77379.61,,3.4,5.8,3,No
+EMP-1763,Ciudad de México,Atención al Cliente,Semi-Senior,25.0,2.7,0.7,2026-02-19,Presencial,26439.37,35.0,4.2,6.0,2,No
+EMP-1105,Puebla,Finanzas,Junior,30.0,1.6,0.6,2026-03-27,Híbrido,25065.23,42.0,3.4,9.3,4,No
+EMP-1574,Guadalajara,Recursos Humanos,Senior,37.0,11.9,3.7,2023-02-19,Híbrido,,41.0,3.6,6.4,4,No
+EMP-1644,Monterrey,Finanzas,Semi-Senior,28.0,6.2,1.4,2025-06-08,Presencial,34582.11,35.0,3.5,7.9,3,No
+EMP-1063,Querétaro,Ventas,Senior,35.0,8.8,5.2,2021-08-20,Remoto,48041.92,45.0,3.0,6.1,1,No
+EMP-1282,Monterrey,Tecnología,Senior,37.0,11.2,2.7,2024-02-19,Híbrido,58753.49,38.0,,7.6,4,No
+EMP-1705,Ciudad de México,Marketing,Junior,24.0,2.0,1.8,2025-01-13,Remoto,26163.26,42.0,3.3,9.6,1,No
+EMP-1239,Guadalajara,Tecnología,Gerente,43.0,19.2,8.0,2018-11-01,Remoto,85323.05,39.0,2.8,7.3,4,No
+EMP-1224,Monterrey,Tecnología,Gerente,44.0,16.0,2.4,2024-06-08,Remoto,104373.26,39.0,3.7,9.2,2,No
+EMP-1146,Ciudad de México,Operaciones,Semi-Senior,27.0,4.3,0.2,2026-08-20,Presencial,34459.67,44.0,3.1,4.4,2,No
+EMP-2157,Ciudad de México,atención al cliente,Junior,23.0,,0.4,2026-06-08,Presencial,18468.99,41.0,2.7,5.4,4,No
+EMP-1374,Guadalajara,atención al cliente,Semi-Senior,27.0,-1.5,0.5,2026-05-03,Presencial,23712.45,43.0,3.3,5.9,3,Sí
+EMP-1119,Puebla,Tecnología,Senior,38.0,10.5,0.8,2026-01-13,Presencial,53779.2,39.0,2.3,7.2,2,No
+EMP-1862,Monterrey,Operaciones,Semi-Senior,,3.4,1.2,2025-08-20,Presencial,31755.22,52.0,,3.3,4,Sí
+EMP-1251,Ciudad de México,Operaciones,Junior,25.0,2.5,1.8,2025-01-13,Presencial,23580.87,43.0,3.4,7.2,5,No
+EMP-2195,Ciudad de México,,Semi-Senior,29.0,,0.6,2026-03-27,Híbrido,23240.67,38.0,2.8,5.6,4,No
+EMP-1010,Guadalajara,Recursos Humanos,Semi-Senior,33.0,7.0,1.2,2025-08-20,Híbrido,32095.64,,3.0,6.4,1,No
+EMP-1450,Ciudad de México,Finanzas,Semi-Senior,21.0,2.3,2.3,2024-07-14,Híbrido,38083.89,41.0,2.8,6.7,3,No
+EMP-1940,Guadalajara,Atención al Cliente,Senior,27.0,8.4,5.4,2021-06-08,Presencial,35492.7,38.0,2.2,4.9,2,No
+EMP-1390,Querétaro,Finanzas,Director,,20.9,0.1,2026-09-26,Presencial,128758.93,33.0,3.1,7.2,0,No
+EMP-1666,Ciudad de México,Recursos Humanos,Junior,23.0,0.3,0.3,2026-07-15,Presencial,24040.34,37.0,,8.1,3,No
+EMP-1969,Guadalajara,Finanzas,Junior,21.0,0.3,0.3,2026-07-15,Híbrido,23236.44,43.0,3.8,7.1,4,No
+EMP-1558,Ciudad de México,Operaciones,Gerente,39.0,15.0,3.6,2023-03-28,Remoto,71984.46,42.0,3.1,6.9,2,No
+EMP-1461,,Finanzas,Gerente,40.0,14.4,1.7,2025-02-19,Remoto,99058.27,39.0,3.7,8.7,5,No
+EMP-2142,Monterrey,Tecnología,Senior,,13.3,2.6,2024-03-27,Presencial,,,3.7,7.8,6,No
+EMP-1145,Ciudad de México,Marketing,Junior,,2.9,2.9,2023-12-08,Presencial,26915.86,40.0,3.7,7.8,0,No
+EMP-1502,Monterrey,Operaciones,Senior,,9.5,2.2,2024-08-20,Presencial,42818.78,42.0,3.6,,2,No
+EMP-2145,Ciudad de México,Recursos Humanos,Gerente,45.0,19.8,1.6,2025-03-27,Presencial,76484.84,41.0,3.0,6.1,0,No
+EMP-1540,Ciudad de México,Ventas,Junior,23.0,0.2,0.2,2026-08-20,Híbrido,19666.9,48.0,2.9,7.4,3,No
+EMP-1178,Monterrey,Operaciones,Semi-Senior,33.0,4.1,4.1,2022-09-26,Híbrido,,43.0,3.4,6.2,1,No
+EMP-2197,Mérida,Tecnología,Junior,21.0,2.0,0.5,2026-05-03,Presencial,26238.47,39.0,3.2,6.3,3,No
+EMP-1997,Puebla,Operaciones,Senior,26.0,6.6,1.3,2025-07-15,,44341.17,48.0,3.8,5.9,3,No
+EMP-1622,Ciudad de México,Tecnología,Semi-Senior,28.0,2.9,2.5,2024-05-02,Presencial,47280.2,47.0,3.7,5.7,1,No
+EMP-1650,Monterrey,Finanzas,Junior,26.0,0.7,0.7,2026-02-19,Híbrido,24016.54,39.0,3.1,7.3,4,No
+EMP-1008,Puebla,Operaciones,Junior,25.0,0.1,0.1,2026-09-26,Presencial,15003.01,48.0,3.3,5.4,1,No
+EMP-1594,Monterrey,Finanzas,Semi-Senior,29.0,6.5,0.1,2026-09-26,Presencial,45480.9,34.0,3.3,5.8,2,No
+EMP-1907,Querétaro,Atención al Cliente,Semi-Senior,23.0,2.2,2.2,2024-08-20,Presencial,18839.08,42.0,3.5,7.0,5,No
+EMP-1358,Guadalajara,Ventas,Gerente,43.0,16.3,1.9,2024-12-08,Remoto,75747.16,40.0,3.9,7.9,4,No
+EMP-1330,Ciudad de México,Operaciones,Semi-Senior,98.0,2.2,2.2,2024-08-20,Presencial,30171.49,44.0,3.3,4.9,4,No
+EMP-2068,Ciudad de México,Finanzas,Senior,28.0,7.9,0.4,2026-06-08,Híbrido,54261.8,38.0,2.3,,1,Sí
+EMP-2190,Guadalajara,Finanzas,Junior,26.0,2.7,2.7,2024-02-19,Presencial,23605.95,44.0,3.1,7.6,3,No
+EMP-1259,Guadalajara,Tecnología,Junior,26.0,1.8,0.1,2026-09-26,Híbrido,27429.51,41.0,3.5,7.6,1,No
+EMP-1934,Monterrey,Operaciones,Junior,21.0,0.5,0.5,2026-05-03,Presencial,20811.38,44.0,,6.3,0,No
+EMP-1959,Ciudad de México,Operaciones,Senior,45.0,13.3,5.7,2021-02-19,Presencial,50043.8,49.0,,5.1,3,No
+EMP-1837,Puebla,Tecnología,Junior,21.0,0.4,0.4,2026-06-08,Presencial,25971.98,39.0,3.1,6.5,1,No
+EMP-1924,Querétaro,Ventas,Semi-Senior,34.0,6.6,2.9,2023-12-08,Presencial,39139.29,48.0,3.4,7.5,2,No
+EMP-1891,Querétaro,Marketing,Junior,21.0,0.4,0.4,2026-06-08,Híbrido,19664.52,36.0,,7.2,2,Sí
+EMP-1526,Monterrey,Tecnología,Gerente,44.0,17.1,3.0,2023-11-02,Híbrido,104872.03,37.0,,7.7,2,No
+EMP-1874,Monterrey,Atención al Cliente,Semi-Senior,25.0,3.6,0.5,2026-05-03,Presencial,,45.0,2.7,8.1,2,No
+EMP-1701,Monterrey,Operaciones,Junior,30.0,0.4,0.4,2026-06-08,Presencial,21746.48,43.0,3.2,7.7,1,No
+EMP-1804,Guadalajara,Ventas,Senior,35.0,13.0,1.4,2025-06-08,Híbrido,50626.0,49.0,2.8,7.3,2,No
+EMP-2179,Querétaro,Operaciones,Senior,,11.9,8.4,2018-06-08,Presencial,42256.36,34.0,3.5,6.1,2,No
+EMP-1441,Ciudad de México,Operaciones,Semi-Senior,29.0,3.7,2.2,2024-08-20,Híbrido,32421.04,41.0,3.1,6.5,0,No
+EMP-1532,Mérida,,Senior,39.0,13.0,3.9,2022-12-08,Presencial,49681.54,32.0,3.2,8.1,0,Sí
+EMP-1227,Mérida,Tecnología,Junior,29.0,2.3,0.5,2026-05-03,Híbrido,22857.08,45.0,,6.4,1,No
+EMP-1229,Puebla,Finanzas,Semi-Senior,24.0,2.4,2.4,2024-06-08,Remoto,34366.92,,3.6,9.3,3,No
+EMP-2081,Querétaro,Ventas,Junior,,1.5,1.5,2025-05-03,Híbrido,21211.54,45.0,3.5,8.7,0,No
+EMP-1213,Guadalajara,Ventas,Junior,25.0,1.4,1.4,2025-06-08,Híbrido,18661.4,52.0,3.0,5.9,2,Sí
+EMP-1080,Ciudad de México,Operaciones,Senior,33.0,8.5,0.5,2026-05-03,Presencial,48765.09,45.0,1.8,6.9,2,No
+EMP-1149,Ciudad de México,Recursos Humanos,Semi-Senior,25.0,2.5,1.3,2025-07-15,Híbrido,36302.24,41.0,3.1,7.4,1,Sí
+EMP-1630,Ciudad de México,Ventas,Senior,33.0,9.4,0.4,2026-06-08,Presencial,53922.25,49.0,3.8,7.0,1,No
+EMP-1755,Ciudad de México,Recursos Humanos,Semi-Senior,30.0,6.0,1.9,2024-12-08,Presencial,35304.2,41.0,2.6,5.2,1,No
+EMP-2032,Guadalajara,Tecnología,Director,48.0,20.1,1.3,2025-07-15,Híbrido,132758.81,40.0,3.2,7.3,3,No
+EMP-1134,Monterrey,Recursos Humanos,Junior,25.0,2.9,1.7,2025-02-19,Híbrido,23259.76,41.0,3.5,7.3,3,Sí
+EMP-1599,Ciudad de México,Tecnología,Junior,29.0,2.1,2.1,2024-09-25,Híbrido,35262.03,39.0,2.3,8.2,3,No
+EMP-1409,Puebla,Ventas,Semi-Senior,28.0,5.3,3.1,2023-09-26,Híbrido,24037.29,52.0,3.3,6.9,2,No
+EMP-1717,,Atención al Cliente,Senior,37.0,13.1,4.6,2022-03-27,Presencial,39347.64,43.0,2.9,5.1,2,No
+EMP-1508,Querétaro,Tecnología,Junior,28.0,0.2,0.2,2026-08-20,Híbrido,999999.0,36.0,,8.8,2,No
+EMP-1944,Querétaro,Ventas,Junior,24.0,1.6,1.6,2025-03-27,Híbrido,24959.25,42.0,2.4,8.8,0,No
+EMP-1505,Guadalajara,Operaciones,Semi-Senior,27.0,3.8,1.9,2024-12-08,Presencial,23525.93,49.0,3.8,4.9,4,No
+EMP-1719,Ciudad de México,Ventas,Junior,21.0,0.1,0.1,2026-09-26,,26359.22,,2.6,6.1,3,No
+EMP-1348,Ciudad de México,Operaciones,Junior,,2.6,2.6,2024-03-27,,19411.48,44.0,3.2,7.4,2,No
+EMP-1387,Ciudad de México,Finanzas,Gerente,36.0,13.3,3.7,2023-02-19,Híbrido,87728.79,39.0,3.0,8.9,0,No
+EMP-1001,Monterrey,Marketing,Semi-Senior,23.0,,1.0,2025-11-01,Presencial,34395.12,42.0,3.2,8.2,4,No
+EMP-1361,monterrey,Ventas,Junior,26.0,2.4,2.4,2024-06-08,Presencial,21296.83,39.0,3.4,6.8,2,Sí
+EMP-2172,Mérida,Atención al Cliente,Semi-Senior,29.0,2.6,0.6,2026-03-27,Híbrido,21411.97,44.0,4.3,6.4,2,No
+EMP-1476,Mérida,Ventas,Semi-Senior,27.0,2.7,0.8,2026-01-13,Híbrido,29549.33,51.0,3.2,8.0,1,No
+EMP-1669,Ciudad de México,Tecnología,Junior,26.0,0.4,0.2,2026-08-20,Remoto,33169.6,42.0,3.8,10.0,5,No
+EMP-1052,Querétaro,Operaciones,Gerente,30.0,9.0,9.0,2017-11-01,Híbrido,65366.46,46.0,4.4,6.4,0,No
+EMP-1173,Monterrey,Atención al Cliente,Semi-Senior,28.0,2.8,0.1,2026-09-26,Presencial,28596.26,36.0,2.6,6.7,4,No
+EMP-1451,Querétaro,Tecnología,Senior,36.0,12.5,1.6,2025-03-27,Remoto,64390.54,47.0,2.3,9.5,5,No
+EMP-1126,Monterrey,Ventas,Junior,26.0,1.6,1.6,2025-03-27,Híbrido,26012.07,37.0,2.5,8.8,4,No
+EMP-1931,Ciudad de México,Tecnología,Senior,24.0,5.5,5.5,2021-05-03,Híbrido,71363.26,43.0,3.0,9.6,1,No
+EMP-1531,Querétaro,Ventas,Semi-Senior,26.0,3.7,1.4,2025-06-08,Remoto,32070.41,41.0,2.6,8.8,4,No
+EMP-1091,Ciudad de México,Ventas,Junior,24.0,1.2,0.6,2026-03-27,Híbrido,23485.77,43.0,3.5,6.7,3,No
+EMP-2200,Ciudad de México,Finanzas,Senior,37.0,8.8,0.5,2026-05-03,Híbrido,65857.62,43.0,4.0,7.4,1,No
+EMP-1182,Ciudad de México,Ventas,Gerente,34.0,11.7,0.1,2026-09-26,Híbrido,93071.65,53.0,2.9,6.7,3,No
+EMP-1702,Ciudad de México,Tecnología,Senior,34.0,8.9,1.6,2025-03-27,Remoto,71891.4,37.0,3.3,8.7,3,No
+EMP-1415,Guadalajara,,Semi-Senior,32.0,6.2,1.0,2025-11-01,Remoto,42485.15,44.0,3.8,9.1,4,No
+EMP-1252,Monterrey,Finanzas,Semi-Senior,,3.9,2.4,2024-06-08,Presencial,36911.66,38.0,3.3,5.4,2,No
+EMP-1070,Mérida,Ventas,Semi-Senior,24.0,3.4,1.6,2025-03-27,Remoto,31334.58,47.0,4.5,6.7,1,No
+EMP-1132,Ciudad de México,Finanzas,Senior,34.0,8.3,0.3,2026-07-15,Híbrido,65565.13,39.0,,7.9,3,No
+EMP-1301,Ciudad de México,Operaciones,Semi-Senior,27.0,2.4,2.4,2024-06-08,Híbrido,32980.27,43.0,4.4,8.0,1,No
+EMP-1713,Monterrey,Recursos Humanos,Senior,32.0,7.7,0.6,2026-03-27,Híbrido,47071.89,46.0,3.4,6.2,3,No
+EMP-1327,Guadalajara,Ventas,Junior,28.0,2.3,0.1,2026-09-26,Remoto,19887.57,54.0,2.9,5.8,3,No
+EMP-1035,Mérida,Finanzas,Gerente,36.0,14.7,4.6,2022-03-27,Presencial,66803.99,45.0,3.6,7.3,3,No
+EMP-1500,Mérida,Operaciones,Junior,24.0,1.8,1.8,2025-01-13,Presencial,16932.44,49.0,4.1,5.6,3,No
+EMP-1709,Ciudad de México,Ventas,Semi-Senior,30.0,2.9,1.2,2025-08-20,Híbrido,37872.28,41.0,4.3,6.7,2,No
+EMP-1988,Monterrey,,Semi-Senior,28.0,3.2,3.2,2023-08-21,Remoto,39759.87,43.0,3.1,10.0,7,No
+EMP-1496,Monterrey,Tecnología,Gerente,36.0,11.4,9.8,2017-01-13,Presencial,97434.86,,2.5,7.2,3,No
+EMP-2154,Guadalajara,Atención al Cliente,Semi-Senior,25.0,5.9,1.9,2024-12-08,Presencial,27336.19,42.0,2.9,5.6,2,No
+EMP-1339,Monterrey,Tecnología,Gerente,32.0,11.8,2.8,2024-01-14,Presencial,104494.74,39.0,,7.7,4,No
+EMP-1422,Querétaro,Tecnología,Junior,22.0,1.1,1.0,2025-11-01,Híbrido,24309.45,47.0,4.1,6.3,2,No
+EMP-1165,Ciudad de México,Marketing,Semi-Senior,24.0,3.6,3.6,2023-03-28,Remoto,34934.5,39.0,3.8,6.9,1,No
+EMP-1029,Guadalajara,Recursos Humanos,Semi-Senior,28.0,4.7,4.7,2022-02-19,Remoto,29087.09,37.0,2.9,6.1,2,No
+EMP-1517,Monterrey,TI,Senior,34.0,11.0,0.7,2026-02-19,Remoto,72193.19,42.0,3.7,7.8,3,No
+EMP-1194, Guadalajara,Operaciones,Semi-Senior,,2.6,2.6,2024-03-27,Híbrido,31820.47,36.0,3.9,6.9,2,No
+EMP-1731,Ciudad de México,Operaciones,Senior,36.0,6.3,4.9,2021-12-08,Presencial,53426.61,47.0,3.2,5.9,1,No
+EMP-1888,Ciudad de México,Finanzas,Senior,28.0,5.6,0.5,2026-05-03,Presencial,65670.03,47.0,,6.8,2,No
+EMP-1170,Guadalajara,,Gerente,37.0,16.5,1.7,2025-02-19,Híbrido,64095.19,49.0,2.6,7.1,1,No
+EMP-1757,Guadalajara,Finanzas,Gerente,37.0,10.9,7.3,2019-07-15,Remoto,59317.6,38.0,3.4,7.6,2,No
+EMP-1653,Guadalajara,Atención al Cliente,Junior,22.0,0.6,0.2,2026-08-20,,14874.73,43.0,4.5,7.7,3,No
+EMP-1174,Ciudad de México,Operaciones,Semi-Senior,34.0,6.5,0.3,2026-07-15,Remoto,35043.42,47.0,3.4,6.2,3,No
+EMP-1519,Mérida,Recursos Humanos,Semi-Senior,32.0,4.6,0.8,2026-01-13,Híbrido,28137.33,42.0,3.3,8.7,3,No
+EMP-1989,Ciudad de México,Marketing,Junior,21.0,0.4,0.4,2026-06-08,Híbrido,23595.64,38.0,,9.7,3,No
+EMP-2111,Querétaro,Operaciones,Semi-Senior,35.0,49.0,6.5,2020-05-02,Híbrido,32252.46,45.0,3.3,7.0,2,No
+EMP-1492,Guadalajara,Operaciones,Senior,33.0,10.3,2.2,2024-08-20,Híbrido,45100.01,,2.1,6.6,4,No
+EMP-1074,Querétaro,Tecnología,Senior,,13.2,1.5,2025-05-03,Remoto,52547.33,35.0,3.1,7.3,1,No
+EMP-2038,Querétaro,Tecnología,Semi-Senior,31.0,6.1,0.9,2025-12-08,Remoto,37608.8,40.0,4.1,7.0,2,No
+EMP-1588,Ciudad de México,Finanzas,Semi-Senior,33.0,6.5,1.3,2025-07-15,Presencial,43738.31,42.0,3.6,5.8,1,No
+EMP-1658,Monterrey,Operaciones,Junior,22.0,1.6,1.6,2025-03-27,Presencial,21090.65,49.0,3.8,6.6,4,Sí
+EMP-1235,Ciudad de México,Tecnología,Senior,30.0,7.6,7.6,2019-03-28,Presencial,77328.43,39.0,2.3,8.1,7,No
+EMP-1215,Guadalajara,Operaciones,Semi-Senior,30.0,5.4,2.3,2024-07-14,Presencial,31256.22,47.0,3.7,6.4,2,No
+EMP-2019,Puebla,Atención al Cliente,Junior,28.0,2.7,2.7,2024-02-19,Remoto,16112.05,36.0,3.4,,2,No
+EMP-1133,Ciudad de México,Ventas,Junior,26.0,1.3,1.3,2025-07-15,Presencial,19086.65,,3.0,5.2,2,No
+EMP-1845,Ciudad de México,Atención al Cliente,Senior,32.0,7.7,4.9,2021-12-08,Presencial,34042.47,42.0,3.1,5.9,3,Sí
+EMP-1870,Mérida,Ventas,Senior,34.0,13.0,4.1,2022-09-26,Híbrido,42444.3,34.0,3.3,8.2,1,No
+EMP-2011,Ciudad de México,Marketing,Semi-Senior,25.0,,2.0,2024-11-01,Híbrido,35131.48,39.0,3.3,5.8,3,No
+EMP-1186,Guadalajara,Ventas ,Senior,34.0,6.4,1.1,2025-09-26,Híbrido,47959.64,52.0,3.6,6.3,0,No
+EMP-1042,monterrey,Marketing,Semi-Senior,29.0,4.8,2.3,2024-07-14,Presencial,27300.29,44.0,3.1,5.5,2,Sí
+EMP-1109,Ciudad de México,Ventas,Senior,28.0,,0.7,2026-02-19,Híbrido,54283.13,40.0,,8.5,0,No
+EMP-2025,Mérida,Tecnología,Senior,35.0,14.0,2.7,2024-02-19,Remoto,52592.48,43.0,2.8,8.1,2,No
+EMP-1569,Puebla,Ventas,Gerente,40.0,18.0,2.7,2024-02-19,Híbrido,70341.18,,3.2,8.5,2,No
+EMP-1693,Monterrey,Marketing,Semi-Senior,25.0,4.1,2.6,2024-03-27,Remoto,35983.99,44.0,,7.0,3,Sí
+EMP-2050,Ciudad de México,Tecnología,Junior,25.0,2.2,2.2,2024-08-20,Híbrido,27168.27,41.0,2.9,8.2,3,No
+EMP-2193,Monterrey,Operaciones,Semi-Senior,26.0,5.1,5.1,2021-09-26,Presencial,35479.79,46.0,3.5,5.9,1,No
+EMP-1484,Guadalajara,Atención al Cliente,Junior,105.0,0.7,0.7,2026-02-19,Presencial,14948.73,47.0,4.4,6.3,1,No
+EMP-1469,Ciudad de México,Tecnología,Junior,26.0,2.0,2.0,2024-11-01,Presencial,32888.92,36.0,2.8,7.9,2,No
+EMP-1025,Monterrey,Ventas,Junior,28.0,0.1,0.1,2026-09-26,Presencial,24870.13,39.0,3.6,6.9,2,No
+EMP-2180,Guadalajara,Marketing,Semi-Senior,24.0,,2.1,2024-09-25,Híbrido,28488.34,40.0,2.8,10.0,2,No
+EMP-1724,Querétaro,Ventas,Semi-Senior,29.0,5.4,1.8,2025-01-13,Remoto,29949.11,46.0,4.0,7.7,4,No
+EMP-2135,,Tecnología,Junior,21.0,0.7,0.7,2026-02-19,Remoto,26988.35,41.0,3.5,9.7,8,No
+EMP-2048,Ciudad de México,Atención al Cliente,Senior,32.0,10.2,1.8,2025-01-13,Presencial,41597.35,48.0,,5.1,0,No
+EMP-1367,Mérida,Finanzas,Semi-Senior,30.0,6.3,0.6,2026-03-27,Híbrido,32420.55,40.0,3.3,8.5,3,No
+EMP-1904,Guadalajara,Finanzas,Semi-Senior,37.0,5.6,5.6,2021-03-27,Presencial,38400.7,44.0,3.6,6.3,4,No
+EMP-2090,Ciudad de México,Tecnología,Semi-Senior,25.0,5.6,2.3,2024-07-14,Híbrido,,43.0,2.2,7.3,6,No
+EMP-1384,Puebla,Operaciones,Senior,28.0,8.1,3.4,2023-06-09,Híbrido,31403.63,49.0,8.0,4.5,2,Sí
+EMP-1455,Ciudad de México,Tecnología,Junior,25.0,0.1,0.1,2026-09-26,Remoto,32514.18,38.0,3.7,8.2,0,No
+EMP-1265,Puebla,Recursos Humanos,Semi-Senior,26.0,3.9,2.1,2024-09-25,Remoto,27872.94,37.0,3.7,8.7,2,No
+EMP-1813,Ciudad de México,Atención al Cliente,Junior,25.0,1.8,0.4,2026-06-08,Presencial,20210.36,50.0,2.2,5.6,0,No
+EMP-1233,Guadalajara,Operaciones,Junior,25.0,0.7,0.7,2026-02-19,Presencial,16854.28,37.0,2.9,5.9,2,No
+EMP-1445,Querétaro,Tecnología,Semi-Senior,31.0,6.5,6.5,2020-05-02,Remoto,45311.59,39.0,2.5,8.0,1,No
+EMP-1396,Mérida,Operaciones,Semi-Senior,31.0,5.7,2.7,2024-02-19,Presencial,27169.5,40.0,4.1,4.2,1,No
+EMP-1794,Guadalajara,Tecnología,Semi-Senior,26.0,2.4,1.7,2025-02-19,Presencial,38918.42,43.0,3.5,6.9,3,No
+EMP-1177,Guadalajara,Operaciones,Director,49.0,23.3,5.4,2021-06-08,Remoto,92691.89,32.0,3.3,8.5,1,No
+EMP-1019,Monterrey,Finanzas,Junior,21.0,0.1,0.1,2026-09-26,Híbrido,24125.07,41.0,3.5,6.4,1,No
+EMP-2088,cdmx,Ventas ,Junior,28.0,0.3,0.3,2026-07-15,Híbrido,25344.91,44.0,3.0,7.2,4,Sí
+EMP-1753,Guadalajara,Operaciones,Senior,37.0,,5.9,2020-12-08,Presencial,47821.39,45.0,3.7,6.9,2,No
+EMP-1875,Ciudad de México,atención al cliente,Senior,32.0,12.2,2.6,2024-03-27,Presencial,,36.0,2.9,,1,No
+EMP-1596,Monterrey,Tecnología,Gerente,32.0,9.1,0.5,2026-05-03,Remoto,90479.61,37.0,4.0,8.8,4,No
+EMP-1062,Ciudad de México,Marketing,Gerente,40.0,19.9,0.9,2025-12-08,,76231.16,43.0,3.0,8.9,3,No
+EMP-1273,Puebla,Atención al Cliente,Senior,29.0,9.5,9.5,2017-05-03,Híbrido,34751.41,39.0,3.3,5.6,0,No
+EMP-2164,Querétaro,Operaciones,Semi-Senior,36.0,6.2,1.9,2024-12-08,Híbrido,30205.4,38.0,2.5,6.0,0,No
+EMP-1279,Guadalajara,Marketing,Junior,25.0,1.4,1.4,2025-06-08,Presencial,16235.41,42.0,3.6,5.0,1,Sí
+EMP-1906,Puebla,Ventas,Semi-Senior,31.0,,0.1,2026-09-26,Presencial,29410.81,44.0,3.3,6.0,2,No
+EMP-1695,Ciudad de México,Operaciones,Junior,25.0,1.6,1.6,2025-03-27,Híbrido,22219.25,41.0,3.0,5.9,2,No
+EMP-1369,Ciudad de México,Finanzas,Semi-Senior,29.0,6.3,1.7,2025-02-19,Híbrido,37400.4,44.0,2.7,8.5,4,Sí
+EMP-1954,Puebla,Atención al Cliente,Semi-Senior,30.0,5.2,0.8,2026-01-13,Presencial,24522.97,42.0,2.7,8.0,3,No
+EMP-1880,Ciudad de México,Marketing,Senior,34.0,8.9,7.3,2019-07-15,Presencial,,43.0,2.8,7.5,1,No
+EMP-1925,Monterrey,Recursos Humanos,Senior,30.0,6.5,0.6,2026-03-27,Híbrido,39845.68,45.0,2.9,6.8,2,Sí
+EMP-1768,Puebla,ventas,Junior,28.0,1.6,1.1,2025-09-26,Híbrido,18394.24,44.0,2.6,8.5,1,No
+EMP-1827,Monterrey,Marketing,Junior,,,2.2,2024-08-20,Remoto,23487.12,45.0,5.0,7.3,3,No
+EMP-1548,Guadalajara,Ventas,Semi-Senior,29.0,6.7,3.0,2023-11-02,Presencial,40535.49,47.0,2.6,,4,No
+EMP-1947,Ciudad de México,Operaciones,Junior,26.0,2.7,2.7,2024-02-19,,23836.28,40.0,2.7,9.3,3,No
+EMP-1689,querétaro,Marketing,Semi-Senior,30.0,4.6,4.6,2022-03-27,Presencial,30445.13,39.0,3.3,6.5,2,No
+EMP-1968,Ciudad de México,Tecnología,Junior,23.0,2.4,1.1,2025-09-26,Híbrido,35327.01,46.0,3.3,9.1,1,No
+EMP-1457,Ciudad de México,Operaciones,Junior,28.0,3.0,1.3,2025-07-15,Presencial,20617.99,51.0,3.1,3.8,3,Sí
+EMP-1394,Querétaro,Tecnología,Junior,21.0,2.6,2.6,2024-03-27,Híbrido,28667.0,43.0,2.3,8.9,3,No
+EMP-1676,Mérida,Operaciones,Gerente,36.0,13.1,2.3,2024-07-14,Presencial,,45.0,3.3,5.5,3,Sí
+EMP-1981,Monterrey,Ventas,Semi-Senior,29.0,4.4,2.4,2024-06-08,Presencial,44589.44,42.0,3.5,7.3,4,No
+EMP-1729,Ciudad de México,Finanzas,Gerente,41.0,,0.3,2026-07-15,Híbrido,90568.16,47.0,3.4,7.9,2,No
+EMP-1420,Querétaro,Marketing,Semi-Senior,27.0,5.6,0.3,2026-07-15,Remoto,34156.32,47.0,4.9,8.6,2,No
+EMP-1376,Ciudad de México,Tecnología,Semi-Senior,27.0,5.7,2.2,2024-08-20,Presencial,51060.98,43.0,3.8,,5,No
+EMP-1413,Mérida,Operaciones,Senior,36.0,11.6,0.3,2026-07-15,Híbrido,41425.41,45.0,3.5,8.9,4,No
+EMP-1075,Guadalajara,Operaciones,Semi-Senior,29.0,6.0,6.0,2020-11-01,Híbrido,32462.65,42.0,3.6,7.5,4,No
+EMP-2160,CDMX,Tecnología,Semi-Senior,26.0,5.4,1.7,2025-02-19,Híbrido,51027.35,44.0,3.9,8.5,5,No
+EMP-1942,Guadalajara,Operaciones,Semi-Senior,25.0,3.5,3.5,2023-05-03,Presencial,30933.79,51.0,3.9,3.8,1,No
+EMP-1501,Guadalajara,Recursos Humanos,Junior,23.0,2.4,2.4,2024-06-08,Remoto,22582.83,39.0,3.4,9.1,7,No
+EMP-1860,Ciudad de México,Operaciones,Gerente,,18.1,9.1,2017-09-26,Híbrido,66663.25,41.0,3.0,7.3,2,No
+EMP-1617,Ciudad de México,Ventas,Senior,40.0,13.4,1.9,2024-12-08,Remoto,54734.87,44.0,3.5,9.3,3,No
+EMP-1115,Guadalajara,Operaciones,Senior,32.0,,0.7,2026-02-19,Híbrido,41966.97,52.0,2.1,5.4,0,No
+EMP-1418,Monterrey,Finanzas,Junior,23.0,1.4,1.4,2025-06-08,Híbrido,29736.29,43.0,2.6,6.9,0,No
+EMP-1602,Ciudad de México,Marketing,Senior,,12.8,6.5,2020-05-02,Híbrido,64734.25,36.0,3.8,8.0,1,No
+EMP-1605,Ciudad de México,Ventas,Semi-Senior,30.0,5.9,0.3,2026-07-15,Híbrido,40262.85,44.0,3.3,8.5,1,No
+EMP-1090,Monterrey,Tecnología,Semi-Senior,25.0,4.7,0.6,2026-03-27,Remoto,42958.88,36.0,2.9,8.6,4,No
+EMP-1886,Ciudad de México,Operaciones,Junior,26.0,1.1,1.1,2025-09-26,Presencial,22633.67,41.0,3.5,6.5,2,No
+EMP-2187,Guadalajara,Ventas,Semi-Senior,26.0,2.9,2.2,2024-08-20,Presencial,28972.16,41.0,3.8,6.3,6,No
+EMP-1499,Mérida,Recursos Humanos,Semi-Senior,28.0,6.1,4.9,2021-12-08,Híbrido,27788.22,42.0,3.0,8.8,4,No
+EMP-1943,Guadalajara,Finanzas,Senior,36.0,6.9,2.2,2024-08-20,Remoto,48305.2,35.0,4.8,8.1,2,No
+EMP-1950,Guadalajara,Atención al Cliente,Junior,27.0,0.6,0.6,2026-03-27,Presencial,,41.0,2.2,5.8,0,Sí
+EMP-1948,Puebla,Ventas,Junior,26.0,2.0,2.0,2024-11-01,Híbrido,19221.56,46.0,2.5,5.9,1,No
+EMP-1012,Mérida,Operaciones,Junior,31.0,2.7,2.7,2024-02-19,Remoto,19492.9,40.0,3.0,6.5,1,No
+EMP-1397,Puebla,Ventas,Junior,22.0,2.2,2.2,2024-08-20,Híbrido,22169.83,48.0,4.3,6.5,0,No
+EMP-1807,Mérida,Operaciones,Senior,38.0,13.9,1.3,2025-07-15,,43423.9,45.0,2.6,5.0,1,No
+EMP-1556,Monterrey,Marketing,Senior,39.0,12.5,1.2,2025-08-20,Remoto,55650.81,36.0,3.6,8.7,2,No
+EMP-1043,Ciudad de México,Marketing,Senior,30.0,6.6,2.4,2024-06-08,Remoto,51642.14,38.0,3.9,7.1,2,No
+EMP-1168,Ciudad de México,Atención al Cliente,Junior,24.0,2.4,1.9,2024-12-08,Híbrido,17809.19,52.0,3.4,5.4,1,No
+EMP-1417,Ciudad de México,Recursos Humanos,Semi-Senior,26.0,3.0,3.0,2023-11-02,Presencial,32583.96,45.0,2.8,7.0,1,No
+EMP-1577,Ciudad de México,Finanzas,Senior,29.0,7.0,5.7,2021-02-19,Remoto,42183.17,39.0,3.3,7.0,2,No
+EMP-1268,Guadalajara,Ventas,Senior,30.0,,2.7,2024-02-19,,47486.89,41.0,3.3,8.1,3,Sí
+EMP-1909,Ciudad de México,Ventas,Semi-Senior,25.0,6.0,0.4,2026-06-08,Remoto,42411.27,98.0,2.5,8.3,2,No
+EMP-1427,Monterrey,Tecnología,Senior,31.0,8.7,0.1,2026-09-26,Híbrido,,32.0,4.1,9.4,5,No
+EMP-1691,Monterrey,Tecnología,Semi-Senior,29.0,4.7,2.8,2024-01-14,Remoto,44997.87,41.0,3.4,7.7,1,No
+EMP-1545,Guadalajara,Ventas,Senior,34.0,10.5,6.5,2020-05-02,Híbrido,55369.2,45.0,3.5,8.2,2,No
+EMP-2161,Querétaro,Tecnología,Semi-Senior,32.0,4.6,1.1,2025-09-26,Híbrido,40200.61,41.0,3.7,6.7,1,No
+EMP-1675,Monterrey,Marketing,Semi-Senior,27.0,2.3,0.9,2025-12-08,Híbrido,34601.73,52.0,3.0,6.9,2,No
+EMP-1690,Ciudad de México,Recursos Humanos,Junior,23.0,2.1,2.1,2024-09-25,Híbrido,23237.64,35.0,3.4,8.0,2,No
+EMP-2092,Guadalajara,Ventas,Semi-Senior,28.0,5.7,4.5,2022-05-03,Híbrido,29822.45,45.0,2.8,7.5,1,No
+EMP-1595,Puebla,Tecnología,Junior,25.0,2.8,2.8,2024-01-14,Híbrido,25593.37,35.0,3.9,8.9,4,No
+EMP-1160,Querétaro,Operaciones,Semi-Senior,25.0,2.7,2.7,2024-02-19,Presencial,24226.57,52.0,3.7,4.0,1,No
+EMP-1951,Guadalajara,Ventas,Junior,28.0,1.0,1.0,2025-11-01,Remoto,22152.76,57.0,3.0,6.9,3,No
+EMP-1258,Guadalajara,Finanzas,Senior,38.0,10.8,0.1,2026-09-26,Híbrido,47534.0,45.0,2.8,7.1,0,No
+EMP-1911,Guadalajara,Tecnología,Senior,0.0,7.5,0.2,2026-08-20,Híbrido,58353.17,43.0,2.5,8.3,4,No
+EMP-1336,Ciudad de México,Tecnología,Senior,40.0,13.6,0.1,2026-09-26,Híbrido,68500.17,43.0,3.7,,3,No
+EMP-1016,Ciudad de México,Ventas,Gerente,39.0,10.1,2.7,2024-02-19,,75066.46,47.0,3.3,6.1,1,No
+EMP-1970,Monterrey,Ventas,Senior,31.0,9.7,0.1,2026-09-26,Remoto,57464.8,50.0,3.5,7.2,0,No
+EMP-1325,Merida,Operaciones,Semi-Senior,29.0,5.9,5.0,2021-11-01,Híbrido,30584.78,39.0,3.6,6.9,1,No
+EMP-1769,Monterrey,Ventas,Senior,35.0,8.2,3.8,2023-01-14,,55853.8,39.0,3.7,5.5,0,No
+EMP-1608,Monterrey,Tecnología,Junior,27.0,2.4,1.8,2025-01-13,Remoto,30585.95,46.0,,7.7,1,No
+EMP-2091,Mérida,Finanzas,Junior,21.0,,0.2,2026-08-20,Remoto,25229.48,41.0,2.9,8.2,4,No
+EMP-1848,Mérida,Finanzas,Semi-Senior,29.0,5.8,0.5,2026-05-03,Presencial,34046.37,45.0,,8.1,1,No
+EMP-1788,Monterrey,Operaciones,Semi-Senior,36.0,6.6,0.1,2026-09-26,Híbrido,30452.88,44.0,3.4,,2,No
+EMP-1223,Ciudad de México,Tecnología,Semi-Senior,32.0,3.9,0.4,2026-06-08,Híbrido,45951.72,54.0,2.8,6.4,4,Sí
+EMP-1180,Ciudad de México,Operaciones,Senior,27.0,6.0,2.3,2024-07-14,Híbrido,45259.47,48.0,2.8,4.0,4,No
+EMP-1100,Ciudad de México,Finanzas,Semi-Senior,34.0,6.8,4.0,2022-11-01,Remoto,38990.73,32.0,2.8,7.7,3,No
+EMP-1758,Monterrey,,Junior,21.0,0.1,0.1,2026-09-26,Híbrido,19909.59,52.0,3.4,6.1,2,Sí
+EMP-1522,Monterrey,Tecnología,Senior,31.0,6.7,1.1,2025-09-26,Remoto,61270.98,48.0,2.9,8.5,2,No
+EMP-1762,Ciudad de México,Ventas,Junior,26.0,0.7,0.7,2026-02-19,Híbrido,26436.2,43.0,3.0,,3,No
+EMP-1023,Ciudad de México,Operaciones,Senior,30.0,6.3,6.0,2020-11-01,Presencial,51041.98,48.0,3.2,4.4,2,No
+EMP-1357,Ciudad de México,Finanzas,Semi-Senior,25.0,5.2,0.7,2026-02-19,Híbrido,39264.85,35.0,3.2,8.1,3,No
+EMP-1734,Monterrey,Finanzas,Semi-Senior,27.0,2.7,2.2,2024-08-20,Híbrido,38396.29,36.0,3.2,6.8,0,No
+EMP-2128,Monterrey,Tecnología,Senior,36.0,12.5,8.2,2018-08-20,Remoto,72328.06,,,8.6,0,No
+EMP-2149,Puebla,Operaciones,Semi-Senior,33.0,5.5,2.8,2024-01-14,Presencial,27430.88,47.0,4.1,5.6,0,No
+EMP-1612,,Marketing,Junior,25.0,,2.1,2024-09-25,Presencial,20097.32,36.0,3.3,5.9,2,Sí
+EMP-2055,Mérida,Atención al Cliente,Gerente,42.0,15.9,1.9,2024-12-08,Presencial,50106.33,43.0,3.8,6.5,2,No
+EMP-1341,Monterrey,Finanzas,Semi-Senior,28.0,3.0,1.4,2025-06-08,Presencial,31332.82,44.0,4.6,6.3,1,Sí
+EMP-1432,Querétaro,Ventas,Senior,26.0,5.4,5.4,2021-06-08,Híbrido,39253.49,39.0,3.5,6.9,2,No
+EMP-1839,Guadalajara,Ventas,Semi-Senior,27.0,3.9,0.3,2026-07-15,Remoto,31092.98,46.0,2.7,7.0,1,No
+EMP-1218,Querétaro,Tecnologia,Junior,24.0,1.8,0.1,2026-09-26,Remoto,24775.17,47.0,2.7,7.2,1,No
+EMP-1204,Puebla,Marketing,Semi-Senior,30.0,4.6,0.1,2026-09-26,Híbrido,,135.0,2.4,6.0,2,No
+EMP-1974,Ciudad de México,Atención al Cliente,Senior,24.0,6.1,6.1,2020-09-25,Remoto,37290.71,38.0,3.4,7.0,1,No
+EMP-1992,Guadalajara,Atención al Cliente,Gerente,,12.2,2.0,2024-11-01,Presencial,48506.98,40.0,3.4,6.7,1,No
+EMP-1094,Guadalajara,Finanzas,Semi-Senior,27.0,4.3,4.3,2022-07-15,Presencial,42336.51,36.0,2.6,7.9,0,No
+EMP-2164,Querétaro,Operaciones,Semi-Senior,36.0,6.2,1.9,2024-12-08,Híbrido,30205.4,38.0,2.5,6.0,0,No
+EMP-1069,Ciudad de México,Finanzas,Semi-Senior,,3.2,2.8,2024-01-14,Híbrido,33013.91,37.0,3.3,6.7,0,No
+EMP-1963,Ciudad de México,Ventas,Senior,35.0,6.5,5.6,2021-03-27,Híbrido,53318.14,47.0,3.2,8.3,1,No
+EMP-1285,Guadalajara,Ventas,Semi-Senior,28.0,3.4,0.2,2026-08-20,Presencial,29469.66,38.0,4.0,5.8,2,No
+EMP-1697,Ciudad de México,Finanzas,Director,45.0,24.8,7.7,2019-02-19,Remoto,159404.65,38.0,2.9,10.0,1,No
+EMP-1086,Monterrey,Operaciones,Director,37.0,,3.9,2022-12-08,Presencial,105719.2,42.0,2.7,,2,No
+EMP-1435,Ciudad de México,Recursos Humanos,Semi-Senior,30.0,6.0,0.1,2026-09-26,Presencial,37558.43,39.0,2.8,6.0,1,No
+EMP-1885,Querétaro,Operaciones,Semi-Senior,34.0,6.7,1.6,2025-03-27,Presencial,27424.8,53.0,3.2,5.1,1,No
+EMP-1154,Monterrey,Marketing,Gerente,41.0,80.0,2.9,2023-12-08,Híbrido,72188.69,32.0,,5.9,3,No
+EMP-1076,Querétaro,Tecnología,Gerente,41.0,11.7,5.2,2021-08-20,Remoto,95815.41,35.0,4.0,10.0,5,No
+EMP-2079,Ciudad de México,Finanzas,Semi-Senior,21.0,2.3,2.3,2024-07-14,Híbrido,42388.1,37.0,3.6,8.0,2,No
+EMP-1790,Mérida,Marketing,Senior,31.0,5.9,1.5,2025-05-03,Híbrido,36382.88,41.0,4.0,6.5,2,No
+EMP-1581,Monterrey,Tecnología,Semi-Senior,32.0,7.0,3.6,2023-03-28,Híbrido,45148.49,46.0,3.4,7.5,2,No
+EMP-1447,Mérida,Tecnología,Senior,37.0,13.4,0.1,2026-09-26,Remoto,54749.98,32.0,3.3,9.1,1,No
+EMP-1704,Ciudad de México,Tecnología,Semi-Senior,29.0,6.1,2.2,2024-08-20,Remoto,52318.36,42.0,3.3,8.5,3,No
+EMP-1189,Monterrey,Recursos Humanos,Junior,25.0,1.5,0.2,2026-08-20,Presencial,21616.18,41.0,2.9,6.5,0,No
+EMP-1272,Querétaro,Marketing,Semi-Senior,30.0,6.4,1.1,2025-09-26,Presencial,1250000.0,47.0,3.4,5.7,1,No
+EMP-1237,Ciudad de México,Ventas,Gerente,38.0,13.2,1.8,2025-01-13,Híbrido,83819.42,49.0,2.8,6.1,0,No
+EMP-1488,Ciudad de México,Operaciones,Semi-Senior,24.0,3.0,3.0,2023-11-02,Presencial,31377.34,43.0,3.8,6.2,2,No
+EMP-2198,Mérida,Tecnología,Semi-Senior,27.0,2.2,0.7,2026-02-19,Remoto,31740.08,45.0,3.3,6.8,2,No
+EMP-1560,Guadalajara,Operaciones,Senior,34.0,11.0,0.1,2026-09-26,Híbrido,42588.67,37.0,4.1,6.4,3,No
+EMP-1118,Ciudad de México,Marketing,Semi-Senior,28.0,6.9,3.3,2023-07-15,Híbrido,36769.48,42.0,4.0,,3,No
+EMP-1638,Ciudad de México,Ventas,Director,48.0,,1.1,2025-09-26,Presencial,122171.88,44.0,3.3,7.8,3,No
+EMP-2114,,Finanzas,Senior,31.0,7.8,2.0,2024-11-01,Híbrido,47149.21,42.0,2.1,,3,No
+EMP-1802,Ciudad de México,Ventas,Semi-Senior,31.0,7.0,5.5,2021-05-03,Híbrido,42685.17,44.0,3.2,8.2,4,No
+EMP-1751,Ciudad de México,Tecnología,Senior,30.0,12.9,1.2,2025-08-20,Híbrido,74277.83,44.0,3.3,8.1,5,No
+EMP-1513,Mérida,Marketing,Senior,38.0,13.1,6.4,2020-06-08,Presencial,44002.5,39.0,2.7,6.1,3,No
+EMP-1634,Monterrey,Marketing,Junior,24.0,1.0,0.3,2026-07-15,Híbrido,,34.0,3.2,6.5,1,No
+EMP-1842,Guadalajara,Operaciones,Semi-Senior,29.0,6.5,0.2,2026-08-20,Presencial,29093.81,45.0,3.8,4.7,2,No
+EMP-2101,Ciudad de México,Marketing,Junior,23.0,,2.6,2024-03-27,Híbrido,22094.74,38.0,3.7,5.8,1,No
+EMP-1918,merida,Finanzas,Junior,26.0,2.6,2.6,2024-03-27,Remoto,23678.56,33.0,2.3,7.9,2,No
+EMP-1127,Querétaro,Tecnología,Junior,23.0,1.2,0.5,2026-05-03,Híbrido,27179.98,33.0,3.3,7.8,1,No
+EMP-1791,Ciudad de México,Marketing,Semi-Senior,26.0,5.3,1.8,2025-01-13,Presencial,31824.39,38.0,3.9,6.5,3,No
+EMP-1830,Monterrey,Finanzas,Junior,30.0,2.3,2.3,2024-07-14,Presencial,30860.64,38.0,2.5,7.2,2,No
+EMP-1117,Querétaro,Operaciones,Junior,27.0,,0.8,2026-01-13,Remoto,480000.0,47.0,2.9,5.1,1,No
+EMP-1474,Puebla,Marketing,Semi-Senior,27.0,4.4,4.4,2022-06-08,Presencial,32496.87,44.0,3.2,7.5,5,No
+EMP-1741,Monterrey,Tecnología,Semi-Senior,28.0,5.9,2.0,2024-11-01,Remoto,44903.69,37.0,3.1,7.7,5,No
+EMP-2047,Ciudad de México,Tecnología,Senior,42.0,11.8,0.4,2026-06-08,Remoto,73373.73,43.0,4.1,7.9,6,No
+EMP-1058,Ciudad de México,Operaciones,Senior,35.0,,2.6,2024-03-27,Remoto,60084.15,47.0,2.9,7.2,0,No
+EMP-1604,Ciudad de México,Ventas,Senior,35.0,13.3,3.4,2023-06-09,Híbrido,,,3.2,6.9,1,No
+EMP-1787,Guadalajara,Marketing,Semi-Senior,27.0,2.7,2.7,2024-02-19,Híbrido,32227.02,34.0,2.7,7.5,0,No
+EMP-1831,Ciudad de México,Tecnología,Semi-Senior,30.0,2.2,0.7,2026-02-19,Remoto,54659.42,37.0,3.9,10.0,4,No
+EMP-1120,Monterrey,Tecnología,Senior,28.0,6.4,2.9,2023-12-08,Remoto,74695.12,37.0,3.9,,2,No
+EMP-1657,Ciudad de Mexico,Marketing,Semi-Senior,28.0,3.3,0.8,2026-01-13,Presencial,34301.05,,2.9,7.9,4,No
+EMP-1971,Guadalajara,Finanzas,Junior,24.0,0.9,0.9,2025-12-08,Híbrido,21571.54,40.0,3.4,7.0,0,No
+EMP-1991,Querétaro,Ventas,Semi-Senior,30.0,6.2,2.0,2024-11-01,Híbrido,33592.83,41.0,,7.2,2,No
+EMP-1106,Ciudad de México,Atención al Cliente,Junior,29.0,1.5,1.5,2025-05-03,Presencial,15157.3,41.0,4.4,4.8,2,No
+EMP-1636,Monterrey ,Finanzas,Junior,21.0,2.5,2.5,2024-05-02,Híbrido,26440.26,42.0,4.0,6.1,2,Sí
+EMP-1370,Ciudad de México,Operaciones,Senior,34.0,10.4,1.0,2025-11-01,Híbrido,52704.71,39.0,2.4,6.5,2,No
+EMP-1269,Monterrey,Atención al Cliente,Senior,33.0,9.0,1.3,2025-07-15,Presencial,36778.38,45.0,3.6,4.6,4,Sí
+EMP-1656,Ciudad de México,Ventas,Gerente,39.0,15.4,0.7,2026-02-19,Presencial,75414.86,45.0,4.2,7.3,1,No
+EMP-1820,Monterrey,Finanzas,Senior,34.0,9.7,5.3,2021-07-15,Híbrido,55733.3,48.0,2.7,6.4,2,No
+EMP-1823,Monterrey,Recursos Humanos,Junior,24.0,1.3,1.3,2025-07-15,Híbrido,18760.58,43.0,,7.0,0,Sí
+EMP-1047,Ciudad de México,Tecnología,Junior,24.0,1.1,1.1,2025-09-26,Remoto,30138.74,46.0,2.8,8.8,5,No
+EMP-1350,Guadalajara,Finanzas,Senior,36.0,12.3,0.1,2026-09-26,Híbrido,62976.72,43.0,3.3,8.6,0,No
+EMP-1774,Monterrey,Operaciones,Junior,25.0,1.9,1.7,2025-02-19,Presencial,23680.15,44.0,3.6,7.0,0,No
+EMP-1196,Monterrey,Atención al Cliente,Senior,28.0,5.2,1.6,2025-03-27,Presencial,42299.25,46.0,3.2,6.6,2,No
+EMP-1103,Ciudad de México,Tecnología,Semi-Senior,29.0,4.2,2.5,2024-05-02,Remoto,42240.21,38.0,2.9,8.3,0,No
+EMP-1005,,Operaciones,Senior,36.0,14.0,5.6,2021-03-27,Presencial,57347.4,45.0,2.2,6.8,4,No
+EMP-1620,Querétaro,Ventas,Senior,34.0,12.3,0.6,2026-03-27,Presencial,54759.01,39.0,3.5,6.6,4,No
+EMP-1572,Querétaro,Marketing,Junior,25.0,2.8,1.9,2024-12-08,Híbrido,,40.0,3.6,8.1,1,No
+EMP-1053,Mérida,Tecnología,Semi-Senior,30.0,5.9,0.4,2026-06-08,Remoto,,42.0,2.1,8.5,6,No
+EMP-1264,Monterrey,Finanzas,Senior,28.0,8.7,3.2,2023-08-21,Híbrido,57433.39,41.0,3.2,6.2,2,No
+EMP-2181,Mérida,Atención al Cliente,Semi-Senior,30.0,5.0,0.7,2026-02-19,Híbrido,23835.57,42.0,3.1,8.9,0,No
+EMP-1444,Monterrey,Finanzas,Gerente,37.0,17.3,0.6,2026-03-27,Presencial,99052.63,44.0,3.8,8.1,2,No
+EMP-2033,Ciudad de México,Atención al Cliente,Senior,27.0,,0.4,2026-06-08,Presencial,45451.46,44.0,4.1,7.4,1,No
+EMP-1783,Ciudad de México,Operaciones,Semi-Senior,30.0,6.4,2.8,2024-01-14,Remoto,32682.76,44.0,3.8,6.3,1,No
+EMP-1838,Monterrey,Tecnología,Gerente,44.0,19.2,0.8,2026-01-13,Remoto,93885.54,41.0,4.1,7.2,1,No
+EMP-1912,Ciudad de México,Tecnología,Senior,29.0,7.2,7.2,2019-08-21,Remoto,67657.26,46.0,2.1,8.8,6,No
+EMP-1692,Monterrey,Ventas,Gerente,34.0,12.3,1.7,2025-02-19,Presencial,75970.39,43.0,3.6,7.3,4,No
+EMP-1305,Querétaro,Ventas,Senior,36.0,12.6,0.9,2025-12-08,Híbrido,47551.79,,3.3,7.7,2,No
+EMP-1342,Monterrey,Tecnología,Junior,28.0,1.6,1.6,2025-03-27,Remoto,27065.34,42.0,2.3,7.3,2,No
+EMP-1933,Mérida,Operaciones,Junior,27.0,1.6,1.6,2025-03-27,Híbrido,20865.56,39.0,3.9,6.6,0,No
+EMP-1314,Mérida,Tecnología,Semi-Senior,,2.8,1.9,2024-12-08,Remoto,32422.09,47.0,4.1,7.8,3,No
+EMP-1150,Ciudad de México,,Junior,24.0,1.8,1.8,2025-01-13,Presencial,31367.45,38.0,4.1,9.1,4,No
+EMP-1125,Ciudad de México,Recursos Humanos,Senior,29.0,6.7,2.0,2024-11-01,Híbrido,49693.11,39.0,3.2,7.9,1,No
+EMP-2100,MTY,Ventas,Senior,33.0,6.0,0.4,2026-06-08,Híbrido,49307.17,39.0,1.7,8.8,3,No
+EMP-1575,Puebla,Marketing,Semi-Senior,27.0,4.0,0.2,2026-08-20,Presencial,25817.67,33.0,3.0,7.8,4,No
+EMP-1698,Guadalajara,Tecnología,Junior,21.0,1.0,1.0,2025-11-01,Remoto,29339.77,35.0,3.2,7.7,0,No
+EMP-1665,CDMX,Recursos Humanos,Senior,34.0,7.1,1.0,2025-11-01,Híbrido,49152.09,46.0,4.1,7.1,3,Sí
+EMP-1051,Mérida,Marketing,Junior,28.0,1.7,1.7,2025-02-19,Presencial,17602.96,44.0,,6.4,2,No
+EMP-1926,Ciudad de México,Finanzas,Senior,32.0,7.9,0.7,2026-02-19,Remoto,56532.18,44.0,3.3,8.4,1,No
+EMP-1727,Ciudad de México,Operaciones,Senior,29.0,7.3,0.9,2025-12-08,Presencial,38784.2,45.0,4.0,4.2,3,Sí
+EMP-1800,Puebla,Ventas,Semi-Senior,26.0,2.7,2.7,2024-02-19,Remoto,27114.47,51.0,3.1,7.8,2,No
+EMP-1834,Ciudad de México,Recursos Humanos,Junior,27.0,2.5,2.3,2024-07-14,Híbrido,24269.81,36.0,3.1,8.0,2,No
+EMP-1354,Ciudad de México,Atencion al Cliente,Semi-Senior,30.0,5.6,5.0,2021-11-01,Híbrido,24407.67,50.0,3.5,4.9,6,No
+EMP-2191,Ciudad de México,Ventas,Gerente,33.0,9.1,5.5,2021-05-03,Híbrido,75335.78,37.0,3.4,8.8,1,No
+EMP-1143,Monterrey,Atención al Cliente,Senior,32.0,6.0,5.6,2021-03-27,Presencial,38535.37,39.0,,5.8,5,No
+EMP-1471,Ciudad de México,Ventas,Gerente,42.0,13.9,0.4,2026-06-08,Híbrido,82085.56,44.0,2.9,6.4,1,No
+EMP-2120,Ciudad de México,Ventas,Junior,25.0,0.5,0.1,2026-09-26,Presencial,19985.49,57.0,2.8,,2,No
+EMP-1654,Querétaro,Atención al Cliente,Junior,24.0,2.9,2.9,2023-12-08,Remoto,17007.14,39.0,4.1,7.4,2,No
+EMP-1400,Querétaro,,Junior,27.0,1.5,1.2,2025-08-20,Presencial,17171.9,32.0,4.0,-2.0,2,No
+EMP-1966,Monterrey,Recursos Humanos,Senior,30.0,6.2,2.9,2023-12-08,Híbrido,49052.33,44.0,3.9,7.9,4,Sí
+EMP-1985,Querétaro,Finanzas,Junior,26.0,2.6,0.8,2026-01-13,Híbrido,24871.13,42.0,3.8,8.2,1,No
+EMP-1321,Guadalajara,Tecnología,Gerente,12.0,17.3,4.7,2022-02-19,Remoto,88628.33,35.0,2.8,7.9,2,No
+EMP-1020,Ciudad de México,Ventas,Semi-Senior,30.0,6.7,3.5,2023-05-03,Presencial,540000.0,35.0,3.1,7.1,4,No
+EMP-1685,Puebla,Tecnología,Senior,39.0,12.2,2.4,2024-06-08,Híbrido,55834.83,46.0,3.8,7.2,1,No
+EMP-1036,Querétaro,Ventas,Semi-Senior,31.0,3.4,3.4,2023-06-09,,27932.51,48.0,3.9,6.3,2,Sí
+EMP-1825,,Ventas,Junior,23.0,2.4,0.1,2026-09-26,Híbrido,24282.98,44.0,3.1,7.9,0,No
+EMP-1903,Ciudad de México,Tecnología,Semi-Senior,29.0,6.1,2.5,2024-05-02,Presencial,54951.68,47.0,3.5,6.9,3,No
+EMP-1506,Ciudad de México,Tecnología,Junior,31.0,2.2,2.2,2024-08-20,Remoto,,39.0,3.6,10.0,1,No
+EMP-1828,Monterrey,Recursos Humanos,Semi-Senior,28.0,4.8,1.3,2025-07-15,Presencial,,45.0,3.1,5.9,2,Sí
+EMP-2108,Querétaro,Finanzas,Semi-Senior,32.0,6.4,6.4,2020-06-08,Híbrido,36504.52,46.0,3.5,8.2,1,No
+EMP-1408,Ciudad de México,Marketing,Junior,89.0,2.9,1.7,2025-02-19,Híbrido,24649.49,41.0,3.8,7.0,2,No
+EMP-1818,Monterrey,Atención al Cliente,Junior,24.0,2.5,2.5,2024-05-02,Remoto,17690.65,33.0,2.3,5.5,2,No
+EMP-1867,Ciudad de México,Tecnología,Semi-Senior,28.0,5.9,2.3,2024-07-14,Presencial,48010.75,42.0,4.3,,3,No
+EMP-1538,Ciudad de México,Tecnología,Semi-Senior,-4.0,6.3,0.3,2026-07-15,Remoto,53489.23,33.0,3.0,8.4,1,No
+EMP-1759,Puebla,Finanzas,Senior,33.0,10.4,5.9,2020-12-08,Presencial,49236.74,38.0,3.0,6.6,0,No
+EMP-2106,Ciudad de México,Ventas,Senior,37.0,12.1,4.4,2022-06-08,Híbrido,61073.36,41.0,,8.0,3,No
+EMP-1398,Monterrey,Tecnología,Senior,40.0,12.4,2.8,2024-01-14,Híbrido,63712.12,37.0,4.3,8.1,3,No
+EMP-1039,Guadalajara,Recursos Humanos,Semi-Senior,27.0,6.6,4.0,2022-11-01,Presencial,31288.13,49.0,3.6,7.1,5,No
+EMP-1176,Ciudad de México,Atención al Cliente,Senior,38.0,9.4,0.5,2026-05-03,Presencial,40836.54,40.0,3.3,6.4,1,Sí
+EMP-1246,Puebla,Tecnología,Semi-Senior,29.0,6.6,3.1,2023-09-26,Híbrido,,34.0,4.2,7.0,1,No
+EMP-1811,Mérida,Tecnología,Junior,26.0,1.7,0.5,2026-05-03,Remoto,19827.76,46.0,,7.7,1,No
+EMP-2122,Mérida,Finanzas,Semi-Senior,25.0,2.1,2.1,2024-09-25,Híbrido,29035.23,37.0,3.2,8.8,3,No
+EMP-2030,Querétaro,Ventas,Semi-Senior,27.0,4.7,1.1,2025-09-26,Híbrido,27915.24,39.0,3.6,7.0,3,No
+EMP-1785,Ciudad de México,Tecnología,Semi-Senior,22.0,2.6,1.4,2025-06-08,Presencial,43569.51,42.0,3.5,8.1,7,No
+EMP-1545,Guadalajara,Ventas,Senior,34.0,10.5,6.5,2020-05-02,Híbrido,55369.2,45.0,3.5,8.2,2,No
+EMP-1490,Puebla,Marketing,Senior,33.0,9.3,5.1,2021-09-26,Híbrido,39835.75,46.0,,7.1,3,No
+EMP-1155,Mérida,Operaciones,Junior,27.0,2.7,0.3,2026-07-15,Híbrido,16989.82,44.0,3.6,6.4,3,Sí
+EMP-1639,Ciudad de México,Recursos Humanos,Junior,25.0,0.3,0.3,2026-07-15,Híbrido,21151.5,44.0,,8.4,3,No
+EMP-1663,Guadalajara,Tecnología,Semi-Senior,28.0,4.9,0.1,2026-09-26,Presencial,49683.61,,3.6,9.1,4,No
+EMP-1854,Puebla,Recursos Humanos,Junior,26.0,1.9,1.6,2025-03-27,Remoto,15419.19,40.0,3.7,7.6,2,No
+EMP-1288,guadalajara,Finanzas,Semi-Senior,31.0,4.5,3.5,2023-05-03,Presencial,37037.47,45.0,3.2,4.1,1,No
+EMP-1626,Monterrey,Operaciones,Semi-Senior,30.0,5.4,2.0,2024-11-01,Presencial,28929.91,40.0,3.9,4.9,1,No
+EMP-2165,Ciudad de México,Operaciones,Semi-Senior,28.0,4.5,0.3,2026-07-15,Híbrido,37418.77,51.0,3.5,6.4,2,No
+EMP-1686,Guadalajara,Operaciones,Senior,33.0,11.1,0.1,2026-09-26,Híbrido,40545.28,40.0,3.2,5.8,2,No
+EMP-2053,Mérida,Finanzas,Senior,31.0,6.6,0.7,2026-02-19,Remoto,50116.4,,3.3,6.6,1,No
+EMP-1939,Ciudad de México,Tecnología,Semi-Senior,25.0,2.2,2.2,2024-08-20,Híbrido,46307.56,40.0,2.9,8.8,2,No
+EMP-1570,Monterrey,Ventas,Semi-Senior,30.0,6.8,6.8,2020-01-14,Presencial,37847.53,43.0,,5.4,1,No
+EMP-2182,Monterrey,Atención al Cliente,Senior,35.0,11.9,3.2,2023-08-21,Presencial,40232.37,52.0,2.3,5.5,3,No
+EMP-1735,Monterrey,Finanzas,Junior,23.0,2.5,1.7,2025-02-19,Híbrido,33490.87,46.0,4.1,10.0,5,No
+EMP-1793,Monterrey,Finanzas,Gerente,35.0,,7.9,2018-12-08,Remoto,64065.73,37.0,2.8,6.6,0,No
+EMP-1018,Monterrey,Finanzas,Junior,23.0,1.4,1.4,2025-06-08,Remoto,25188.3,35.0,3.5,8.5,4,No
+EMP-1128,Puebla,Marketing,Gerente,43.0,18.9,0.1,2026-09-26,Remoto,63986.58,41.0,3.5,6.4,2,No
+EMP-1323,Guadalajara,Ventas,Senior,36.0,9.8,0.5,2026-05-03,Presencial,51430.98,43.0,3.7,6.5,1,No
+EMP-1256,Guadalajara,Recursos Humanos,Semi-Senior,,6.6,6.6,2020-03-27,Híbrido,35689.12,44.0,3.2,7.4,1,No
+EMP-2014,Ciudad de México,Recursos Humanos,Semi-Senior,31.0,5.5,0.6,2026-03-27,Remoto,33435.51,36.0,4.3,8.0,0,No
+EMP-1928,Guadalajara,Tecnología,Semi-Senior,23.0,2.2,0.9,2025-12-08,Híbrido,29261.6,41.0,3.8,0.0,8,No
+EMP-1400,Querétaro,,Junior,27.0,1.5,1.2,2025-08-20,Presencial,17171.9,32.0,4.0,-2.0,2,No
+EMP-1191,Ciudad de México,Ventas,Senior,31.0,6.2,3.3,2023-07-15,Híbrido,47091.12,45.0,3.5,6.8,1,Sí
+EMP-1116,Puebla,Finanzas,Gerente,41.0,18.6,0.3,2026-07-15,,74012.32,44.0,2.7,8.7,2,No
+EMP-1129,Ciudad de México,Finanzas,Junior,25.0,1.2,1.2,2025-08-20,Presencial,30439.09,49.0,3.6,6.6,4,No
+EMP-1880,Ciudad de México,Marketing,Senior,34.0,8.9,7.3,2019-07-15,Presencial,,44.0,2.8,7.5,1,No
+EMP-1607,Ciudad de México,Finanzas,Gerente,42.0,17.5,0.1,2026-09-26,Remoto,92409.91,168.0,3.3,9.2,3,No
+EMP-1181,Monterrey,Tecnología,Junior,22.0,2.5,2.2,2024-08-20,Remoto,,44.0,2.9,7.3,2,No
+EMP-1302,Monterrey,Operaciones,Director,43.0,18.4,1.0,2025-11-01,Presencial,109786.07,46.0,4.9,6.9,4,No
+EMP-1497,Guadalajara,Tecnología,Semi-Senior,24.0,-5.0,1.7,2025-02-19,Híbrido,37594.29,45.0,3.3,7.0,2,No
+EMP-1349,Monterrey,Tecnología,Senior,33.0,,4.9,2021-12-08,Remoto,75549.14,40.0,3.8,9.6,4,No
+EMP-2138,Monterrey,Ventas,Semi-Senior,29.0,,0.7,2026-02-19,Remoto,31419.49,42.0,2.9,99.0,2,No
+EMP-1037,Ciudad de México,Atención al Cliente,Semi-Senior,28.0,5.7,5.7,2021-02-19,Presencial,21986.71,39.0,3.2,4.0,0,No
+EMP-1745,Ciudad de México,Marketing,Junior,26.0,2.6,2.6,2024-03-27,Híbrido,25681.03,36.0,2.8,8.6,2,No
+EMP-2119,Ciudad de México,Operaciones,Junior,24.0,2.9,2.9,2023-12-08,Presencial,23916.77,43.0,4.0,5.4,2,No
+EMP-2027,Puebla,Ventas,Semi-Senior,33.0,4.9,0.3,2026-07-15,Híbrido,31899.51,45.0,,8.2,2,No
+EMP-1518,,Finanzas,Senior,33.0,13.4,6.6,2020-03-27,Presencial,,36.0,3.5,8.0,4,No
+EMP-1373,Ciudad de México,Marketing,Senior,38.0,9.5,3.9,2022-12-08,Presencial,61709.33,44.0,3.0,6.7,2,No
+EMP-1046,Guadalajara,Finanzas,Semi-Senior,27.0,3.5,3.0,2023-11-02,Remoto,38234.36,46.0,3.7,7.3,3,No
+EMP-1477,Ciudad de México,,Semi-Senior,22.0,4.0,1.9,2024-12-08,Remoto,57070.49,32.0,3.4,7.9,1,No
+EMP-1158,Querétaro,Operaciones,Junior,29.0,3.0,3.0,2023-11-02,Presencial,19096.22,45.0,2.4,5.7,4,No
+EMP-2084,Puebla,Tecnología,Gerente,33.0,9.9,2.6,2024-03-27,Remoto,73838.52,38.0,3.6,9.4,3,No
+EMP-1172,Ciudad de México,Tecnología,Gerente,32.0,10.8,0.1,2026-09-26,Remoto,,42.0,3.8,8.7,1,No
+EMP-1017,Ciudad de México,Tecnología,Semi-Senior,,3.1,2.8,2024-01-14,Híbrido,48333.54,42.0,3.6,7.5,3,No
+EMP-1512,Monterrey,Tecnología,Junior,26.0,0.2,0.2,2026-08-20,Híbrido,27374.59,39.0,4.1,8.4,2,No
+EMP-1049,Guadalajara,Recursos Humanos,Junior,23.0,1.3,1.3,2025-07-15,Remoto,20442.01,42.0,3.3,9.1,1,No
+EMP-1192,Puebla,Tecnología,Senior,36.0,11.3,1.6,2025-03-27,Remoto,52472.04,42.0,3.3,7.7,3,No
+EMP-1547,Ciudad de México,Tecnología,Semi-Senior,30.0,6.8,2.0,2024-11-01,Remoto,52102.07,40.0,2.6,9.9,1,No
+EMP-1516,Ciudad de México,Recursos Humanos,Senior,36.0,12.0,3.1,2023-09-26,Híbrido,54560.7,39.0,2.6,7.9,3,No
+EMP-1659,Guadalajara,Atención al Cliente,Junior,25.0,1.7,0.4,2026-06-08,Presencial,16261.13,39.0,3.3,,2,No
+EMP-2009,Ciudad de México,Ventas,Junior,25.0,0.4,0.4,2026-06-08,Híbrido,22801.1,33.0,3.1,7.5,4,No
+EMP-1829,Querétaro,Ventas,Junior,26.0,3.0,1.9,2024-12-08,Híbrido,20607.53,39.0,3.5,6.2,3,No
+EMP-2040,Ciudad de México,Ventas,Gerente,35.0,11.0,2.0,2024-11-01,Híbrido,83801.72,43.0,3.4,8.3,4,No
+EMP-1481,Guadalajara,Ventas,Semi-Senior,26.0,4.6,1.0,2025-11-01,Presencial,31478.81,,4.2,5.6,0,No
+EMP-1960,Querétaro,Marketing,Senior,35.0,10.5,0.7,2026-02-19,Híbrido,51745.5,47.0,3.4,6.7,3,No
+EMP-2167,Querétaro,Tecnología,Semi-Senior,27.0,5.4,0.3,2026-07-15,Presencial,41736.09,47.0,2.9,7.5,2,No
+EMP-1284,,Tecnología,Semi-Senior,28.0,5.3,3.5,2023-05-03,Híbrido,40363.95,40.0,3.2,7.6,1,No
+EMP-2066,Querétaro,Finanzas,Senior,34.0,11.5,2.6,2024-03-27,Híbrido,49990.8,38.0,4.2,7.6,0,No
+EMP-1798,Guadalajara,Tecnología,Gerente,34.0,11.9,2.9,2023-12-08,Híbrido,83207.1,33.0,3.0,7.8,4,No
+EMP-2010,Monterrey,Atención al Cliente,Junior,24.0,1.5,1.2,2025-08-20,Presencial,15626.1,41.0,3.3,5.3,3,Sí
+EMP-1226,Ciudad de México,Recursos Humanos,Gerente,36.0,10.9,1.7,2025-02-19,Presencial,65127.27,39.0,4.0,5.9,2,No
+EMP-1027,Ciudad de México,Ventas,Junior,25.0,0.7,0.7,2026-02-19,Híbrido,22615.24,36.0,3.9,7.0,0,No
+EMP-1283,Monterrey,Operaciones,Junior,21.0,1.5,0.6,2026-03-27,Presencial,21429.84,40.0,3.7,5.6,3,No
+EMP-2188,Ciudad de México,,Senior,39.0,13.3,1.2,2025-08-20,Presencial,,37.0,2.9,7.6,4,Sí
+EMP-1438,Querétaro,Tecnología,Junior,22.0,2.0,0.2,2026-08-20,Remoto,30073.51,39.0,2.7,9.4,4,No
+EMP-2012,Mérida,Marketing,Junior,22.0,0.1,0.1,2026-09-26,Remoto,16169.09,42.0,3.1,8.5,3,No
+EMP-1365,Mérida,Atención al Cliente,Junior,25.0,1.2,1.2,2025-08-20,Presencial,12859.48,38.0,3.5,6.2,3,No
+EMP-1230,Guadalajara,Atención al Cliente,Semi-Senior,28.0,3.5,2.0,2024-11-01,Híbrido,,44.0,3.7,6.0,2,No
+EMP-1038,Ciudad de México,Operaciones,Semi-Senior,31.0,2.9,1.1,2025-09-26,Híbrido,31640.08,49.0,3.4,5.6,2,No
+EMP-1670,Ciudad de México,Marketing,Senior,27.0,7.3,2.0,2024-11-01,Presencial,54501.17,41.0,3.2,7.7,4,No
+EMP-1750,Guadalajara,Operaciones,Semi-Senior,25.0,2.7,2.7,2024-02-19,Presencial,24863.37,45.0,3.6,5.1,1,Sí
+EMP-1695,Ciudad de México,Operaciones,Junior,25.0,1.6,1.6,2025-03-27,Híbrido,22219.25,41.0,3.0,5.9,2,No
+EMP-1375,Ciudad de México,Tecnología,Semi-Senior,24.0,4.1,0.1,2026-09-26,Remoto,49869.67,42.0,3.5,,5,No
+EMP-1470,merida,Marketing,Semi-Senior,21.0,3.9,0.9,2025-12-08,Presencial,31546.53,37.0,3.0,9.7,3,No
+EMP-1883,Ciudad de México,Operaciones,Senior,30.0,6.1,0.6,2026-03-27,Híbrido,44336.16,41.0,,6.8,3,No
+EMP-2061,Puebla,Marketing,Junior,25.0,1.3,1.3,2025-07-15,Híbrido,13868.75,42.0,3.1,5.7,1,Sí
+EMP-1110,Ciudad de México,Marketing,Gerente,36.0,13.1,0.1,2026-09-26,Híbrido,88557.43,49.0,,6.8,1,Sí
+EMP-1688,Ciudad de México,Ventas,Junior,22.0,1.9,0.9,2025-12-08,Híbrido,23464.74,45.0,3.5,6.5,0,No
+EMP-1033,Ciudad de México,Tecnología,Director,48.0,26.8,4.3,2022-07-15,Híbrido,149834.09,35.0,3.8,8.4,2,No
+EMP-1640,Monterrey,Ventas,Semi-Senior,31.0,3.8,1.2,2025-08-20,Híbrido,33572.47,38.0,3.2,7.7,1,No
+EMP-2075,Mérida,recursos humanos,Senior,31.0,6.5,4.8,2022-01-13,Híbrido,35733.67,36.0,2.3,8.2,3,No
+EMP-1195,Monterrey,Ventas,Junior,30.0,2.0,2.0,2024-11-01,Híbrido,24423.43,47.0,3.0,6.2,1,No
+EMP-2143,Guadalajara,Tecnología,Junior,28.0,3.0,3.0,2023-11-02,Híbrido,30302.56,53.0,3.4,7.8,5,No
+EMP-2151,Guadalajara,Finanzas,Senior,32.0,8.3,2.7,2024-02-19,Híbrido,64183.85,37.0,,6.3,1,No
+EMP-2024,Mérida,Ventas,Junior,29.0,0.0,0.1,2026-09-26,Híbrido,16991.6,48.0,3.4,6.6,2,No
+EMP-1504,Querétaro,Operaciones,Semi-Senior,27.0,5.9,5.9,2020-12-08,Presencial,28464.39,46.0,3.0,7.3,0,No
+EMP-1916,Monterrey,Tecnología,Senior,37.0,13.7,2.1,2024-09-25,Híbrido,73319.13,45.0,2.6,10.0,5,No
+EMP-2037,Monterrey,Atención al Cliente,Junior,26.0,0.9,0.6,2026-03-27,Presencial,16224.01,44.0,2.4,6.6,1,No
+EMP-1888,Ciudad de México,Finanzas,Senior,28.0,5.6,0.5,2026-05-03,Presencial,65670.03,47.0,,6.8,2,No
+EMP-2125,Guadalajara,Atención al Cliente,Junior,22.0,1.0,1.0,2025-11-01,Presencial,13113.02,36.0,3.9,4.3,1,Sí
+EMP-1801,Guadalajara,Ventas,Semi-Senior,28.0,6.9,0.8,2026-01-13,Híbrido,34885.91,44.0,,7.2,4,No
+EMP-1580,Ciudad de México,Atención al Cliente,Director,40.0,19.2,4.6,2022-03-27,Presencial,87921.58,,3.3,,3,No
+EMP-1161,Monterrey,Atención al Cliente,Senior,33.0,6.9,6.9,2019-12-08,Remoto,,47.0,3.4,6.1,3,No
+EMP-2175,Guadalajara,Finanzas,Gerente,37.0,13.6,1.3,2025-07-15,Presencial,74250.67,40.0,3.2,4.9,1,No
+EMP-1681,Querétaro,Finanzas,Senior,31.0,,4.5,2022-05-03,Remoto,55516.29,38.0,4.9,6.8,1,No
+EMP-1957,Monterrey,Tecnología,Senior,28.0,5.7,4.3,2022-07-15,Híbrido,78876.7,44.0,3.4,7.6,4,No
+EMP-2169,Ciudad de México,Ventas,Senior,30.0,13.2,2.8,2024-01-14,Presencial,,43.0,7.5,6.8,1,No
+EMP-1163,Guadalajara,Finanzas,Junior,25.0,1.5,1.5,2025-05-03,Híbrido,27865.25,38.0,2.7,8.3,1,No
+EMP-1822,Ciudad de México,Operaciones,Junior,25.0,2.1,2.1,2024-09-25,,22748.29,37.0,2.8,8.3,1,No
+EMP-1706,Mérida,Tecnología,Semi-Senior,25.0,3.4,0.2,2026-08-20,Híbrido,37899.08,41.0,,9.3,4,No
+EMP-2054,Querétaro,Atención al Cliente,Semi-Senior,30.0,6.8,3.8,2023-01-14,Híbrido,29314.33,39.0,4.5,7.5,5,No
+EMP-1878,Guadalajara,Operaciones,Semi-Senior,31.0,5.5,5.5,2021-05-03,Presencial,33467.08,,3.9,6.8,3,No
+EMP-1896,Ciudad de México,Marketing,Junior,25.0,1.8,0.9,2025-12-08,Híbrido,20562.76,35.0,3.5,8.6,0,No
+EMP-1914,Monterrey,Atención al Cliente,Junior,22.0,1.0,1.0,2025-11-01,Híbrido,14726.43,36.0,3.4,4.5,3,No
+EMP-1153,Ciudad de México,Operaciones,Senior,30.0,6.6,6.6,2020-03-27,Presencial,38282.73,46.0,3.0,4.3,2,Sí
+EMP-2134,Ciudad de México,Finanzas,Junior,130.0,0.4,0.4,2026-06-08,Híbrido,26553.46,39.0,3.6,8.0,0,No
+EMP-1510,Querétaro,Finanzas,Semi-Senior,31.0,4.2,1.9,2024-12-08,Híbrido,32457.28,45.0,2.9,5.5,1,No
+EMP-2041,Monterrey,Marketing,Semi-Senior,29.0,4.0,0.6,2026-03-27,Presencial,34518.44,42.0,2.9,6.3,0,No
+EMP-1104,Monterrey,Operaciones,Gerente,35.0,16.0,1.8,2025-01-13,Remoto,71506.02,45.0,3.0,7.6,2,No
+EMP-1587,Ciudad de México,Finanzas,Junior,26.0,,0.5,2026-05-03,Remoto,27396.7,39.0,3.2,9.1,5,No
+EMP-2098,Ciudad de México,Tecnología,Gerente,46.0,19.5,4.8,2022-01-13,,113351.5,42.0,2.9,9.3,5,No
+EMP-1054,Puebla,Tecnología,Semi-Senior,30.0,4.2,3.3,2023-07-15,Híbrido,37906.53,38.0,3.5,9.2,3,No
+EMP-1152,Ciudad de México,Operaciones,Junior,29.0,2.3,2.3,2024-07-14,Híbrido,20622.95,48.0,2.7,6.6,3,No
+EMP-1404,Querétaro,Ventas,Gerente,29.0,9.6,7.0,2019-11-02,Híbrido,70145.77,33.0,3.2,6.5,5,No
+EMP-1208,Guadalajara,Marketing,Junior,27.0,1.5,1.5,2025-05-03,Presencial,23252.93,39.0,2.2,5.9,1,No
+EMP-2173,Guadalajara,Finanzas,Senior,30.0,5.2,5.2,2021-08-20,Presencial,44932.75,32.0,3.5,7.8,3,No
+EMP-1009,Guadalajara,Ventas,Director,44.0,16.8,1.2,2025-08-20,Remoto,117104.89,40.0,3.8,,2,No
+EMP-2015,Guadalajara,Marketing,Senior,37.0,11.7,2.1,2024-09-25,Híbrido,49527.42,33.0,4.2,8.0,2,No
+EMP-1453,Monterrey,Ventas,Junior,22.0,0.6,0.6,2026-03-27,Híbrido,21576.13,53.0,3.1,5.7,1,Sí
+EMP-1254,Ciudad de México,Operaciones,Junior,26.0,2.0,1.1,2025-09-26,Presencial,18563.14,54.0,4.4,4.7,2,No
+EMP-1897,Ciudad de México,Operaciones,Senior,37.0,,1.2,2025-08-20,,47220.55,41.0,3.8,7.1,4,No
+EMP-2086,Monterrey,Ventas,Semi-Senior,24.0,4.0,4.0,2022-11-01,Remoto,35938.51,5.0,3.8,6.3,1,No
+EMP-1881,Ciudad de México,Tecnología,Semi-Senior,27.0,3.3,0.9,2025-12-08,Híbrido,45295.05,38.0,3.3,8.0,5,No
+EMP-2171,Guadalajara,Finanzas,Semi-Senior,27.0,4.7,4.7,2022-02-19,Remoto,44860.87,43.0,,9.8,0,No
+EMP-1624,Monterrey,Marketing,Semi-Senior,29.0,,1.0,2025-11-01,Remoto,,45.0,3.3,7.9,3,No
+EMP-1346,Guadalajara,Operaciones,Senior,29.0,5.6,0.7,2026-02-19,Híbrido,42472.26,49.0,3.5,6.7,1,No
+EMP-2067,Ciudad de México,,Semi-Senior,,5.1,3.6,2023-03-28,Híbrido,37142.35,43.0,3.6,7.9,4,No
+EMP-1263,Ciudad de México,Tecnología,Junior,24.0,2.2,1.9,2024-12-08,Remoto,33545.13,39.0,3.6,9.7,5,No
+EMP-1151,Puebla,Atención al Cliente,Semi-Senior,27.0,5.4,0.4,2026-06-08,Presencial,20210.24,44.0,3.6,6.0,3,No
+EMP-1473,Ciudad de México,Atención al Cliente,Gerente,37.0,13.7,6.2,2020-08-20,Híbrido,59870.88,40.0,3.6,5.9,1,No
+EMP-1641,Ciudad de México,Ventas,Junior,21.0,,0.4,2026-06-08,Híbrido,24157.38,47.0,,7.8,4,No
+EMP-2138,Monterrey,Ventas,Semi-Senior,29.0,,0.7,2026-02-19,Remoto,31419.49,43.0,2.9,99.0,2,No
+EMP-2168,Monterrey,Operaciones,Senior,35.0,9.7,1.1,2025-09-26,Híbrido,43746.2,41.0,2.8,8.1,2,No
+EMP-1551,Monterrey,Operaciones,Senior,37.0,11.5,2.6,2024-03-27,Presencial,46623.22,46.0,,5.3,1,No
+EMP-1929,Guadalajara,Atención al Cliente,Junior,26.0,1.9,1.9,2024-12-08,Remoto,16500.6,35.0,2.6,8.0,2,No
+EMP-1489,Merida,Finanzas,Senior,35.0,10.6,0.3,2026-07-15,Híbrido,39851.2,49.0,3.5,4.6,2,No
+EMP-2118,Puebla,Ventas,Semi-Senior,25.0,2.5,1.7,2025-02-19,,29118.11,44.0,6.2,9.2,0,No
+EMP-1147,Guadalajara,Ventas,Junior,29.0,2.0,1.0,2025-11-01,Híbrido,24190.37,46.0,2.7,8.3,0,No
+EMP-1403,monterrey,Ventas,Gerente,40.0,,0.7,2026-02-19,Remoto,73604.41,46.0,3.6,7.6,2,Sí
+EMP-1955,Monterrey,Tecnología,Junior,24.0,1.0,1.0,2025-11-01,Remoto,,36.0,2.9,7.6,3,No
+EMP-2163,Monterrey,Ventas,Junior,23.0,0.4,0.4,2026-06-08,Remoto,,51.0,2.7,6.3,0,No
+EMP-1660,Guadalajara,Marketing,Gerente,36.0,11.2,0.7,2026-02-19,Híbrido,68528.11,41.0,3.0,9.3,3,No
+EMP-1464,Guadalajara,Operaciones,Semi-Senior,26.0,2.9,1.1,2025-09-26,Presencial,25918.0,41.0,3.2,5.1,1,No
+EMP-1187,Querétaro,Marketing,Junior,21.0,2.4,0.4,2026-06-08,Remoto,19944.94,38.0,3.7,7.6,4,Sí
+EMP-1609,Monterrey,Tecnología,Senior,38.0,10.0,0.2,2026-08-20,Híbrido,59843.41,32.0,3.2,7.8,1,No
+EMP-1144,Ciudad de México,Marketing,Semi-Senior,30.0,,3.7,2023-02-19,Presencial,36041.79,40.0,3.8,7.4,0,No
+EMP-1752,Mérida,Ventas,Junior,29.0,2.6,1.6,2025-03-27,Presencial,15449.59,46.0,3.2,5.8,4,No
+EMP-1982,Querétaro,Tecnología,Semi-Senior,26.0,2.2,2.2,2024-08-20,Presencial,42066.59,40.0,3.7,7.7,2,Sí
+EMP-1198,Puebla,Ventas,Semi-Senior,30.0,3.3,1.5,2025-05-03,Remoto,30234.33,42.0,3.9,8.5,3,No
+EMP-1884,Ciudad de México,Atención al Cliente,Gerente,39.0,9.4,1.7,2025-02-19,Presencial,54289.7,34.0,,7.6,1,No
+EMP-1280,,Operaciones,Semi-Senior,29.0,4.6,1.6,2025-03-27,Presencial,,41.0,2.7,7.0,2,Sí
+EMP-1294,Monterrey,Tecnología,Semi-Senior,31.0,5.7,3.5,2023-05-03,Híbrido,45940.49,49.0,3.7,,2,Sí
+EMP-2126,Guadalajara,Recursos Humanos,Junior,25.0,1.2,1.2,2025-08-20,Híbrido,20408.01,40.0,3.8,7.9,1,No
+EMP-1401,Ciudad de México,Tecnología,Senior,40.0,12.5,0.4,2026-06-08,Remoto,66885.11,37.0,3.6,7.7,1,No
+EMP-1123,Ciudad de México,Atención al Cliente,Junior,24.0,0.9,0.9,2025-12-08,Híbrido,16834.74,34.0,3.2,6.4,1,No
+EMP-1203,Ciudad de México,Tecnología,Senior,34.0,11.7,2.0,2024-11-01,Híbrido,65775.98,44.0,2.6,9.3,3,Sí
+EMP-1836,Monterrey,Ventas,Junior,25.0,1.9,1.9,2024-12-08,Híbrido,23226.56,39.0,3.4,8.7,4,No
+EMP-1247,Monterrey,Finanzas,Gerente,38.0,15.7,1.8,2025-01-13,Presencial,85057.17,40.0,3.7,7.1,3,No
+EMP-2178,Ciudad de México,Marketing,Semi-Senior,,4.1,0.8,2026-01-13,Híbrido,30449.42,45.0,2.7,,4,Sí
+EMP-2166,Querétaro,Tecnología,Senior,36.0,14.0,1.8,2025-01-13,Remoto,56242.94,43.0,3.7,7.7,1,No
+EMP-1385,Querétaro,Recursos Humanos,Senior,30.0,8.5,1.7,2025-02-19,Híbrido,38011.77,44.0,3.2,,0,No
+EMP-1855,Ciudad de México,Atención al Cliente,Semi-Senior,27.0,2.3,0.1,2026-09-26,,24808.48,43.0,4.1,5.7,2,No
+EMP-1220,Puebla,Recursos Humanos,Semi-Senior,26.0,3.4,1.5,2025-05-03,Híbrido,25896.96,41.0,3.7,7.1,3,No
+EMP-1642,Monterrey,Operaciones,Director,35.0,14.7,3.4,2023-06-09,,112374.95,39.0,3.6,5.5,2,No
+EMP-1002,Mérida,Tecnología,Junior,23.0,,0.3,2026-07-15,Remoto,22341.6,43.0,3.1,8.7,2,No
+EMP-1113,Puebla,Operaciones,Semi-Senior,29.0,5.4,0.4,2026-06-08,Presencial,28761.13,,4.2,5.7,4,No
+EMP-1699,Ciudad de México,Ventas,Junior,24.0,0.1,0.1,2026-09-26,Presencial,20199.17,40.0,3.7,6.2,5,Sí
+EMP-1952,Guadalajara,Tecnología,Semi-Senior,23.0,,1.6,2025-03-27,Remoto,45133.21,38.0,2.9,8.8,4,No
+EMP-2116,Guadalajara,Tecnología,Gerente,46.0,17.8,2.2,2024-08-20,Remoto,-8000.0,40.0,2.8,6.9,1,No
+EMP-1442,Mérida,Atención al Cliente,Senior,34.0,11.5,4.3,2022-07-15,Presencial,31746.33,36.0,3.0,6.0,1,No
+EMP-1664,Ciudad de México,Operaciones,Senior,35.0,13.9,1.4,2025-06-08,Presencial,48049.29,42.0,3.1,4.5,3,Sí
+EMP-2133,Ciudad de México,Finanzas,Semi-Senior,35.0,6.6,0.4,2026-06-08,Presencial,43462.06,36.0,2.9,,1,No
+EMP-1318,Ciudad de México,Atención al Cliente,Director,43.0,17.7,1.6,2025-03-27,Presencial,100749.78,41.0,,6.5,4,No
+EMP-1649,Querétaro,Atención al Cliente,Semi-Senior,29.0,6.6,0.1,2026-09-26,Presencial,24516.68,44.0,3.0,5.3,1,Sí
+EMP-1710,Guadalajara,Tecnología,Semi-Senior,32.0,6.8,6.8,2020-01-14,Híbrido,39327.44,37.0,9.5,8.8,2,No
+EMP-1973,Querétaro,Tecnología,Junior,21.0,0.8,0.6,2026-03-27,Presencial,29150.4,40.0,2.7,7.4,3,No
+EMP-1628,Querétaro,Recursos Humanos,Senior,26.0,6.2,3.6,2023-03-28,Híbrido,41183.74,37.0,3.7,9.2,1,No
+EMP-1633,Monterrey,Operaciones,Senior,35.0,13.8,2.2,2024-08-20,Híbrido,59177.26,43.0,2.8,8.5,0,No
+EMP-1047,Ciudad de México,Tecnología,Junior,24.0,1.1,1.1,2025-09-26,Remoto,30138.74,46.0,2.8,8.8,5,No
+EMP-2144,Guadalajara,Ventas,Semi-Senior,30.0,2.8,2.8,2024-01-14,Híbrido,32553.82,50.0,3.4,6.7,1,Sí
+EMP-1796,Puebla,Finanzas,Semi-Senior,26.0,2.9,2.2,2024-08-20,Híbrido,32300.36,43.0,2.8,6.4,4,No
+EMP-1646,Puebla,Ventas,Senior,37.0,12.4,1.4,2025-06-08,Híbrido,46352.1,39.0,2.4,7.1,2,No
+EMP-2013,Mérida,Tecnología,Junior,25.0,1.6,1.6,2025-03-27,Remoto,20197.87,120.0,3.3,9.3,3,No
+EMP-1557,Ciudad de México,Recursos Humanos,Senior,31.0,9.8,5.9,2020-12-08,Híbrido,49835.35,41.0,3.6,8.5,5,No
+EMP-1682,Ciudad de México,Atención al Cliente,Gerente,38.0,17.4,3.5,2023-05-03,Presencial,56206.2,39.0,3.2,6.3,3,Sí
+EMP-1578,Puebla,Operaciones,Junior,23.0,0.3,0.3,2026-07-15,Presencial,15995.92,44.0,3.6,5.4,3,Sí
+EMP-1525,Querétaro,Finanzas,Semi-Senior,24.0,3.2,2.3,2024-07-14,Remoto,38024.01,37.0,4.2,7.1,2,No
+EMP-2060,Guadalajara,Operaciones,Senior,28.0,5.9,1.8,2025-01-13,Remoto,44538.24,47.0,4.4,7.4,5,No
+EMP-1541,Mérida,Atención al Cliente,Junior,27.0,1.3,1.3,2025-07-15,Presencial,14188.48,43.0,2.9,7.2,1,No
+EMP-1749,Puebla,Ventas,Senior,34.0,6.2,6.2,2020-08-20,Remoto,36065.01,52.0,3.1,5.7,1,No
+EMP-2147,Querétaro,Finanzas,Junior,26.0,2.0,2.0,2024-11-01,Remoto,,40.0,3.1,8.8,5,No
+EMP-1485,Guadalajara,Tecnología,Junior,21.0,1.2,1.2,2025-08-20,Remoto,25175.18,35.0,,9.7,2,No
+EMP-1096,Monterrey,,Semi-Senior,30.0,6.6,0.6,2026-03-27,Remoto,49596.6,37.0,2.8,7.7,4,No
+EMP-2021,guadalajara,Finanzas,Senior,33.0,12.0,0.4,2026-06-08,Remoto,60108.6,37.0,3.9,7.7,1,No
+EMP-1564,Ciudad de México,Operaciones,Director,40.0,16.9,1.2,2025-08-20,Presencial,120927.62,42.0,2.9,7.0,4,No
+EMP-1743,Querétaro,Marketing,Semi-Senior,24.0,2.4,0.9,2025-12-08,Presencial,27335.29,32.0,3.7,6.5,2,Sí
+EMP-1864,Monterrey,Operaciones,Junior,28.0,,2.9,2023-12-08,Híbrido,20001.78,44.0,3.2,6.5,1,No
+EMP-1892,Puebla,Recursos Humanos,Gerente,38.0,,4.0,2022-11-01,Híbrido,68135.79,45.0,3.4,8.2,1,No
+EMP-2039,Ciudad de México,Tecnología,Gerente,34.0,10.2,1.8,2025-01-13,Híbrido,,40.0,3.0,8.0,3,No
+EMP-1207,Ciudad de México,Atencion al Cliente,Junior,26.0,,1.3,2025-07-15,Presencial,15269.7,42.0,3.8,5.2,3,No
+EMP-1393,Monterrey,Tecnología,Semi-Senior,26.0,2.6,0.8,2026-01-13,Híbrido,45025.06,45.0,,,3,No
+EMP-1795,Ciudad de México,Marketing,Semi-Senior,24.0,5.8,1.9,2024-12-08,Híbrido,,38.0,3.4,7.5,4,No
+EMP-1871,Monterrey,Marketing,Junior,27.0,2.4,2.3,2024-07-14,Presencial,27703.04,44.0,3.3,7.5,0,No
+EMP-1398,Monterrey,Tecnología,Senior,40.0,12.4,2.8,2024-01-14,Híbrido,63712.12,36.0,4.3,8.1,3,No
+EMP-1767,Querétaro,Tecnología,Gerente,41.0,16.3,4.3,2022-07-15,Híbrido,94124.13,45.0,2.9,8.5,2,No
+EMP-2137,Puebla,Operaciones,Junior,28.0,,0.1,2026-09-26,Híbrido,17865.41,39.0,3.7,6.3,1,No
+EMP-2029,Ciudad de México,Ventas,Gerente,40.0,15.7,0.4,2026-06-08,Híbrido,82304.43,43.0,4.1,8.1,2,No
+EMP-1643,Ciudad de México,Operaciones,Junior,25.0,0.8,0.8,2026-01-13,Híbrido,16528.4,42.0,3.6,,3,Sí
+EMP-1613,Guadalajara,Ventas,Semi-Senior,27.0,2.6,2.6,2024-03-27,Remoto,30561.23,39.0,,8.1,3,No
+EMP-1961,Ciudad de México,Finanzas,Senior,26.0,6.9,4.6,2022-03-27,Híbrido,59702.02,46.0,3.9,7.0,4,No
+EMP-1726,Puebla,Tecnología,Semi-Senior,29.0,5.0,2.2,2024-08-20,Remoto,41165.71,45.0,2.3,10.0,0,No
+EMP-1684,Guadalajara,Marketing,Semi-Senior,32.0,5.1,0.2,2026-08-20,Híbrido,31703.47,42.0,3.8,5.3,3,No
+EMP-1099,Ciudad de México,Finanzas,Director,42.0,20.1,3.2,2023-08-21,Presencial,410000.0,42.0,4.1,7.0,1,No
+EMP-1805,Monterrey,Ventas,Senior,37.0,12.0,3.0,2023-11-02,Presencial,48616.04,42.0,2.6,6.4,5,No
+EMP-1407,Monterrey,Tecnología,Senior,38.0,12.3,9.2,2017-08-20,,61388.96,32.0,4.7,9.5,7,No
+EMP-1503,Ciudad de México,Ventas,Junior,,0.5,0.5,2026-05-03,Presencial,24821.4,42.0,3.4,8.9,2,No
+EMP-2072,Ciudad de México,Ventas,Senior,31.0,10.0,0.2,2026-08-20,Remoto,52747.93,45.0,3.6,8.9,3,No
+EMP-2057,Querétaro,Operaciones,Semi-Senior,14.0,5.2,1.5,2025-05-03,Presencial,31872.51,39.0,4.1,5.5,4,No
+EMP-1930,Ciudad de México,Operaciones,Senior,34.0,8.1,2.4,2024-06-08,Presencial,46707.02,43.0,3.3,6.4,1,No
+EMP-1780,Guadalajara,Atención al Cliente,Senior,29.0,6.7,2.1,2024-09-25,Híbrido,38565.49,41.0,3.0,8.1,4,No
+EMP-1201,Guadalajara,Tecnología,Senior,32.0,11.0,8.7,2018-02-19,Remoto,56573.32,49.0,3.7,7.4,0,No
+EMP-1135,Mérida,Recursos Humanos,Senior,32.0,10.4,5.9,2020-12-08,Presencial,43686.52,40.0,,,1,No
+EMP-2052,Monterrey,Atención al Cliente,Senior,36.0,11.8,4.1,2022-09-26,Híbrido,42956.92,45.0,3.7,7.1,4,No
+EMP-1041,Ciudad de México,Atención al Cliente,Semi-Senior,30.0,4.0,0.4,2026-06-08,Presencial,,36.0,4.0,7.1,1,No
+EMP-2018,Guadalajara,Ventas,Senior,29.0,7.3,1.4,2025-06-08,Presencial,47918.73,45.0,3.7,,3,No
+EMP-1231,Querétaro,Operaciones,Senior,34.0,12.7,1.8,2025-01-13,Presencial,43380.59,49.0,2.8,4.8,0,No
+EMP-1379,Querétaro,Finanzas,Semi-Senior,28.0,4.2,2.2,2024-08-20,Presencial,33651.15,42.0,2.8,6.1,1,No
+EMP-1289,Ciudad de México,Ventas,Semi-Senior,30.0,5.4,2.9,2023-12-08,,36540.42,43.0,2.9,8.7,3,No
+EMP-1419,Guadalajara,Operaciones,Junior,25.0,0.9,0.9,2025-12-08,Presencial,15128.45,40.0,4.0,5.2,2,No
+EMP-1392,Monterrey,Recursos Humanos,Director,48.0,26.9,1.9,2024-12-08,Híbrido,106516.7,41.0,4.2,8.8,2,No
+EMP-1593,Ciudad de México,Operaciones,Semi-Senior,29.0,3.9,3.9,2022-12-08,Presencial,30341.15,47.0,3.8,5.1,4,No
+EMP-2087,Guadalajara,Recursos Humanos,Semi-Senior,30.0,6.4,3.3,2023-07-15,Híbrido,28263.51,42.0,2.9,7.6,3,No
+EMP-1648,Guadalajara,Tecnología,Semi-Senior,27.0,4.3,2.9,2023-12-08,Híbrido,35329.23,42.0,3.7,7.2,3,No
+EMP-2153,Guadalajara,Finanzas,Semi-Senior,30.0,6.4,2.0,2024-11-01,Presencial,34681.56,32.0,2.8,5.9,2,No
+EMP-1521,Guadalajara,Tecnología,Semi-Senior,25.0,2.2,2.2,2024-08-20,Híbrido,44727.85,38.0,3.5,8.7,2,No
+EMP-1065,Ciudad de México,Tecnologia,Senior,35.0,8.8,2.7,2024-02-19,Híbrido,55404.36,52.0,2.6,7.6,3,No
+EMP-1015,Ciudad de México,Finanzas,Semi-Senior,,4.9,4.9,2021-12-08,Presencial,41134.1,41.0,2.9,,1,No
+EMP-2065,Monterrey,Finanzas,Junior,29.0,2.3,0.8,2026-01-13,,24196.58,48.0,4.5,6.3,5,No
+EMP-1493,Ciudad de México,Ventas,Senior,30.0,9.1,9.1,2017-09-26,Presencial,42553.69,44.0,3.8,4.8,3,No
+EMP-1380,Ciudad de México,Operaciones,Junior,25.0,0.6,0.6,2026-03-27,Presencial,21081.18,54.0,,4.2,3,Sí
+EMP-1188,Guadalajara,Tecnología,Senior,30.0,6.7,0.1,2026-09-26,Remoto,55738.28,42.0,2.9,7.0,2,No
+EMP-1764,Queretaro,Ventas,Semi-Senior,31.0,4.0,4.0,2022-11-01,Híbrido,31651.41,47.0,3.1,8.1,4,No
+EMP-1217,Monterrey,Tecnología,Semi-Senior,36.0,6.4,0.7,2026-02-19,Remoto,42431.04,37.0,3.3,6.5,2,No
+EMP-1792,Guadalajara,Tecnología,Gerente,33.0,12.5,1.5,2025-05-03,Híbrido,92163.41,38.0,3.7,8.2,4,No
+EMP-2077,Monterrey,Marketing,Gerente,30.0,8.8,2.2,2024-08-20,Presencial,73793.65,34.0,3.9,5.8,0,No
+EMP-1879,Ciudad de México,Recursos Humanos,Semi-Senior,,2.5,2.5,2024-05-02,Híbrido,24582.23,39.0,3.2,7.0,1,No
+EMP-1338,Guadalajara,Finanzas,Semi-Senior,32.0,5.2,1.1,2025-09-26,Presencial,36390.33,38.0,2.8,6.4,4,No
+EMP-1720,Querétaro,Ventas,Junior,26.0,2.6,2.6,2024-03-27,Remoto,22907.77,42.0,3.1,8.4,5,No
+EMP-1296,Monterrey,Finanzas,Semi-Senior,25.0,4.1,4.1,2022-09-26,Híbrido,42012.27,44.0,3.8,6.6,1,No
+EMP-2017,Ciudad de México,Atención al Cliente,Semi-Senior,30.0,5.9,1.9,2024-12-08,Híbrido,28064.51,40.0,4.2,8.2,3,No
+EMP-1456,Monterrey,Recursos Humanos,Semi-Senior,29.0,4.5,4.5,2022-05-03,Presencial,29982.6,37.0,3.7,5.6,3,No
+EMP-1816,Monterrey,Ventas,Junior,26.0,2.9,2.9,2023-12-08,Híbrido,27906.3,43.0,3.3,8.8,2,No
+EMP-1270,Ciudad de México,Marketing,Semi-Senior,29.0,5.3,5.3,2021-07-15,Presencial,37262.19,42.0,3.0,,3,Sí
+EMP-1996,Ciudad de Mexico,Operaciones,Director,36.0,13.4,2.5,2024-05-02,Presencial,101616.68,38.0,3.6,6.3,1,No
+EMP-1202,Ciudad de México,Tecnología,Junior,31.0,1.1,0.3,2026-07-15,Híbrido,30263.53,43.0,3.6,10.0,1,No
+EMP-1162,GDL,Tecnología,Senior,35.0,12.3,1.5,2025-05-03,Presencial,55961.88,49.0,3.5,5.5,3,No
+EMP-1730,Ciudad de México,Tecnología,Senior,,9.6,0.2,2026-08-20,Híbrido,75468.75,50.0,3.6,7.7,2,No
+EMP-1402,Puebla,Ventas,Gerente,38.0,14.9,9.8,2017-01-13,Híbrido,66140.19,50.0,,5.2,0,No
+EMP-1703,Monterrey,Marketing,Gerente,41.0,18.2,0.2,2026-08-20,Híbrido,85433.51,46.0,3.5,8.0,3,No
+EMP-2130,Ciudad de México,Tecnología,Semi-Senior,22.0,3.8,0.1,2026-09-26,Remoto,45886.04,51.0,2.4,7.5,3,No
+EMP-1566,Guadalajara,Ventas,Senior,32.0,8.1,1.9,2024-12-08,Híbrido,39688.43,48.0,3.3,6.3,2,Sí
+EMP-2022,Ciudad de México,Operaciones,Senior,29.0,5.7,2.1,2024-09-25,Presencial,42319.27,44.0,2.8,7.0,2,No
+EMP-2026,Monterrey,Operaciones,Semi-Senior,33.0,6.9,6.9,2019-12-08,Híbrido,32963.96,40.0,3.9,7.8,3,No
+EMP-2105,Mérida,Recursos Humanos,Gerente,39.0,17.3,1.0,2025-11-01,Híbrido,56951.76,39.0,2.6,,4,No
+EMP-1206,Ciudad de México,Operaciones,Semi-Senior,28.0,2.1,0.9,2025-12-08,Presencial,33346.02,54.0,4.2,4.8,3,No
+EMP-1035,Mérida,Finanzas,Gerente,36.0,14.7,4.6,2022-03-27,Presencial,66803.99,45.0,3.6,7.3,3,No
+EMP-1776,Ciudad de México,Recursos Humanos,Junior,23.0,0.4,0.3,2026-07-15,Presencial,21370.74,33.0,4.1,9.5,4,Sí
+EMP-1509,Merida,Finanzas,Semi-Senior,27.0,3.2,0.6,2026-03-27,Híbrido,28871.03,33.0,3.6,,0,No
+EMP-1475,Monterrey,Marketing,Senior,31.0,6.6,3.6,2023-03-28,Presencial,52827.95,42.0,3.7,6.3,2,No
+EMP-1092,Guadalajara,Tecnología,Junior,28.0,2.8,2.8,2024-01-14,Remoto,32270.94,43.0,3.8,,1,No
+EMP-1898,Puebla,Finanzas,Junior,24.0,0.8,0.8,2026-01-13,Híbrido,21224.26,38.0,2.9,6.9,1,No
+EMP-1565,Monterrey,Tecnología,Senior,33.0,7.7,5.4,2021-06-08,Remoto,54751.88,37.0,2.8,7.5,1,No
+EMP-1777,Ciudad de México,Ventas,Senior,26.0,5.0,5.0,2021-11-01,Remoto,53705.66,45.0,2.4,9.7,3,No
+EMP-1242,Mérida,Tecnología,Junior,24.0,0.2,0.2,2026-08-20,Híbrido,23046.97,46.0,2.8,8.4,1,No
+EMP-1014,Ciudad de México,Marketing,Junior,22.0,1.0,1.0,2025-11-01,Híbrido,27480.98,44.0,3.6,8.8,3,No
+EMP-1316,Guadalajara,Tecnología ,Junior,23.0,0.2,0.2,2026-08-20,Presencial,23161.31,45.0,3.4,7.7,3,No
+EMP-1601,Ciudad de México,Recursos Humanos,Senior,32.0,10.7,10.7,2016-02-19,Híbrido,46978.29,41.0,2.8,,3,No
+EMP-1388,Ciudad de México,Ventas,Junior,29.0,2.5,2.5,2024-05-02,Híbrido,28467.13,36.0,3.2,7.7,3,No
+EMP-1167,Monterrey,Finanzas,Junior,26.0,1.2,1.2,2025-08-20,Híbrido,,34.0,,10.0,3,No
+EMP-1841, Ciudad de México ,Atención al Cliente,Semi-Senior,28.0,4.8,2.8,2024-01-14,Presencial,25339.68,44.0,3.7,,1,No
+EMP-1021,Guadalajara,RR.HH.,Junior,28.0,1.2,0.2,2026-08-20,Híbrido,22595.77,39.0,3.1,6.9,1,No
+EMP-1647,Guadalajara,Tecnología,Semi-Senior,28.0,,0.8,2026-01-13,Remoto,42135.02,41.0,2.9,10.0,4,No
+EMP-2155,Guadalajara,Marketing,Junior,23.0,2.8,1.0,2025-11-01,Híbrido,22316.65,36.0,4.4,7.3,2,No
+EMP-1832,,Operaciones,Semi-Senior,32.0,6.3,6.3,2020-07-14,Presencial,30739.14,38.0,3.4,5.5,2,No
+EMP-1563,Ciudad de México,Tecnología,Semi-Senior,30.0,3.8,2.6,2024-03-27,Remoto,44051.9,42.0,3.1,8.7,0,No
+EMP-1751,Ciudad de México,Tecnología,Senior,30.0,12.9,1.2,2025-08-20,Híbrido,74277.83,44.0,3.3,8.1,5,No
+EMP-1687,Guadalajara,Tecnología,Semi-Senior,,5.1,3.9,2022-12-08,Remoto,35368.69,39.0,3.7,7.3,1,No
+EMP-1958,Ciudad de México,Ventas,Semi-Senior,27.0,5.1,4.6,2022-03-27,,45658.42,49.0,3.6,6.5,0,No
+EMP-1190,Ciudad de México,Operaciones,Senior,37.0,10.1,0.6,2026-03-27,Presencial,51975.31,37.0,3.6,6.7,1,No
+EMP-1976,Ciudad de México,Atención al Cliente,Senior,40.0,12.2,3.8,2023-01-14,Remoto,44027.11,36.0,3.9,7.9,2,No
+EMP-1700,Monterrey,Marketing,Semi-Senior,29.0,5.6,5.6,2021-03-27,Híbrido,350000.0,44.0,3.2,7.7,1,No
+EMP-1511,Guadalajara,Tecnología,Junior,27.0,1.5,1.5,2025-05-03,Remoto,34151.45,49.0,3.7,9.8,5,No
+EMP-2083,Monterrey,Operaciones,Junior,22.0,1.1,1.1,2025-09-26,Presencial,24796.05,48.0,2.7,5.1,1,No
+EMP-1475,Monterrey,Marketing,Senior,31.0,6.6,3.6,2023-03-28,Presencial,52827.95,42.0,3.7,6.3,2,No
+EMP-1857,Ciudad de México,Operaciones,Senior,31.0,11.4,0.1,2026-09-26,Híbrido,45242.46,43.0,3.9,6.5,2,No
+EMP-1748,Guadalajara,Tecnología,Senior,30.0,6.6,0.9,2025-12-08,Remoto,68995.81,33.0,3.3,8.5,2,No
+EMP-1253,Puebla,Atención al Cliente,Semi-Senior,26.0,3.2,3.2,2023-08-21,,20041.91,43.0,4.0,5.6,1,Sí
+EMP-1022,Ciudad de México,Tecnología,Junior,24.0,1.7,0.8,2026-01-13,Remoto,32101.18,39.0,4.4,8.8,7,No
+EMP-1460,Ciudad de México,Operaciones,Junior,24.0,2.1,2.1,2024-09-25,Presencial,18465.73,39.0,4.2,5.6,3,No
+EMP-2185,Ciudad de México,Ventas,Semi-Senior,27.0,5.5,0.9,2025-12-08,Presencial,,37.0,3.4,6.9,1,No
+EMP-1277,Querétaro,Marketing,Semi-Senior,28.0,3.2,3.2,2023-08-21,Híbrido,36724.15,40.0,4.4,9.9,2,No
+EMP-1956,Monterrey,Ventas,Junior,27.0,,0.5,2026-05-03,Híbrido,22269.92,53.0,3.4,5.3,1,No
+EMP-1722,Ciudad de México,Tecnología,Junior,25.0,1.7,1.7,2025-02-19,Híbrido,32422.63,47.0,3.1,7.2,4,No
+EMP-1386,Querétaro,Tecnología,Junior,24.0,,0.1,2026-09-26,Remoto,27365.34,39.0,,8.4,0,No
+EMP-1806,Querétaro,Marketing,Senior,37.0,10.5,5.5,2021-05-03,Híbrido,47846.09,34.0,4.0,8.8,3,No
+EMP-1344,Monterrey,Ventas,Junior,29.0,2.1,1.3,2025-07-15,,24110.61,41.0,3.2,6.9,3,No
+EMP-1770,Queretaro,Tecnología,Semi-Senior,24.0,5.5,1.2,2025-08-20,Híbrido,41967.85,39.0,4.6,8.5,4,No
+EMP-1131,Monterrey,Operaciones,Senior,29.0,5.1,1.9,2024-12-08,Remoto,53047.47,49.0,3.4,,1,No
+EMP-1872,Ciudad de México,Operaciones,Junior,25.0,2.0,2.0,2024-11-01,Presencial,17817.02,41.0,3.7,5.8,0,No
+EMP-2124,Querétaro,Ventas,Junior,27.0,1.0,1.0,2025-11-01,Presencial,18677.48,46.0,3.3,6.7,0,No
+EMP-1088,Guadalajara,Ventas,Gerente,31.0,10.0,4.9,2021-12-08,Presencial,,,3.3,7.2,0,No
+EMP-1331,Monterrey,Ventas,Senior,34.0,52.0,1.3,2025-07-15,Híbrido,51062.94,2.0,4.4,9.0,4,No
+EMP-1467,Ciudad de México,Tecnología,Semi-Senior,28.0,4.8,4.8,2022-01-13,Presencial,49935.47,43.0,3.2,6.0,2,No
+EMP-1122,Puebla,Tecnología,Junior,25.0,1.3,1.3,2025-07-15,Híbrido,-12500.0,46.0,3.2,6.4,2,No
+EMP-2045,Puebla,Atención al Cliente,Director,40.0,19.7,0.6,2026-03-27,Presencial,91917.73,44.0,,6.1,0,No
+EMP-2096,Ciudad de México,Tecnología,Junior,28.0,1.5,1.5,2025-05-03,Remoto,30218.32,39.0,4.7,9.6,6,No
+EMP-2131,Querétaro,Ventas,Junior,25.0,1.7,0.1,2026-09-26,Presencial,21569.76,48.0,3.4,5.5,3,No
+EMP-1861,querétaro,Tecnología,Junior,22.0,2.8,2.8,2024-01-14,Remoto,24955.86,45.0,4.1,8.0,2,No
+EMP-2127,Ciudad de México,Atención al Cliente,Director,41.0,20.1,0.6,2026-03-27,Presencial,,39.0,2.2,7.4,3,No

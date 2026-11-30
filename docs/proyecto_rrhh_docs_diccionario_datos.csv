@@ -1,0 +1,21 @@
+variable,tipo_dato,origen,descripcion,valores_o_rango,notas_calidad
+id_empleado,TEXT (PK),Original,Identificador único de cada empleado.,EMP-1001 a EMP-2200,Se detectaron 28 duplicados exactos y 12 parciales; se conservó el registro más completo por ID.
+ciudad,TEXT (FK -> cat_ciudades),Original,Ciudad o sede donde labora el empleado.,"Ciudad de México, Monterrey, Guadalajara, Querétaro, Puebla, Mérida","Normalización de variantes (CDMX, MTY, GDL, acentos y espacios) e imputación de 25 nulos con la moda."
+departamento,TEXT (FK -> cat_departamentos),Original,Área funcional a la que pertenece el empleado.,"Tecnología, Ventas, Operaciones, Finanzas, Marketing, Atención al Cliente, Recursos Humanos","Normalización de abreviaturas (TI, RRHH, RR.HH.) e imputación de 26 nulos con la moda."
+nivel_puesto,TEXT (FK -> cat_niveles),Original,Nivel jerárquico del cargo.,"Junior, Semi-Senior, Senior, Gerente, Director",Sin nulos; catalogado con orden_jerarquico (1 a 5).
+edad,INTEGER,Original,Edad del empleado en años cumplidos.,18 a 70 años,10 valores imposibles (<18 o >70) tratados como nulos e imputados con mediana por nivel_puesto respetando edad >= experiencia + 18.
+experiencia_anios,REAL,Original,Años totales de experiencia laboral.,0.0 a 45.0 años,10 atípicos (<0 o >45) convertidos a nulo e imputados con mediana por nivel_puesto respetando experiencia >= antigüedad.
+antiguedad_empresa_anios,REAL,Original,Años de permanencia dentro de la organización.,0.1 a 12.9 años,Sin nulos ni valores fuera de rango.
+fecha_ingreso,TEXT (ISO-8601),Original,Fecha de contratación del empleado.,YYYY-MM-DD,Convertida y validada con pd.to_datetime; almacenada en ISO-8601 en SQLite.
+modalidad,TEXT,Original,Esquema de trabajo asignado.,"Presencial, Híbrido, Remoto",36 nulos imputados con la moda agrupada por departamento.
+salario_mensual_mxn,REAL,Original,Salario bruto mensual en pesos mexicanos (MXN).,"> 7,500 MXN (sin atípicos extremos)","14 atípicos (<7,500 o > Q3 + 3*IQR por nivel_puesto) convertidos a nulo e imputados con mediana jerárquica (depto, nivel, ciudad)."
+horas_semanales,INTEGER,Original,Promedio de horas trabajadas por semana.,20 a 75 horas,8 valores imposibles (<20 o >75) convertidos a nulo e imputados con mediana por departamento.
+evaluacion_desempeno,REAL,Original,Calificación de la última evaluación anual.,1.0 a 5.0,6 valores fuera de escala convertidos a nulo e imputados con mediana por departamento.
+satisfaccion_laboral,REAL,Original,Índice de satisfacción laboral reportado.,1.0 a 10.0,8 valores fuera de escala convertidos a nulo e imputados con mediana por departamento.
+capacitaciones_anuales,INTEGER,Original,Número de cursos o capacitaciones completados en el último año.,0 a 12,Sin nulos ni atípicos.
+rotacion,TEXT,Original,Indica si el empleado causó baja en el periodo.,"Sí, No",Sin nulos; validada con restricción CHECK en SQLite.
+rango_edad,TEXT,Derivada,Grupo etario para segmentación demográfica.,"18-25, 26-35, 36-45, 46-55, 56+",Generada con pd.cut sobre edad limpia.
+rotacion_binaria,INTEGER,Derivada,Indicador numérico de rotación para modelado y tasas.,"0 (No), 1 (Sí)",Permite calcular tasa de rotación directamente con AVG() en SQL.
+salario_por_hora_est,REAL,Derivada,Estimación de compensación por hora trabajada.,MXN / hora (> 0),Calculada como salario_mensual_mxn / (horas_semanales * 4.33).
+ratio_antiguedad_exp,REAL,Derivada,Proporción de la carrera profesional transcurrida en la empresa.,0.000 a 1.000,"Calculada como antiguedad_empresa_anios / max(experiencia_anios, 0.1), acotada a [0, 1]."
+riesgo_sobrecarga,INTEGER,Derivada,Alerta binaria de posible desgaste laboral.,"0 (Sin alerta), 1 (Alerta)",1 cuando horas_semanales > 48 y satisfaccion_laboral < 6.0.
